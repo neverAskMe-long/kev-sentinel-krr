@@ -1,0 +1,6 @@
+method,Hits@1,Hits@3,Hits@10,MRR,n_test_links
+DistMult,0.043,0.116,0.233,0.110,258
+Popularity baseline,0.062,0.163,0.457,0.177,258
+Same product/vendor rule,0.209,0.360,0.550,0.323,258
+Hybrid (rule + embedding),0.190,0.333,0.469,0.285,258
+Random baseline,0.001,0.001,0.016,0.008,5160

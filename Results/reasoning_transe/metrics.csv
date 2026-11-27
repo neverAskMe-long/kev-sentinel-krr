@@ -1,0 +1,5 @@
+method,Hits@1,Hits@3,Hits@10,MRR,n_test_links
+TransE,0.039,0.101,0.225,0.102,258
+Popularity baseline,0.062,0.163,0.457,0.177,258
+Same product/vendor rule,0.209,0.360,0.550,0.323,258
+Random baseline,0.001,0.001,0.016,0.008,5160

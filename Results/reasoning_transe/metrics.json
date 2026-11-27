@@ -1,0 +1,39 @@
+{
+  "TransE": {
+    "Hits@1": 0.03875968992248062,
+    "Hits@3": 0.10077519379844961,
+    "Hits@10": 0.2248062015503876,
+    "MRR": 0.10196685113505409,
+    "n_test_links": 258
+  },
+  "Popularity baseline": {
+    "Hits@1": 0.06201550387596899,
+    "Hits@3": 0.16279069767441862,
+    "Hits@10": 0.4573643410852713,
+    "MRR": 0.17677946414807094,
+    "n_test_links": 258
+  },
+  "Same product/vendor rule": {
+    "Hits@1": 0.20930232558139536,
+    "Hits@3": 0.36046511627906974,
+    "Hits@10": 0.5503875968992248,
+    "MRR": 0.32289797362567285,
+    "n_test_links": 258
+  },
+  "Random baseline": {
+    "Hits@1": 0.0005813953488372093,
+    "Hits@3": 0.0013565891472868217,
+    "Hits@10": 0.01627906976744186,
+    "MRR": 0.008154950909784745,
+    "n_test_links": 5160
+  },
+  "setup": {
+    "model": "TransE",
+    "embedding_dim": 64,
+    "epochs": 150,
+    "seed": 42,
+    "training_links": 6836,
+    "candidates": 965,
+    "note": "Filtered ranking among CWE nodes only; test links are hidden hasWeakness links."
+  }
+}
