@@ -1,0 +1,22 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: multi-hop traversal (5 hops).  Answers: CQ3
+# vendor -> product -> CVE -> weakness -> parent weakness, for Cisco.
+SELECT ?vendorName ?productName ?cve ?cweId ?cweName ?parentId ?parentName
+WHERE {
+  ?v kev:cveId ?cve ;
+     kev:affectsProduct ?p ;
+     kev:hasWeakness ?w .
+  ?p rdfs:label ?productName ;
+     kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+  FILTER (?vendor = <http://example.org/kevsentinel/data/vendor/cisco>)
+  ?w kev:cweId ?cweId ;
+     rdfs:label ?cweName ;
+     kev:isChildOf ?parent .
+  ?parent kev:cweId ?parentId ;
+          rdfs:label ?parentName .
+}
+ORDER BY ?cve

@@ -1,0 +1,23 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: aggregation (GROUP BY, COUNT, SUM, ORDER, LIMIT) + date FILTER.  Answers: CQ9
+# Top ten vendors by exploited vulnerabilities added in 2025, and how many of them have known ransomware use.
+# (The inner SELECT DISTINCT stops a CVE that affects two products of one vendor being counted twice.)
+SELECT ?vendorName (COUNT(?v) AS ?exploitedCount) (SUM(?isRansom) AS ?ransomwareCount)
+WHERE {
+  SELECT DISTINCT ?vendorName ?v (IF(?r = true, 1, 0) AS ?isRansom)
+  WHERE {
+    ?v a kev:Vulnerability ;
+       kev:addedToKevOn ?added ;
+       kev:knownRansomwareUse ?r ;
+       kev:affectsProduct ?p .
+    ?p kev:hasVendor ?vendor .
+    ?vendor rdfs:label ?vendorName .
+    FILTER (?added >= "2025-01-01"^^xsd:date && ?added < "2026-01-01"^^xsd:date)
+  }
+}
+GROUP BY ?vendorName
+ORDER BY DESC(?exploitedCount) ?vendorName
+LIMIT 10

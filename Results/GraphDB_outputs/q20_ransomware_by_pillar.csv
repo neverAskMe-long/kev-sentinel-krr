@@ -1,0 +1,10 @@
+pillarId,pillarName,ransomwareLinked
+CWE-664,Improper Control of a Resource Through its Lifetime,181
+CWE-707,Improper Neutralization,76
+CWE-284,Improper Access Control,71
+CWE-693,Protection Mechanism Failure,9
+CWE-710,Improper Adherence to Coding Standards,4
+CWE-691,Insufficient Control Flow Management,2
+CWE-435,Improper Interaction Between Multiple Correctly-Behaving Entities,2
+CWE-697,Incorrect Comparison,1
+CWE-703,Improper Check or Handling of Exceptional Conditions,1

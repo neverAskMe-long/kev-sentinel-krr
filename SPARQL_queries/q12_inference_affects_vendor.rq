@@ -1,0 +1,13 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: INFERENCE-DEPENDENT (property chain).  Answers: CQ8
+# Which vendors does each vulnerability affect? affectsVendor is derived from affectsProduct + hasVendor.
+SELECT ?cve ?vendorName
+WHERE {
+  ?v kev:cveId ?cve ;
+     kev:affectsVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+}
+ORDER BY ?cve ?vendorName

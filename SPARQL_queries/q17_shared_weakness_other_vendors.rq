@@ -1,0 +1,17 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: multi-hop with a join on a shared node.  Answers: CQ4
+# Which other vendors have exploited vulnerabilities with the same weakness as Cisco's?
+SELECT DISTINCT ?otherVendorName ?cweId
+WHERE {
+  ?v1 kev:hasWeakness ?w ;
+      kev:affectsProduct/kev:hasVendor <http://example.org/kevsentinel/data/vendor/cisco> .
+  ?v2 kev:hasWeakness ?w ;
+      kev:affectsProduct/kev:hasVendor ?other .
+  FILTER (?other != <http://example.org/kevsentinel/data/vendor/cisco>)
+  ?other rdfs:label ?otherVendorName .
+  ?w kev:cweId ?cweId .
+}
+ORDER BY ?otherVendorName ?cweId

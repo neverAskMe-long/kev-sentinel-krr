@@ -1,0 +1,201 @@
+cve,cweId,cweName
+CVE-2002-0367,,
+CVE-2004-0210,CWE-120,Buffer Copy without Checking Size of Input
+CVE-2004-1464,,
+CVE-2005-2773,,
+CVE-2006-1547,,
+CVE-2006-2492,CWE-120,Buffer Copy without Checking Size of Input
+CVE-2007-0671,,
+CVE-2007-3010,CWE-20,Improper Input Validation
+CVE-2007-5659,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2008-0015,,
+CVE-2008-0655,,
+CVE-2008-2992,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2008-3431,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2008-4128,CWE-352,Cross-Site Request Forgery
+CVE-2008-4250,CWE-94,Improper Control of Generation of Code
+CVE-2009-0238,CWE-94,Improper Control of Generation of Code
+CVE-2009-0556,CWE-94,Improper Control of Generation of Code
+CVE-2009-0557,CWE-94,Improper Control of Generation of Code
+CVE-2009-0563,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2009-0927,CWE-20,Improper Input Validation
+CVE-2009-1123,CWE-20,Improper Input Validation
+CVE-2009-1151,CWE-94,Improper Control of Generation of Code
+CVE-2009-1537,,
+CVE-2009-1862,CWE-94,Improper Control of Generation of Code
+CVE-2009-2055,CWE-20,Improper Input Validation
+CVE-2009-3129,CWE-94,Improper Control of Generation of Code
+CVE-2009-3459,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2009-3953,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2009-3960,,
+CVE-2009-4324,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2010-0188,CWE-94,Improper Control of Generation of Code
+CVE-2010-0232,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2010-0249,CWE-416,Use After Free
+CVE-2010-0738,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2010-0806,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2010-0840,,
+CVE-2010-1297,CWE-787,Out-of-bounds Write
+CVE-2010-1428,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2010-1871,CWE-20,Improper Input Validation
+CVE-2010-2568,CWE-20,Improper Input Validation
+CVE-2010-2572,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2010-2861,CWE-22,Improper Limitation of a Pathname to a Restricted Directory
+CVE-2010-2883,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2010-3035,CWE-20,Improper Input Validation
+CVE-2010-3333,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2010-3765,,
+CVE-2010-3904,CWE-20,Improper Input Validation
+CVE-2010-3962,,
+CVE-2010-4344,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2010-4345,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2010-4398,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2010-5326,,
+CVE-2010-5330,CWE-77,Improper Neutralization of Special Elements used in a Command
+CVE-2011-0609,,
+CVE-2011-0611,CWE-843,Access of Resource Using Incompatible Type
+CVE-2011-1823,CWE-189,CWE-189 (not in view 1000 file)
+CVE-2011-1889,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2011-2005,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2011-2462,CWE-787,Out-of-bounds Write
+CVE-2011-3402,,
+CVE-2011-3544,,
+CVE-2011-4723,CWE-310,CWE-310 (not in view 1000 file)
+CVE-2012-0151,CWE-20,Improper Input Validation
+CVE-2012-0158,CWE-94,Improper Control of Generation of Code
+CVE-2012-0391,CWE-20,Improper Input Validation
+CVE-2012-0507,,
+CVE-2012-0518,CWE-601,URL Redirection to Untrusted Site
+CVE-2012-0754,CWE-787,Out-of-bounds Write
+CVE-2012-0767,CWE-79,Improper Neutralization of Input During Web Page Generation
+CVE-2012-1535,,
+CVE-2012-1710,,
+CVE-2012-1723,,
+CVE-2012-1823,CWE-20,Improper Input Validation
+CVE-2012-1854,CWE-426,Untrusted Search Path
+CVE-2012-1856,CWE-94,Improper Control of Generation of Code
+CVE-2012-1889,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2012-2034,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2012-2539,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2012-3152,,
+CVE-2012-4681,,
+CVE-2012-4792,CWE-416,Use After Free
+CVE-2012-4969,,
+CVE-2012-5054,CWE-189,CWE-189 (not in view 1000 file)
+CVE-2012-5076,,
+CVE-2013-0074,,
+CVE-2013-0422,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2013-0431,,
+CVE-2013-0625,CWE-255,CWE-255 (not in view 1000 file)
+CVE-2013-0629,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2013-0631,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor
+CVE-2013-0632,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor
+CVE-2013-0640,CWE-787,Out-of-bounds Write
+CVE-2013-0641,CWE-120,Buffer Copy without Checking Size of Input
+CVE-2013-0643,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2013-0648,,
+CVE-2013-1331,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2013-1347,CWE-94,Improper Control of Generation of Code
+CVE-2013-1675,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2013-1690,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2013-2094,CWE-189,CWE-189 (not in view 1000 file)
+CVE-2013-2251,CWE-20,Improper Input Validation
+CVE-2013-2423,,
+CVE-2013-2465,,
+CVE-2013-2551,CWE-416,Use After Free
+CVE-2013-2596,CWE-189,CWE-189 (not in view 1000 file)
+CVE-2013-2597,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2013-2729,CWE-189,CWE-189 (not in view 1000 file)
+CVE-2013-3163,CWE-94,Improper Control of Generation of Code
+CVE-2013-3346,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2013-3660,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2013-3893,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2013-3896,CWE-20,Improper Input Validation
+CVE-2013-3897,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2013-3900,CWE-20,Improper Input Validation
+CVE-2013-3906,CWE-94,Improper Control of Generation of Code
+CVE-2013-3918,,
+CVE-2013-3993,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2013-4810,CWE-94,Improper Control of Generation of Code
+CVE-2013-5065,CWE-20,Improper Input Validation
+CVE-2013-5223,CWE-79,Improper Neutralization of Input During Web Page Generation
+CVE-2013-6282,CWE-20,Improper Input Validation
+CVE-2013-7331,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor
+CVE-2014-0130,CWE-22,Improper Limitation of a Pathname to a Restricted Directory
+CVE-2014-0160,CWE-125,Out-of-bounds Read
+CVE-2014-0196,CWE-362,Concurrent Execution using Shared Resource with Improper Synchronization
+CVE-2014-0322,CWE-416,Use After Free
+CVE-2014-0496,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2014-0497,CWE-191,Integer Underflow (Wrap or Wraparound)
+CVE-2014-0502,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2014-0546,,
+CVE-2014-0780,CWE-22,Improper Limitation of a Pathname to a Restricted Directory
+CVE-2014-100005,CWE-352,Cross-Site Request Forgery
+CVE-2014-1761,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2014-1776,CWE-416,Use After Free
+CVE-2014-1812,CWE-255,CWE-255 (not in view 1000 file)
+CVE-2014-2120,CWE-79,Improper Neutralization of Input During Web Page Generation
+CVE-2014-2817,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2014-3120,CWE-284,Improper Access Control
+CVE-2014-3153,CWE-269,Improper Privilege Management
+CVE-2014-3931,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2014-4077,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2014-4113,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2014-4114,CWE-20,Improper Input Validation
+CVE-2014-4123,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2014-4148,CWE-94,Improper Control of Generation of Code
+CVE-2014-4404,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2014-6271,CWE-78,Improper Neutralization of Special Elements used in an OS Command
+CVE-2014-6278,CWE-78,Improper Neutralization of Special Elements used in an OS Command
+CVE-2014-6287,CWE-94,Improper Control of Generation of Code
+CVE-2014-6324,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2014-6332,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2014-6352,CWE-94,Improper Control of Generation of Code
+CVE-2014-7169,CWE-78,Improper Neutralization of Special Elements used in an OS Command
+CVE-2014-8361,CWE-20,Improper Input Validation
+CVE-2014-8439,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2014-9163,,
+CVE-2015-0016,CWE-22,Improper Limitation of a Pathname to a Restricted Directory
+CVE-2015-0071,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2015-0310,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2015-0311,,
+CVE-2015-0313,CWE-416,Use After Free
+CVE-2015-0666,CWE-22,Improper Limitation of a Pathname to a Restricted Directory
+CVE-2015-1130,CWE-254,CWE-254 (not in view 1000 file)
+CVE-2015-1187,CWE-287,Improper Authentication
+CVE-2015-1427,CWE-284,Improper Access Control
+CVE-2015-1635,CWE-94,Improper Control of Generation of Code
+CVE-2015-1641,CWE-399,CWE-399 (not in view 1000 file)
+CVE-2015-1642,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-1671,CWE-19,CWE-19 (not in view 1000 file)
+CVE-2015-1701,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2015-1769,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2015-1770,CWE-19,CWE-19 (not in view 1000 file)
+CVE-2015-2051,CWE-77,Improper Neutralization of Special Elements used in a Command
+CVE-2015-2291,CWE-20,Improper Input Validation
+CVE-2015-2360,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-2387,CWE-264,CWE-264 (not in view 1000 file)
+CVE-2015-2419,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-2424,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-2425,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-2426,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-2502,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-2545,CWE-20,Improper Input Validation
+CVE-2015-2546,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-2590,,
+CVE-2015-3035,CWE-22,Improper Limitation of a Pathname to a Restricted Directory
+CVE-2015-3043,CWE-787,Out-of-bounds Write
+CVE-2015-3113,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-3246,,
+CVE-2015-3306,CWE-284,Improper Access Control
+CVE-2015-4068,CWE-22,Improper Limitation of a Pathname to a Restricted Directory
+CVE-2015-4495,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor
+CVE-2015-4852,CWE-502,Deserialization of Untrusted Data
+CVE-2015-4902,,
+CVE-2015-5119,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+CVE-2015-5122,CWE-416,Use After Free
+CVE-2015-5123,CWE-416,Use After Free
+CVE-2015-5287,,
+CVE-2015-5317,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor
+CVE-2015-5477,CWE-19,CWE-19 (not in view 1000 file)
+CVE-2015-6175,CWE-264,CWE-264 (not in view 1000 file)

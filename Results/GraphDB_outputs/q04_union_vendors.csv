@@ -1,0 +1,135 @@
+cve,vendorName,productName
+CVE-2004-1464,Cisco,IOS
+CVE-2008-4128,Cisco,IOS
+CVE-2009-2055,Cisco,IOS XR
+CVE-2010-3035,Cisco,IOS XR
+CVE-2014-2120,Cisco,Adaptive Security Appliance (ASA)
+CVE-2015-0666,Cisco,Prime Data Center Network Manager (DCNM)
+CVE-2016-6366,Cisco,Adaptive Security Appliance (ASA)
+CVE-2016-6367,Cisco,Adaptive Security Appliance (ASA)
+CVE-2016-6415,Cisco,"IOS, IOS XR, and IOS XE"
+CVE-2017-12231,Cisco,IOS Software
+CVE-2017-12232,Cisco,IOS Software
+CVE-2017-12233,Cisco,IOS Software
+CVE-2017-12234,Cisco,IOS Software
+CVE-2017-12235,Cisco,IOS Software
+CVE-2017-12237,Cisco,IOS and IOS XE Software
+CVE-2017-12238,Cisco,Catalyst 6800 Series Switches
+CVE-2017-12240,Cisco,IOS and IOS XE Software
+CVE-2017-12319,Cisco,IOS XE Software
+CVE-2017-3881,Cisco,IOS and IOS XE
+CVE-2017-6627,Cisco,IOS and IOS XE Software
+CVE-2017-6663,Cisco,IOS and IOS XE Software
+CVE-2017-6736,Cisco,IOS and IOS XE Software
+CVE-2017-6737,Cisco,IOS and IOS XE Software
+CVE-2017-6738,Cisco,IOS and IOS XE Software
+CVE-2017-6739,Cisco,IOS and IOS XE Software
+CVE-2017-6740,Cisco,IOS and IOS XE Software
+CVE-2017-6742,Cisco,IOS and IOS XE Software
+CVE-2017-6743,Cisco,IOS and IOS XE Software
+CVE-2017-6744,Cisco,IOS Software
+CVE-2018-0125,Cisco,VPN Routers
+CVE-2018-0147,Cisco,Secure Access Control System (ACS)
+CVE-2018-0151,Cisco,IOS and IOS XE Software
+CVE-2018-0154,Cisco,IOS Software
+CVE-2018-0155,Cisco,Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches
+CVE-2018-0156,Cisco,IOS Software and Cisco IOS XE Software
+CVE-2018-0158,Cisco,IOS Software and Cisco IOS XE Software
+CVE-2018-0159,Cisco,IOS Software and Cisco IOS XE Software
+CVE-2018-0161,Cisco,IOS Software
+CVE-2018-0167,Cisco,"IOS, XR, and XE Software"
+CVE-2018-0171,Cisco,IOS and IOS XE
+CVE-2018-0172,Cisco,IOS and IOS XE Software
+CVE-2018-0173,Cisco,IOS and IOS XE Software
+CVE-2018-0174,Cisco,IOS XE Software
+CVE-2018-0175,Cisco,"IOS, XR, and XE Software"
+CVE-2018-0179,Cisco,IOS Software
+CVE-2018-0180,Cisco,IOS Software
+CVE-2018-0296,Cisco,Adaptive Security Appliance (ASA)
+CVE-2019-15271,Cisco,RV Series Routers
+CVE-2019-1652,Cisco,Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers
+CVE-2019-1653,Cisco,Small Business RV320 and RV325 Routers
+CVE-2020-3118,Cisco,IOS XR
+CVE-2020-3153,Cisco,AnyConnect Secure
+CVE-2020-3161,Cisco,Cisco IP Phones
+CVE-2020-3259,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+CVE-2020-3433,Cisco,AnyConnect Secure
+CVE-2020-3452,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+CVE-2020-3566,Cisco,IOS XR
+CVE-2020-3569,Cisco,IOS XR
+CVE-2020-3580,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+CVE-2021-1497,Cisco,HyperFlex HX
+CVE-2021-1498,Cisco,HyperFlex HX
+CVE-2022-20699,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers"
+CVE-2022-20700,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers"
+CVE-2022-20701,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers"
+CVE-2022-20703,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers"
+CVE-2022-20708,Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers"
+CVE-2022-20775,Cisco,SD-WAN
+CVE-2022-20821,Cisco,IOS XR
+CVE-2023-20109,Cisco,IOS and IOS XE
+CVE-2023-20118,Cisco,Small Business RV Series Routers
+CVE-2023-20198,Cisco,IOS XE Web UI
+CVE-2023-20269,Cisco,Adaptive Security Appliance and Firepower Threat Defense
+CVE-2023-20273,Cisco,Cisco IOS XE Web UI
+CVE-2024-20353,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+CVE-2024-20359,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+CVE-2024-20399,Cisco,NX-OS
+CVE-2024-20439,Cisco,Smart Licensing Utility
+CVE-2024-20481,Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)
+CVE-2025-20281,Cisco,Identity Services Engine
+CVE-2025-20333,Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense
+CVE-2025-20337,Cisco,Identity Services Engine
+CVE-2025-20352,Cisco,IOS and IOS XE
+CVE-2025-20362,Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense
+CVE-2025-20393,Cisco,Multiple Products
+CVE-2026-20045,Cisco,Unified Communications Manager
+CVE-2026-20079,Cisco,Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management
+CVE-2026-20122,Cisco,Catalyst SD-WAN Manger
+CVE-2026-20127,Cisco,Catalyst SD-WAN Controller and Manager
+CVE-2026-20128,Cisco,Catalyst SD-WAN Manager
+CVE-2026-20131,Cisco,Secure Firewall Management Center (FMC)
+CVE-2026-20133,Cisco,Catalyst SD-WAN Manager
+CVE-2026-20182,Cisco,Catalyst SD-WAN
+CVE-2026-20230,Cisco,Unified Communications Manager
+CVE-2026-20245,Cisco,Catalyst SD-WAN Manager
+CVE-2026-20262,Cisco,Catalyst SD-WAN Manager
+CVE-2026-20316,Cisco,Secure Firewall Management Center (FMC)
+CVE-2026-20349,Cisco,Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD)
+CVE-2026-76418,Cisco,Secure Firewall ASA Software and Cisco Secure FTD Software
+CVE-2026-76460,Cisco,Identity Services Engine
+CVE-2026-76461,Cisco,Secure Email Gateway
+CVE-2026-76504,Cisco,Catalyst SD-WAN Manager
+CVE-2026-76519,Cisco,Secure Email Gateway
+CVE-2018-13374,Fortinet,FortiOS and FortiADC
+CVE-2018-13379,Fortinet,FortiOS
+CVE-2018-13382,Fortinet,FortiOS and FortiProxy
+CVE-2018-13383,Fortinet,FortiOS and FortiProxy
+CVE-2019-5591,Fortinet,FortiOS
+CVE-2019-6693,Fortinet,FortiOS
+CVE-2020-12812,Fortinet,FortiOS
+CVE-2021-44168,Fortinet,FortiOS
+CVE-2022-40684,Fortinet,Multiple Products
+CVE-2022-41328,Fortinet,FortiOS
+CVE-2022-42475,Fortinet,FortiOS
+CVE-2023-27997,Fortinet,FortiOS and FortiProxy SSL-VPN
+CVE-2023-48788,Fortinet,FortiClient EMS
+CVE-2024-21762,Fortinet,FortiOS
+CVE-2024-23113,Fortinet,Multiple Products
+CVE-2024-47575,Fortinet,FortiManager
+CVE-2024-55591,Fortinet,FortiOS and FortiProxy
+CVE-2025-24472,Fortinet,FortiOS and FortiProxy
+CVE-2025-25249,Fortinet,Multiple Products
+CVE-2025-25257,Fortinet,FortiWeb
+CVE-2025-32756,Fortinet,Multiple Products
+CVE-2025-58034,Fortinet,FortiWeb
+CVE-2025-59718,Fortinet,Multiple Products
+CVE-2025-61624,Fortinet,Multiple Products
+CVE-2025-64446,Fortinet,FortiWeb
+CVE-2025-68686,Fortinet,FortiOS
+CVE-2026-104286,Fortinet,FortiMail
+CVE-2026-21643,Fortinet,FortiClient EMS
+CVE-2026-24858,Fortinet,Multiple Products
+CVE-2026-25089,Fortinet,FortiSandbox
+CVE-2026-35616,Fortinet,FortiClient EMS
+CVE-2026-39808,Fortinet,FortiSandbox

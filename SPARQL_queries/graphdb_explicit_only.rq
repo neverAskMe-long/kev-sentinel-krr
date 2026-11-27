@@ -1,0 +1,6 @@
+# GraphDB ONLY. Shows what is physically stored (no inferred triples).
+# Run this and graphdb_inferred_only.rq side by side in the Workbench to prove facts are inferred, not stored.
+PREFIX kev: <http://example.org/kevsentinel/ontology#>
+SELECT (COUNT(?v) AS ?n)
+FROM <http://www.ontotext.com/explicit>
+WHERE { ?v a kev:RansomwareLinkedVulnerability }

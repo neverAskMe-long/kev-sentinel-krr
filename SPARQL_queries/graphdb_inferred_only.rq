@@ -1,0 +1,5 @@
+# GraphDB ONLY. Counts only triples the reasoner added (the implicit graph).
+PREFIX kev: <http://example.org/kevsentinel/ontology#>
+SELECT (COUNT(?v) AS ?n)
+FROM <http://www.ontotext.com/implicit>
+WHERE { ?v a kev:RansomwareLinkedVulnerability }

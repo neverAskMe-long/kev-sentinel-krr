@@ -1,0 +1,19 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: UNION.  Supports: general browsing (syntax coverage)
+# Vulnerabilities affecting products of Cisco OR Fortinet.
+SELECT ?cve ?vendorName ?productName
+WHERE {
+  ?v a kev:Vulnerability ;
+     kev:cveId ?cve ;
+     kev:affectsProduct ?p .
+  { ?p kev:hasVendor <http://example.org/kevsentinel/data/vendor/cisco> }
+  UNION
+  { ?p kev:hasVendor <http://example.org/kevsentinel/data/vendor/fortinet> }
+  ?p rdfs:label ?productName ;
+     kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+}
+ORDER BY ?vendorName ?cve

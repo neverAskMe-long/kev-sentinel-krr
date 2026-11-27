@@ -1,0 +1,4 @@
+ancestorId,ancestorName
+CWE-707,Improper Neutralization
+CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component
+CWE-77,Improper Neutralization of Special Elements used in a Command

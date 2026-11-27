@@ -1,0 +1,18 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: INFERENCE-DEPENDENT.  Answers: CQ1
+# Needs the reasoner: kev:affectsVendor (property chain) and kev:hasWeaknessAncestor
+# (property chain over the transitive kev:isDescendantOf). Neither is stored in the data.
+# With reasoning OFF this returns nothing - that is the proof.
+SELECT DISTINCT ?cve ?name
+WHERE {
+  ?v kev:cveId ?cve ;
+     kev:vulnerabilityName ?name ;
+     kev:affectsVendor <http://example.org/kevsentinel/data/vendor/cisco> .
+  { ?v kev:hasWeaknessAncestor <http://example.org/kevsentinel/data/cwe/CWE-284> }
+  UNION
+  { ?v kev:hasWeakness <http://example.org/kevsentinel/data/cwe/CWE-284> }
+}
+ORDER BY ?cve

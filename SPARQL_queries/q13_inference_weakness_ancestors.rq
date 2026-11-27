@@ -1,0 +1,13 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: INFERENCE-DEPENDENT (transitive property).  Answers: CQ7
+# Every ancestor of CWE-78 (OS Command Injection) up to the pillar. isDescendantOf is inferred from stored isChildOf links.
+SELECT ?ancestorId ?ancestorName
+WHERE {
+  <http://example.org/kevsentinel/data/cwe/CWE-78> kev:isDescendantOf ?a .
+  ?a kev:cweId ?ancestorId ;
+     rdfs:label ?ancestorName .
+}
+ORDER BY ?ancestorId

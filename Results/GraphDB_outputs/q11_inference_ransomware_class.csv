@@ -1,0 +1,362 @@
+cve,name
+CVE-2008-2992,Adobe Reader and Acrobat Input Validation Vulnerability
+CVE-2009-3960,Adobe BlazeDS Information Disclosure Vulnerability
+CVE-2010-0188,Adobe Reader and Acrobat Arbitrary Code Execution Vulnerability
+CVE-2010-0738,Red Hat JBoss Authentication Bypass Vulnerability
+CVE-2010-1428,Red Hat JBoss Information Disclosure Vulnerability
+CVE-2010-2861,Adobe ColdFusion Directory Traversal Vulnerability
+CVE-2012-0158,Microsoft MSCOMCTL.OCX Remote Code Execution Vulnerability
+CVE-2012-0507,Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability
+CVE-2012-1710,Oracle Fusion Middleware Unspecified Vulnerability
+CVE-2012-1723,Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability
+CVE-2012-4681,Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability
+CVE-2013-0074,Microsoft Silverlight Double Dereference Vulnerability
+CVE-2013-0422,Oracle JRE Remote Code Execution Vulnerability
+CVE-2013-0431,Oracle JRE Sandbox Bypass Vulnerability
+CVE-2013-2465,Oracle Java SE Unspecified Vulnerability
+CVE-2013-2551,Microsoft Internet Explorer Use-After-Free Vulnerability
+CVE-2013-3993,IBM InfoSphere BigInsights Invalid Input Vulnerability
+CVE-2014-1812,Microsoft Windows Group Policy Preferences Password Privilege Escalation Vulnerability
+CVE-2015-1701,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2015-2291,Intel Ethernet Diagnostics Driver for Windows Denial-of-Service Vulnerability
+CVE-2015-2546,Microsoft Win32k Memory Corruption Vulnerability
+CVE-2015-7645,Adobe Flash Player Arbitrary Code Execution Vulnerability
+CVE-2016-0034,Microsoft Silverlight Runtime Remote Code Execution Vulnerability
+CVE-2016-0099,Microsoft Windows Secondary Logon Service Privilege Escalation Vulnerability
+CVE-2016-0151,Microsoft Windows CSRSS Security Feature Bypass Vulnerability
+CVE-2016-0167,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2016-0189,Microsoft Internet Explorer Memory Corruption Vulnerability
+CVE-2016-1019,Adobe Flash Player Arbitrary Code Execution Vulnerability
+CVE-2016-3309,Microsoft Windows Kernel Privilege Escalation Vulnerability
+CVE-2016-3351,Microsoft Internet Explorer and Edge Information Disclosure Vulnerability
+CVE-2016-4117,Adobe Flash Player Arbitrary Code Execution Vulnerability
+CVE-2016-7255,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2017-0101,Microsoft Windows Transaction Manager Privilege Escalation Vulnerability
+CVE-2017-0143,Microsoft Windows Server Message Block (SMBv1) Remote Code Execution Vulnerability
+CVE-2017-0144,Microsoft SMBv1 Remote Code Execution Vulnerability
+CVE-2017-0145,Microsoft SMBv1 Remote Code Execution Vulnerability
+CVE-2017-0146,Microsoft Windows SMB Remote Code Execution Vulnerability
+CVE-2017-0147,Microsoft Windows SMBv1 Information Disclosure Vulnerability
+CVE-2017-0148,Microsoft SMBv1 Server Remote Code Execution Vulnerability
+CVE-2017-0199,Microsoft Office and WordPad Remote Code Execution Vulnerability
+CVE-2017-0213,Microsoft Windows Privilege Escalation Vulnerability
+CVE-2017-1000253,Linux Kernel PIE Stack Buffer Corruption Vulnerability
+CVE-2017-10271,Oracle Corporation WebLogic Server Remote Code Execution Vulnerability
+CVE-2017-11357,Telerik UI for ASP.NET AJAX Insecure Direct Object Reference Vulnerability
+CVE-2017-11882,Microsoft Office Memory Corruption Vulnerability
+CVE-2017-12149,Red Hat JBoss Application Server Remote Code Execution Vulnerability
+CVE-2017-12615,Apache Tomcat on Windows Remote Code Execution Vulnerability
+CVE-2017-18362,Kaseya VSA SQL Injection Vulnerability
+CVE-2017-5638,Apache Struts Remote Code Execution Vulnerability
+CVE-2017-6884,Zyxel EMG2926 Routers Command Injection Vulnerability
+CVE-2017-7494,Samba Remote Code Execution Vulnerability
+CVE-2017-9822,DotNetNuke (DNN) Remote Code Execution Vulnerability
+CVE-2018-0802,Microsoft Office Memory Corruption Vulnerability
+CVE-2018-10562,Dasan GPON Routers Command Injection Vulnerability
+CVE-2018-11138,Quest KACE System Management Appliance Remote Command Execution Vulnerability
+CVE-2018-1273,VMware Tanzu Spring Data Commons Property Binder Vulnerability
+CVE-2018-13374,Fortinet FortiOS and FortiADC Improper Access Control Vulnerability
+CVE-2018-13379,Fortinet FortiOS SSL VPN Path Traversal Vulnerability
+CVE-2018-13382,Fortinet FortiOS and FortiProxy Improper Authorization
+CVE-2018-13383,Fortinet FortiOS and FortiProxy Out-of-bounds Write
+CVE-2018-15982,Adobe Flash Player Use-After-Free Vulnerability
+CVE-2018-19320,GIGABYTE Multiple Products Unspecified Vulnerability
+CVE-2018-19321,GIGABYTE Multiple Products Privilege Escalation Vulnerability
+CVE-2018-19322,GIGABYTE Multiple Products Code Execution Vulnerability
+CVE-2018-19323,GIGABYTE Multiple Products Privilege Escalation Vulnerability
+CVE-2018-19943,QNAP NAS File Station Cross-Site Scripting Vulnerability
+CVE-2018-19949,QNAP NAS File Station Command Injection Vulnerability
+CVE-2018-19953,QNAP NAS File Station Cross-Site Scripting Vulnerability
+CVE-2018-20250,WinRAR Absolute Path Traversal Vulnerability
+CVE-2018-20753,Kaseya VSA Remote Code Execution Vulnerability
+CVE-2018-2380,SAP Customer Relationship Management (CRM) Path Traversal Vulnerability
+CVE-2018-4878,Adobe Flash Player Use-After-Free Vulnerability
+CVE-2018-6530,D-Link Multiple Routers OS Command Injection Vulnerability
+CVE-2018-6789,Exim Buffer Overflow Vulnerability
+CVE-2018-6882,Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability
+CVE-2018-7600,Drupal Core Remote Code Execution Vulnerability
+CVE-2018-7602,Drupal Core Remote Code Execution Vulnerability
+CVE-2018-8120,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2018-8174,Microsoft Windows VBScript Engine Out-of-Bounds Write Vulnerability
+CVE-2018-8405,Microsoft DirectX Graphics Kernel Privilege Escalation Vulnerability
+CVE-2018-8406,Microsoft DirectX Graphics Kernel Privilege Escalation Vulnerability
+CVE-2018-8440,Microsoft Windows Privilege Escalation Vulnerability
+CVE-2018-8453,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2018-8581,Microsoft Exchange Server Privilege Escalation Vulnerability
+CVE-2018-8639,Microsoft Windows Win32k Improper Resource Shutdown or Release Vulnerability
+CVE-2019-0543,Microsoft Windows Privilege Escalation Vulnerability
+CVE-2019-0604,Microsoft SharePoint Remote Code Execution Vulnerability
+CVE-2019-0708,Microsoft Remote Desktop Services Remote Code Execution Vulnerability
+CVE-2019-0752,Microsoft Internet Explorer Type Confusion Vulnerability
+CVE-2019-0803,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2019-0841,Microsoft Windows AppX Deployment Service (AppXSVC) Privilege Escalation Vulnerability
+CVE-2019-0859,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2019-1064,Microsoft Windows AppX Deployment Service (AppXSVC) Privilege Escalation Vulnerability
+CVE-2019-1069,Microsoft Task Scheduler Privilege Escalation Vulnerability
+CVE-2019-11043,PHP FastCGI Process Manager (FPM) Buffer Overflow Vulnerability
+CVE-2019-1129,Microsoft Windows AppX Deployment Service (AppXSVC) Privilege Escalation Vulnerability
+CVE-2019-1130,Microsoft Windows AppX Deployment Service Privilege Escalation Vulnerability
+CVE-2019-11510,Ivanti Pulse Connect Secure Arbitrary File Read Vulnerability
+CVE-2019-11539,Ivanti Pulse Connect Secure and Policy Secure Command Injection Vulnerability
+CVE-2019-11580,Atlassian Crowd and Crowd Data Center Remote Code Execution Vulnerability
+CVE-2019-11634,Citrix Workspace Application and Receiver for Windows Remote Code Execution Vulnerability
+CVE-2019-1215,Microsoft Windows Privilege Escalation Vulnerability
+CVE-2019-1253,Microsoft Windows AppX Deployment Server Privilege Escalation Vulnerability
+CVE-2019-1315,Microsoft Windows Error Reporting Manager Privilege Escalation Vulnerability
+CVE-2019-1322,Microsoft Windows Privilege Escalation Vulnerability
+CVE-2019-13608,Citrix StoreFront Server XML External Entity (XXE) Processing Vulnerability
+CVE-2019-1367,Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability
+CVE-2019-1385,Microsoft Windows AppX Deployment Extensions Privilege Escalation Vulnerability
+CVE-2019-1388,Microsoft Windows Certificate Dialog Privilege Escalation Vulnerability
+CVE-2019-1405,Microsoft Windows Universal Plug and Play (UPnP) Service Privilege Escalation Vulnerability
+CVE-2019-1458,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2019-15107,Webmin Command Injection Vulnerability
+CVE-2019-1579,Palo Alto Networks PAN-OS Remote Code Execution Vulnerability
+CVE-2019-16057,D-Link DNS-320 Remote Code Execution Vulnerability
+CVE-2019-18935,Progress Telerik UI for ASP.NET AJAX Deserialization of Untrusted Data Vulnerability
+CVE-2019-19781,"Citrix ADC, Gateway, and SD-WAN WANOP Appliance Code Execution Vulnerability"
+CVE-2019-2725,"Oracle WebLogic Server, Injection"
+CVE-2019-3396,Atlassian Confluence Server and Data Center Server-Side Template Injection Vulnerability
+CVE-2019-5544,VMware ESXi and Horizon DaaS OpenSLP Heap-Based Buffer Overflow Vulnerability
+CVE-2019-5591,Fortinet FortiOS Default Configuration Vulnerability
+CVE-2019-6693,Fortinet FortiOS Use of Hard-Coded Credentials Vulnerability
+CVE-2019-7192,QNAP Photo Station Improper Access Control Vulnerability
+CVE-2019-7193,QNAP QTS Improper Input Validation Vulnerability
+CVE-2019-7194,QNAP Photo Station Path Traversal Vulnerability
+CVE-2019-7195,QNAP Photo Station Path Traversal Vulnerability
+CVE-2019-7481,SonicWall SMA100 SQL Injection Vulnerability
+CVE-2020-0618,Microsoft SQL Server Reporting Services Remote Code Execution Vulnerability
+CVE-2020-0638,Microsoft Update Notification Manager Privilege Escalation Vulnerability
+CVE-2020-0688,Microsoft Exchange Server Validation Key Remote Code Execution Vulnerability
+CVE-2020-0787,Microsoft Windows Background Intelligent Transfer Service (BITS) Improper Privilege Management Vulnerability
+CVE-2020-0796,Microsoft SMBv3 Remote Code Execution Vulnerability
+CVE-2020-0878,Microsoft Edge and Internet Explorer Memory Corruption Vulnerability
+CVE-2020-0968,Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability
+CVE-2020-12271,Sophos SFOS SQL Injection Vulnerability
+CVE-2020-12812,Fortinet FortiOS SSL VPN Improper Authentication Vulnerability
+CVE-2020-1472,Microsoft Netlogon Privilege Escalation Vulnerability
+CVE-2020-2021,Palo Alto Networks PAN-OS Authentication Bypass Vulnerability
+CVE-2020-29574,CyberoamOS (CROS) SQL Injection Vulnerability
+CVE-2020-3153,Cisco AnyConnect Secure Mobility Client for Windows Uncontrolled Search Path Vulnerability
+CVE-2020-3259,Cisco ASA and FTD Information Disclosure Vulnerability
+CVE-2020-3433,Cisco AnyConnect Secure Mobility Client for Windows DLL Hijacking Vulnerability
+CVE-2020-3580,Cisco ASA and FTD Cross-Site Scripting (XSS) Vulnerability
+CVE-2020-3992,VMware ESXi OpenSLP Use-After-Free Vulnerability
+CVE-2020-5135,SonicWall SonicOS Buffer Overflow Vulnerability
+CVE-2020-5902,F5 BIG-IP Traffic Management User Interface (TMUI) Remote Code Execution Vulnerability
+CVE-2021-1675,Microsoft Windows Print Spooler Remote Code Execution Vulnerability
+CVE-2021-1732,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2021-20016,SonicWall SSLVPN SMA100 SQL Injection Vulnerability
+CVE-2021-20021,SonicWall Email Security Improper Privilege Management Vulnerability
+CVE-2021-20022,SonicWall Email Security Unrestricted Upload of File Vulnerability
+CVE-2021-20023,SonicWall Email Security Path Traversal Vulnerability
+CVE-2021-20028,SonicWall Secure Remote Access (SRA) SQL Injection Vulnerability
+CVE-2021-20038,SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability
+CVE-2021-21972,VMware vCenter Server Remote Code Execution Vulnerability
+CVE-2021-21975,VMware Server Side Request Forgery in vRealize Operations Manager API
+CVE-2021-21985,VMware vCenter Server Improper Input Validation Vulnerability
+CVE-2021-22005,VMware vCenter Server File Upload Vulnerability
+CVE-2021-22205,GitLab Community and Enterprise Editions Remote Code Execution Vulnerability
+CVE-2021-22893,Ivanti Pulse Connect Secure Use-After-Free Vulnerability
+CVE-2021-22941,Citrix ShareFile Improper Access Control Vulnerability
+CVE-2021-22986,F5 BIG-IP and BIG-IQ Centralized Management iControl REST Remote Code Execution Vulnerability
+CVE-2021-26084,Atlassian Confluence Server and Data Center Object-Graph Navigation Language (OGNL) Injection Vulnerability
+CVE-2021-26085,Atlassian Confluence Server Pre-Authorization Arbitrary File Read Vulnerability
+CVE-2021-26411,Microsoft Internet Explorer Memory Corruption Vulnerability
+CVE-2021-26855,Microsoft Exchange Server Remote Code Execution Vulnerability
+CVE-2021-26857,Microsoft Exchange Server Remote Code Execution Vulnerability
+CVE-2021-26858,Microsoft Exchange Server Remote Code Execution Vulnerability
+CVE-2021-27065,Microsoft Exchange Server Remote Code Execution Vulnerability
+CVE-2021-27101,Accellion FTA SQL Injection Vulnerability
+CVE-2021-27102,Accellion FTA OS Command Injection Vulnerability
+CVE-2021-27103,Accellion FTA Server-Side Request Forgery (SSRF) Vulnerability
+CVE-2021-27104,Accellion FTA OS Command Injection Vulnerability
+CVE-2021-27876,Veritas Backup Exec Agent File Access Vulnerability
+CVE-2021-27877,Veritas Backup Exec Agent Improper Authentication Vulnerability
+CVE-2021-27878,Veritas Backup Exec Agent Command Execution Vulnerability
+CVE-2021-28799,QNAP NAS Improper Authorization Vulnerability
+CVE-2021-30116,Kaseya Virtual System/Server Administrator (VSA) Information Disclosure Vulnerability
+CVE-2021-31207,Microsoft Exchange Server Security Feature Bypass Vulnerability
+CVE-2021-3129,Laravel Ignition File Upload Vulnerability
+CVE-2021-34473,Microsoft Exchange Server Remote Code Execution Vulnerability
+CVE-2021-34523,Microsoft Exchange Server Privilege Escalation Vulnerability
+CVE-2021-34527,Microsoft Windows Print Spooler Remote Code Execution Vulnerability
+CVE-2021-35211,SolarWinds Serv-U Remote Code Execution Vulnerability
+CVE-2021-35464,ForgeRock Access Management (AM) Core Server Remote Code Execution Vulnerability
+CVE-2021-36942,Microsoft Windows Local Security Authority (LSA) Spoofing Vulnerability
+CVE-2021-36955,Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability
+CVE-2021-38646,Microsoft Office Access Connectivity Engine Remote Code Execution Vulnerability
+CVE-2021-38647,Microsoft Open Management Infrastructure (OMI) Remote Code Execution Vulnerability
+CVE-2021-4034,Red Hat Polkit Out-of-Bounds Read and Write Vulnerability
+CVE-2021-40438,Apache HTTP Server-Side Request Forgery (SSRF)
+CVE-2021-40444,Microsoft MSHTML Remote Code Execution Vulnerability
+CVE-2021-40449,Microsoft Windows Win32k Privilege Escalation Vulnerability
+CVE-2021-40539,Zoho ManageEngine ADSelfService Plus Authentication Bypass Vulnerability
+CVE-2021-41379,Microsoft Windows Installer Privilege Escalation Vulnerability
+CVE-2021-41773,Apache HTTP Server Path Traversal Vulnerability
+CVE-2021-42013,Apache HTTP Server Path Traversal Vulnerability
+CVE-2021-42237,Sitecore XP Remote Command Execution Vulnerability
+CVE-2021-42258,BQE BillQuick Web Suite SQL Injection Vulnerability
+CVE-2021-42278,Microsoft Active Directory Domain Services Privilege Escalation Vulnerability
+CVE-2021-42287,Microsoft Active Directory Domain Services Privilege Escalation Vulnerability
+CVE-2021-42321,Microsoft Exchange Server Remote Code Execution Vulnerability
+CVE-2021-43226,Microsoft Windows Privilege Escalation Vulnerability
+CVE-2021-43890,Microsoft Windows AppX Installer Spoofing Vulnerability
+CVE-2021-44228,Apache Log4j2 Remote Code Execution Vulnerability
+CVE-2021-44529,Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) Code Injection Vulnerability
+CVE-2021-45046,Apache Log4j2 Deserialization of Untrusted Data Vulnerability
+CVE-2022-1388,F5 BIG-IP Missing Authentication Vulnerability
+CVE-2022-21587,Oracle E-Business Suite Unspecified Vulnerability
+CVE-2022-21882,Microsoft Win32k Privilege Escalation Vulnerability
+CVE-2022-21999,Microsoft Windows Print Spooler Privilege Escalation Vulnerability
+CVE-2022-2294,WebRTC Heap Buffer Overflow Vulnerability
+CVE-2022-22954,VMware Workspace ONE Access and Identity Manager Server-Side Template Injection Vulnerability
+CVE-2022-24521,Microsoft Windows CLFS Driver Privilege Escalation Vulnerability
+CVE-2022-24682,Synacor Zimbra Collaborate Suite (ZCS) Cross-Site Scripting Vulnerability
+CVE-2022-24990,TerraMaster OS Remote Command Execution Vulnerability
+CVE-2022-26134,Atlassian Confluence Server and Data Center Remote Code Execution Vulnerability
+CVE-2022-26352,dotCMS Unrestricted Upload of File Vulnerability
+CVE-2022-26500,Veeam Backup & Replication Remote Code Execution Vulnerability
+CVE-2022-26501,Veeam Backup & Replication Remote Code Execution Vulnerability
+CVE-2022-27593,QNAP Photo Station Externally Controlled Reference Vulnerability
+CVE-2022-27924,Synacor Zimbra Collaboration Suite (ZCS) Command Injection Vulnerability
+CVE-2022-27925,Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability
+CVE-2022-29464,WSO2 Multiple Products Unrestrictive Upload of File Vulnerability
+CVE-2022-29499,Mitel MiVoice Connect Data Validation Vulnerability
+CVE-2022-30190,Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability
+CVE-2022-30333,RARLAB UnRAR Directory Traversal Vulnerability
+CVE-2022-31199,Netwrix Auditor Insecure Object Deserialization Vulnerability
+CVE-2022-36537,ZK Framework AuUploader Unspecified Vulnerability
+CVE-2022-37042,Synacor Zimbra Collaboration Suite (ZCS) Authentication Bypass Vulnerability
+CVE-2022-37969,Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability
+CVE-2022-40684,Fortinet Multiple Products Authentication Bypass Vulnerability
+CVE-2022-40765,Mitel MiVoice Connect Command Injection Vulnerability
+CVE-2022-41040,Microsoft Exchange Server Server-Side Request Forgery Vulnerability
+CVE-2022-41073,Microsoft Windows Print Spooler Privilege Escalation Vulnerability
+CVE-2022-41080,Microsoft Exchange Server Privilege Escalation Vulnerability
+CVE-2022-41082,Microsoft Exchange Server Remote Code Execution Vulnerability
+CVE-2022-41091,Microsoft Windows Mark of the Web (MOTW) Security Feature Bypass Vulnerability
+CVE-2022-41223,Mitel MiVoice Connect Code Injection Vulnerability
+CVE-2022-41352,Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability
+CVE-2022-42475,Fortinet FortiOS Heap-Based Buffer Overflow Vulnerability
+CVE-2022-44698,Microsoft Defender SmartScreen Security Feature Bypass Vulnerability
+CVE-2022-47966,Zoho ManageEngine Multiple Products Remote Code Execution Vulnerability
+CVE-2022-47986,IBM Aspera Faspex Code Execution Vulnerability
+CVE-2023-0669,Fortra GoAnywhere MFT Remote Code Execution Vulnerability
+CVE-2023-20269,Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability
+CVE-2023-21529,Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability
+CVE-2023-22515,Atlassian Confluence Data Center and Server Broken Access Control Vulnerability
+CVE-2023-22518,Atlassian Confluence Data Center and Server Improper Authorization Vulnerability
+CVE-2023-22527,Atlassian Confluence Data Center and Server Template Injection Vulnerability
+CVE-2023-23376,Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability
+CVE-2023-24880,Microsoft Windows SmartScreen Security Feature Bypass Vulnerability
+CVE-2023-24955,Microsoft SharePoint Server Code Injection Vulnerability
+CVE-2023-27350,PaperCut MF/NG Improper Access Control Vulnerability
+CVE-2023-27351,PaperCut NG/MF Improper Authentication Vulnerability
+CVE-2023-27532,Veeam Backup & Replication Cloud Connect Missing Authentication for Critical Function Vulnerability
+CVE-2023-27997,Fortinet FortiOS and FortiProxy SSL-VPN Heap-Based Buffer Overflow Vulnerability
+CVE-2023-28252,Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability
+CVE-2023-28461,Array Networks AG and vxAG ArrayOS Missing Authentication for Critical Function Vulnerability
+CVE-2023-29300,Adobe ColdFusion Deserialization of Untrusted Data Vulnerability
+CVE-2023-29357,Microsoft SharePoint Server Privilege Escalation Vulnerability
+CVE-2023-34362,Progress MOVEit Transfer SQL Injection Vulnerability
+CVE-2023-35078,Ivanti Endpoint Manager Mobile Authentication Bypass Vulnerability
+CVE-2023-35082,Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core Authentication Bypass Vulnerability
+CVE-2023-3519,Citrix NetScaler ADC and NetScaler Gateway Code Injection Vulnerability
+CVE-2023-36884,Microsoft Windows Search Remote Code Execution Vulnerability
+CVE-2023-38035,Ivanti Sentry Authentication Bypass Vulnerability
+CVE-2023-38203,Adobe ColdFusion Deserialization of Untrusted Data Vulnerability
+CVE-2023-38831,RARLAB WinRAR Code Execution Vulnerability
+CVE-2023-40044,Progress WS_FTP Server Deserialization of Untrusted Data Vulnerability
+CVE-2023-41265,Qlik Sense HTTP Tunneling Vulnerability
+CVE-2023-41266,Qlik Sense Path Traversal Vulnerability
+CVE-2023-42793,JetBrains TeamCity Authentication Bypass Vulnerability
+CVE-2023-43208,NextGen Healthcare Mirth Connect Deserialization of Untrusted Data Vulnerability
+CVE-2023-46604,Apache ActiveMQ Deserialization of Untrusted Data Vulnerability
+CVE-2023-46747,F5 BIG-IP Configuration Utility Authentication Bypass Vulnerability
+CVE-2023-46805,Ivanti Connect Secure and Policy Secure Authentication Bypass Vulnerability
+CVE-2023-47246,SysAid Server Path Traversal Vulnerability
+CVE-2023-48365,Qlik Sense HTTP Tunneling Vulnerability
+CVE-2023-48788,Fortinet FortiClient EMS SQL Injection Vulnerability
+CVE-2023-4966,Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability
+CVE-2024-0012,Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability
+CVE-2024-1086,Linux Kernel Use-After-Free Vulnerability
+CVE-2024-11667,Zyxel Multiple Firewalls Path Traversal Vulnerability
+CVE-2024-1708,ConnectWise ScreenConnect Path Traversal Vulnerability
+CVE-2024-1709,ConnectWise ScreenConnect Authentication Bypass Vulnerability
+CVE-2024-21338,Microsoft Windows Kernel Exposed IOCTL with Insufficient Access Control Vulnerability
+CVE-2024-21412,Microsoft Windows Internet Shortcut Files Security Feature Bypass Vulnerability
+CVE-2024-21762,Fortinet FortiOS Out-of-Bound Write Vulnerability
+CVE-2024-21887,Ivanti Connect Secure and Policy Secure Command Injection Vulnerability
+CVE-2024-21893,"Ivanti Connect Secure, Policy Secure, and Neurons Server-Side Request Forgery (SSRF) Vulnerability"
+CVE-2024-23692,Rejetto HTTP File Server Improper Neutralization of Special Elements Used in a Template Engine Vulnerability
+CVE-2024-23897,Jenkins Command Line Interface (CLI) Path Traversal Vulnerability
+CVE-2024-24919,Check Point Quantum Security Gateways Information Disclosure Vulnerability
+CVE-2024-26169,Microsoft Windows Error Reporting Service Improper Privilege Management Vulnerability
+CVE-2024-27198,JetBrains TeamCity Authentication Bypass Vulnerability
+CVE-2024-27199,JetBrains TeamCity Relative Path Traversal Vulnerability
+CVE-2024-30051,Microsoft DWM Core Library Privilege Escalation Vulnerability
+CVE-2024-30088,Microsoft Windows Kernel TOCTOU Race Condition Vulnerability
+CVE-2024-3400,Palo Alto Networks PAN-OS Command Injection Vulnerability
+CVE-2024-37085,VMware ESXi Authentication Bypass Vulnerability
+CVE-2024-38094,Microsoft SharePoint Deserialization Vulnerability
+CVE-2024-40711,Veeam Backup and Replication Deserialization Vulnerability
+CVE-2024-40766,SonicWall SonicOS Improper Access Control Vulnerability
+CVE-2024-41713,Mitel MiCollab Path Traversal Vulnerability
+CVE-2024-4577,PHP-CGI OS Command Injection Vulnerability
+CVE-2024-49039,Microsoft Windows Task Scheduler Privilege Escalation Vulnerability
+CVE-2024-50623,Cleo Multiple Products Unrestricted File Upload Vulnerability
+CVE-2024-51378,CyberPanel Incorrect Default Permissions Vulnerability
+CVE-2024-51567,CyberPanel Incorrect Default Permissions Vulnerability
+CVE-2024-53704,SonicWall SonicOS SSLVPN Improper Authentication Vulnerability
+CVE-2024-55550,Mitel MiCollab Path Traversal Vulnerability
+CVE-2024-55591,Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability
+CVE-2024-55956,Cleo Multiple Products Unauthenticated File Upload Vulnerability
+CVE-2024-57726,SimpleHelp Missing Authorization Vulnerability
+CVE-2024-57727,SimpleHelp Path Traversal Vulnerability
+CVE-2024-57728,SimpleHelp Path Traversal Vulnerability
+CVE-2024-6670,Progress WhatsUp Gold SQL Injection Vulnerability
+CVE-2024-9474,Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability
+CVE-2024-9680,Mozilla Firefox Use-After-Free Vulnerability
+CVE-2025-0282,"Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability"
+CVE-2025-10035,Fortra GoAnywhere MFT Deserialization of Untrusted Data Vulnerability
+CVE-2025-14733,WatchGuard Firebox Out of Bounds Write Vulnerability
+CVE-2025-22225,VMware ESXi Arbitrary Write Vulnerability
+CVE-2025-22457,"Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability"
+CVE-2025-23006,SonicWall SMA1000 Appliances Deserialization Vulnerability
+CVE-2025-24472,Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability
+CVE-2025-26399,SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability
+CVE-2025-26633,Microsoft Windows Management Console (MMC) Improper Neutralization Vulnerability
+CVE-2025-29824,Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability
+CVE-2025-31161,CrushFTP Authentication Bypass Vulnerability
+CVE-2025-31324,SAP NetWeaver Unrestricted File Upload Vulnerability
+CVE-2025-3248,Langflow Missing Authentication Vulnerability
+CVE-2025-42999,SAP NetWeaver Deserialization Vulnerability
+CVE-2025-49704,Microsoft SharePoint Code Injection Vulnerability
+CVE-2025-49706,Microsoft SharePoint Improper Authentication Vulnerability
+CVE-2025-52691,SmarterTools SmarterMail Unrestricted Upload of File with Dangerous Type Vulnerability
+CVE-2025-53770,Microsoft SharePoint Deserialization of Untrusted Data Vulnerability
+CVE-2025-55182,Meta React Server Components Remote Code Execution Vulnerability
+CVE-2025-5777,Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability
+CVE-2025-60710,Microsoft Windows Link Following Vulnerability
+CVE-2025-61882,Oracle E-Business Suite Unspecified Vulnerability
+CVE-2025-61884,Oracle E-Business Suite Server-Side Request Forgery (SSRF) Vulnerability
+CVE-2025-8088,RARLAB WinRAR Path Traversal Vulnerability
+CVE-2026-0257,Palo Alto Networks PAN-OS Authentication Bypass Vulnerability
+CVE-2026-12569,PTC Windchill and FlexPLM Improper Input Validation Vulnerability
+CVE-2026-15409,SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability
+CVE-2026-15410,SonicWall SMA1000 Appliances Code Injection Vulnerability
+CVE-2026-1731,BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability
+CVE-2026-20131,Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulnerability
+CVE-2026-20316,Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability
+CVE-2026-23760,SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability
+CVE-2026-24423,SmarterTools SmarterMail Missing Authentication for Critical Function Vulnerability
+CVE-2026-33825,Microsoft Defender Insufficient Granularity of Access Control Vulnerability
+CVE-2026-35273,Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability
+CVE-2026-41940,WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability
+CVE-2026-45321,TanStack Unspecified Vulnerability
+CVE-2026-45659,Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability
+CVE-2026-48027,Nx Console Embedded Malicious Code Vulnerability
+CVE-2026-50751,Check Point Security Gateway Improper Authentication Vulnerability
+CVE-2026-59310,Broadcom VMware vCenter Path Traversal Vulnerability
+CVE-2026-63077,JetBrains TeamCity Deserialization of Untrusted Data Vulnerability

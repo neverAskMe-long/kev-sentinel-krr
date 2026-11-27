@@ -1,0 +1,16 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: aggregation + property path.  Answers: CQ10
+# Number of exploited vulnerabilities under each top-level CWE pillar.
+SELECT ?pillarId ?pillarName (COUNT(DISTINCT ?v) AS ?vulnCount)
+WHERE {
+  ?v kev:hasWeakness ?w .
+  ?w kev:isChildOf* ?pillar .
+  ?pillar a kev:WeaknessPillar ;
+          kev:cweId ?pillarId ;
+          rdfs:label ?pillarName .
+}
+GROUP BY ?pillarId ?pillarName
+ORDER BY DESC(?vulnCount)

@@ -1,0 +1,17 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: property path (kev:isChildOf*, zero or more hops).  Answers: CQ1 WITHOUT reasoning
+# Cisco exploited vulnerabilities whose weakness is CWE-284 or any weakness below it.
+SELECT DISTINCT ?cve ?name ?cweId
+WHERE {
+  ?v kev:cveId ?cve ;
+     kev:vulnerabilityName ?name ;
+     kev:affectsProduct ?p ;
+     kev:hasWeakness ?w .
+  ?p kev:hasVendor <http://example.org/kevsentinel/data/vendor/cisco> .
+  ?w kev:cweId ?cweId ;
+     kev:isChildOf* <http://example.org/kevsentinel/data/cwe/CWE-284> .
+}
+ORDER BY ?cve

@@ -1,0 +1,14 @@
+cve,name
+CVE-2019-1653,Cisco Small Business RV320 and RV325 Routers Information Disclosure Vulnerability
+CVE-2022-20775,Cisco SD-WAN Path Traversal Vulnerability
+CVE-2022-20821,Cisco IOS XR Open Port Vulnerability
+CVE-2023-20198,Cisco IOS XE Web UI Privilege Escalation Vulnerability
+CVE-2023-20269,Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability
+CVE-2025-20362,Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability
+CVE-2026-20079,Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability
+CVE-2026-20122,Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability
+CVE-2026-20127,Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability
+CVE-2026-20128,Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability
+CVE-2026-20182,Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability
+CVE-2026-20316,Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability
+CVE-2026-76460,Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability

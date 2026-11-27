@@ -1,0 +1,17 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: FILTER on dates.  Answers: CQ11
+# Vulnerabilities added to KEV in 2025 whose due date falls before 1 Jan 2026.
+SELECT ?cve ?name ?added ?due
+WHERE {
+  ?v a kev:Vulnerability ;
+     kev:cveId ?cve ;
+     kev:vulnerabilityName ?name ;
+     kev:addedToKevOn ?added ;
+     kev:dueDate ?due .
+  FILTER (?added >= "2025-01-01"^^xsd:date && ?added < "2026-01-01"^^xsd:date)
+  FILTER (?due < "2026-01-01"^^xsd:date)
+}
+ORDER BY ?added

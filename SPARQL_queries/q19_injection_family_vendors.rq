@@ -1,0 +1,16 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: multi-hop + aggregation + property path.  Answers: CQ2
+# Vendors with exploited vulnerabilities whose weakness is CWE-74 (Injection) or below, with counts.
+SELECT ?vendorName (COUNT(DISTINCT ?v) AS ?vulnCount)
+WHERE {
+  ?v kev:hasWeakness ?w ;
+     kev:affectsProduct ?p .
+  ?w kev:isChildOf* <http://example.org/kevsentinel/data/cwe/CWE-74> .
+  ?p kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+}
+GROUP BY ?vendorName
+ORDER BY DESC(?vulnCount)

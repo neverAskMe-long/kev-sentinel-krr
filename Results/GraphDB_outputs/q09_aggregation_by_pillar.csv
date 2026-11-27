@@ -1,0 +1,11 @@
+pillarId,pillarName,vulnCount
+CWE-664,Improper Control of a Resource Through its Lifetime,870
+CWE-707,Improper Neutralization,442
+CWE-284,Improper Access Control,275
+CWE-693,Protection Mechanism Failure,71
+CWE-710,Improper Adherence to Coding Standards,38
+CWE-691,Insufficient Control Flow Management,25
+CWE-682,Incorrect Calculation,21
+CWE-703,Improper Check or Handling of Exceptional Conditions,20
+CWE-697,Incorrect Comparison,6
+CWE-435,Improper Interaction Between Multiple Correctly-Behaving Entities,6

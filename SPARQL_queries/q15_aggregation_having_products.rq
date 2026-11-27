@@ -1,0 +1,17 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: aggregation with HAVING.  Answers: CQ12
+# Products with more than 5 exploited vulnerabilities. (Lower the threshold when testing on the small sample.)
+SELECT ?vendorName ?productName (COUNT(DISTINCT ?v) AS ?vulnCount)
+WHERE {
+  ?v a kev:Vulnerability ;
+     kev:affectsProduct ?p .
+  ?p rdfs:label ?productName ;
+     kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+}
+GROUP BY ?vendorName ?productName
+HAVING (COUNT(DISTINCT ?v) > 5)
+ORDER BY DESC(?vulnCount)

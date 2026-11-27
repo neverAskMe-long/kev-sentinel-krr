@@ -1,0 +1,44 @@
+vendorName,productName,vulnCount
+Microsoft,Windows,175
+Apple,Multiple Products,55
+Google,Chromium V8,41
+Microsoft,Internet Explorer,36
+Adobe,Flash Player,33
+Linux,Kernel,32
+Microsoft,Office,29
+Microsoft,Win32k,25
+Synacor,Zimbra Collaboration Suite (ZCS),17
+Microsoft,Exchange Server,17
+Adobe,ColdFusion,16
+Cisco,IOS and IOS XE Software,14
+Adobe,Acrobat and Reader,13
+Palo Alto Networks,PAN-OS,13
+Samsung,Mobile Devices,13
+Oracle,WebLogic Server,12
+Apple,"iOS, iPadOS, and macOS",11
+Qualcomm,Multiple Chipsets,11
+SAP,NetWeaver,10
+Cisco,IOS Software,10
+Microsoft,SharePoint,10
+Fortinet,FortiOS,9
+VMware,vCenter Server,9
+Adobe,Reader and Acrobat,8
+Apple,iOS,8
+Oracle,Java SE,7
+Ivanti,Pulse Connect Secure,7
+Roundcube,Webmail,7
+Juniper,Junos OS,7
+Fortinet,Multiple Products,7
+Ivanti,Endpoint Manager Mobile (EPMM),7
+Cisco,IOS XR,6
+Oracle,Fusion Middleware,6
+Mozilla,Firefox and Thunderbird,6
+Apache,Struts,6
+Apache,Tomcat,6
+Zoho,ManageEngine,6
+Apple,macOS,6
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),6
+Google,Chromium,6
+Arm,Mali Graphics Processing Unit (GPU),6
+Android,Framework,6
+Citrix,NetScaler,6

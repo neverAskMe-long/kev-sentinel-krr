@@ -1,0 +1,97 @@
+vendorName,productName,cve,cweId,cweName,parentId,parentName
+Cisco,IOS,CVE-2008-4128,CWE-352,Cross-Site Request Forgery,CWE-345,Insufficient Verification of Data Authenticity
+Cisco,IOS XR,CVE-2009-2055,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS XR,CVE-2010-3035,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,Adaptive Security Appliance (ASA),CVE-2014-2120,CWE-79,Improper Neutralization of Input During Web Page Generation,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component
+Cisco,Prime Data Center Network Manager (DCNM),CVE-2015-0666,CWE-22,Improper Limitation of a Pathname to a Restricted Directory,CWE-706,Use of Incorrectly-Resolved Name or Reference
+Cisco,Adaptive Security Appliance (ASA),CVE-2016-6366,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,Adaptive Security Appliance (ASA),CVE-2016-6367,CWE-77,Improper Neutralization of Special Elements used in a Command,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component
+Cisco,"IOS, IOS XR, and IOS XE",CVE-2016-6415,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor,CWE-668,Exposure of Resource to Wrong Sphere
+Cisco,IOS Software,CVE-2017-12233,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS Software,CVE-2017-12234,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS Software,CVE-2017-12235,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS and IOS XE Software,CVE-2017-12240,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS XE Software,CVE-2017-12319,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS and IOS XE,CVE-2017-3881,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS and IOS XE Software,CVE-2017-6736,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS and IOS XE Software,CVE-2017-6737,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS and IOS XE Software,CVE-2017-6738,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS and IOS XE Software,CVE-2017-6739,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS and IOS XE Software,CVE-2017-6740,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS and IOS XE Software,CVE-2017-6742,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS and IOS XE Software,CVE-2017-6743,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS Software,CVE-2017-6744,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,VPN Routers,CVE-2018-0125,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,Secure Access Control System (ACS),CVE-2018-0147,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS and IOS XE Software,CVE-2018-0151,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS Software and Cisco IOS XE Software,CVE-2018-0158,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS Software and Cisco IOS XE Software,CVE-2018-0159,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,"IOS, XR, and XE Software",CVE-2018-0167,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,IOS and IOS XE,CVE-2018-0171,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS and IOS XE Software,CVE-2018-0172,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS and IOS XE Software,CVE-2018-0173,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS XE Software,CVE-2018-0174,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,"IOS, XR, and XE Software",CVE-2018-0175,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer,CWE-118,Incorrect Access of Indexable Resource
+Cisco,Adaptive Security Appliance (ASA),CVE-2018-0296,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,RV Series Routers,CVE-2019-15271,CWE-502,Deserialization of Untrusted Data,CWE-913,Improper Control of Dynamically-Managed Code Resources
+Cisco,Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers,CVE-2019-1652,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS XR,CVE-2020-3118,CWE-134,Use of Externally-Controlled Format String,CWE-668,Exposure of Resource to Wrong Sphere
+Cisco,AnyConnect Secure,CVE-2020-3153,CWE-427,Uncontrolled Search Path Element,CWE-668,Exposure of Resource to Wrong Sphere
+Cisco,Cisco IP Phones,CVE-2020-3161,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),CVE-2020-3259,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor,CWE-668,Exposure of Resource to Wrong Sphere
+Cisco,AnyConnect Secure,CVE-2020-3433,CWE-427,Uncontrolled Search Path Element,CWE-668,Exposure of Resource to Wrong Sphere
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),CVE-2020-3452,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,IOS XR,CVE-2020-3566,CWE-400,Uncontrolled Resource Consumption,CWE-664,Improper Control of a Resource Through its Lifetime
+Cisco,IOS XR,CVE-2020-3569,CWE-400,Uncontrolled Resource Consumption,CWE-664,Improper Control of a Resource Through its Lifetime
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),CVE-2020-3580,CWE-79,Improper Neutralization of Input During Web Page Generation,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component
+Cisco,HyperFlex HX,CVE-2021-1497,CWE-78,Improper Neutralization of Special Elements used in an OS Command,CWE-77,Improper Neutralization of Special Elements used in a Command
+Cisco,HyperFlex HX,CVE-2021-1498,CWE-78,Improper Neutralization of Special Elements used in an OS Command,CWE-77,Improper Neutralization of Special Elements used in a Command
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20699,CWE-785,Use of Path Manipulation Function without Maximum-sized Buffer,CWE-676,Use of Potentially Dangerous Function
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20699,CWE-785,Use of Path Manipulation Function without Maximum-sized Buffer,CWE-787,Out-of-bounds Write
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20700,CWE-121,Stack-based Buffer Overflow,CWE-787,Out-of-bounds Write
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20700,CWE-121,Stack-based Buffer Overflow,CWE-788,Access of Memory Location After End of Buffer
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20701,CWE-121,Stack-based Buffer Overflow,CWE-787,Out-of-bounds Write
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20701,CWE-121,Stack-based Buffer Overflow,CWE-788,Access of Memory Location After End of Buffer
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20703,CWE-347,Improper Verification of Cryptographic Signature,CWE-345,Insufficient Verification of Data Authenticity
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20708,CWE-121,Stack-based Buffer Overflow,CWE-787,Out-of-bounds Write
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",CVE-2022-20708,CWE-121,Stack-based Buffer Overflow,CWE-788,Access of Memory Location After End of Buffer
+Cisco,SD-WAN,CVE-2022-20775,CWE-25,Path Traversal: '/../filedir',CWE-23,Relative Path Traversal
+Cisco,SD-WAN,CVE-2022-20775,CWE-282,Improper Ownership Management,CWE-284,Improper Access Control
+Cisco,IOS XR,CVE-2022-20821,CWE-923,Improper Restriction of Communication Channel to Intended Endpoints,CWE-284,Improper Access Control
+Cisco,IOS and IOS XE,CVE-2023-20109,CWE-787,Out-of-bounds Write,CWE-119,Improper Restriction of Operations within the Bounds of a Memory Buffer
+Cisco,Small Business RV Series Routers,CVE-2023-20118,CWE-77,Improper Neutralization of Special Elements used in a Command,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component
+Cisco,IOS XE Web UI,CVE-2023-20198,CWE-420,Unprotected Alternate Channel,CWE-923,Improper Restriction of Communication Channel to Intended Endpoints
+Cisco,Adaptive Security Appliance and Firepower Threat Defense,CVE-2023-20269,CWE-288,Authentication Bypass Using an Alternate Path or Channel,CWE-306,Missing Authentication for Critical Functionality
+Cisco,Cisco IOS XE Web UI,CVE-2023-20273,CWE-78,Improper Neutralization of Special Elements used in an OS Command,CWE-77,Improper Neutralization of Special Elements used in a Command
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),CVE-2024-20353,CWE-835,Loop with Unreachable Exit Condition,CWE-834,Excessive Iteration
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),CVE-2024-20359,CWE-94,Improper Control of Generation of Code,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),CVE-2024-20359,CWE-94,Improper Control of Generation of Code,CWE-913,Improper Control of Dynamically-Managed Code Resources
+Cisco,NX-OS,CVE-2024-20399,CWE-78,Improper Neutralization of Special Elements used in an OS Command,CWE-77,Improper Neutralization of Special Elements used in a Command
+Cisco,Smart Licensing Utility,CVE-2024-20439,CWE-912,Hidden Functionality,CWE-684,Incorrect Provision of Specified Functionality
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),CVE-2024-20481,CWE-772,Missing Release of Resource after Effective Lifetime,CWE-404,Improper Resource Shutdown or Release
+Cisco,Identity Services Engine,CVE-2025-20281,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component,CWE-707,Improper Neutralization
+Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,CVE-2025-20333,CWE-120,Buffer Copy without Checking Size of Input,CWE-787,Out-of-bounds Write
+Cisco,Identity Services Engine,CVE-2025-20337,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component,CWE-707,Improper Neutralization
+Cisco,IOS and IOS XE,CVE-2025-20352,CWE-121,Stack-based Buffer Overflow,CWE-787,Out-of-bounds Write
+Cisco,IOS and IOS XE,CVE-2025-20352,CWE-121,Stack-based Buffer Overflow,CWE-788,Access of Memory Location After End of Buffer
+Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,CVE-2025-20362,CWE-862,Missing Authorization,CWE-285,Improper Authorization
+Cisco,Multiple Products,CVE-2025-20393,CWE-20,Improper Input Validation,CWE-707,Improper Neutralization
+Cisco,Unified Communications Manager,CVE-2026-20045,CWE-94,Improper Control of Generation of Code,CWE-74,Improper Neutralization of Special Elements in Output Used by a Downstream Component
+Cisco,Unified Communications Manager,CVE-2026-20045,CWE-94,Improper Control of Generation of Code,CWE-913,Improper Control of Dynamically-Managed Code Resources
+Cisco,Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management,CVE-2026-20079,CWE-288,Authentication Bypass Using an Alternate Path or Channel,CWE-306,Missing Authentication for Critical Functionality
+Cisco,Catalyst SD-WAN Manger,CVE-2026-20122,CWE-648,Incorrect Use of Privileged APIs,CWE-269,Improper Privilege Management
+Cisco,Catalyst SD-WAN Controller and Manager,CVE-2026-20127,CWE-287,Improper Authentication,CWE-284,Improper Access Control
+Cisco,Catalyst SD-WAN Manager,CVE-2026-20128,CWE-257,Storing Passwords in a Recoverable Format,CWE-522,Insufficiently Protected Credentials
+Cisco,Secure Firewall Management Center (FMC),CVE-2026-20131,CWE-502,Deserialization of Untrusted Data,CWE-913,Improper Control of Dynamically-Managed Code Resources
+Cisco,Catalyst SD-WAN Manager,CVE-2026-20133,CWE-200,Exposure of Sensitive Information to an Unauthorized Actor,CWE-668,Exposure of Resource to Wrong Sphere
+Cisco,Catalyst SD-WAN,CVE-2026-20182,CWE-287,Improper Authentication,CWE-284,Improper Access Control
+Cisco,Unified Communications Manager,CVE-2026-20230,CWE-918,Server-Side Request Forgery,CWE-441,Unintended Proxy or Intermediary
+Cisco,Catalyst SD-WAN Manager,CVE-2026-20245,CWE-116,Improper Encoding or Escaping of Output,CWE-707,Improper Neutralization
+Cisco,Catalyst SD-WAN Manager,CVE-2026-20262,CWE-22,Improper Limitation of a Pathname to a Restricted Directory,CWE-706,Use of Incorrectly-Resolved Name or Reference
+Cisco,Secure Firewall Management Center (FMC),CVE-2026-20316,CWE-259,Use of Hard-coded Password,CWE-798,Use of Hard-coded Credentials
+Cisco,Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD),CVE-2026-20349,CWE-244,Improper Clearing of Heap Memory Before Release,CWE-226,Sensitive Information in Resource Not Removed Before Reuse
+Cisco,Secure Firewall ASA Software and Cisco Secure FTD Software,CVE-2026-76418,CWE-690,Unchecked Return Value to NULL Pointer Dereference,CWE-252,Unchecked Return Value
+Cisco,Identity Services Engine,CVE-2026-76460,CWE-648,Incorrect Use of Privileged APIs,CWE-269,Improper Privilege Management
+Cisco,Secure Email Gateway,CVE-2026-76461,CWE-89,Improper Neutralization of Special Elements used in an SQL Command,CWE-943,Improper Neutralization of Special Elements in Data Query Logic
+Cisco,Catalyst SD-WAN Manager,CVE-2026-76504,CWE-177,Improper Handling of URL Encoding (Hex Encoding),CWE-172,Improper Encoding or Decoding of Data
+Cisco,Secure Email Gateway,CVE-2026-76519,CWE-23,Relative Path Traversal,CWE-22,Improper Limitation of a Pathname to a Restricted Directory

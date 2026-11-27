@@ -1,0 +1,18 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: negation across several hops.  Answers: CQ14
+# Vendors none of whose exploited vulnerabilities has known ransomware use.
+# (Remember: "Unknown" in KEV does not prove the flaw is unused by ransomware.)
+SELECT DISTINCT ?vendorName
+WHERE {
+  ?vendor a kev:Vendor ;
+          rdfs:label ?vendorName .
+  FILTER NOT EXISTS {
+    ?v kev:affectsProduct ?p ;
+       kev:knownRansomwareUse true .
+    ?p kev:hasVendor ?vendor .
+  }
+}
+ORDER BY ?vendorName

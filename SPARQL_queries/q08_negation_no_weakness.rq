@@ -1,0 +1,14 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: negation (FILTER NOT EXISTS).  Answers: CQ13 (the explicit part of the project's Q3)
+# Exploited vulnerabilities with no recorded weakness type.
+SELECT ?cve ?name
+WHERE {
+  ?v a kev:Vulnerability ;
+     kev:cveId ?cve ;
+     kev:vulnerabilityName ?name .
+  FILTER NOT EXISTS { ?v kev:hasWeakness ?w }
+}
+ORDER BY ?cve

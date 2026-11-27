@@ -1,0 +1,17 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: basic graph pattern.  Supports: general browsing (syntax coverage)
+# List the exploited vulnerabilities that affect Cisco products.
+SELECT ?cve ?name ?productName
+WHERE {
+  ?v a kev:Vulnerability ;
+     kev:cveId ?cve ;
+     kev:vulnerabilityName ?name ;
+     kev:affectsProduct ?p .
+  ?p rdfs:label ?productName ;
+     kev:hasVendor <http://example.org/kevsentinel/data/vendor/cisco> .
+}
+ORDER BY ?cve
+LIMIT 100

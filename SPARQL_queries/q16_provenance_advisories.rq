@@ -1,0 +1,17 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: multi-hop + provenance.  Answers: CQ5
+# Advisory links that support Cisco exploited vulnerabilities whose weakness is under CWE-284.
+SELECT DISTINCT ?cve ?advisoryUrl
+WHERE {
+  ?v kev:cveId ?cve ;
+     kev:affectsProduct ?p ;
+     kev:hasWeakness ?w ;
+     kev:hasAdvisory ?a .
+  ?p kev:hasVendor <http://example.org/kevsentinel/data/vendor/cisco> .
+  ?w kev:isChildOf* <http://example.org/kevsentinel/data/cwe/CWE-284> .
+  ?a kev:advisoryUrl ?advisoryUrl .
+}
+ORDER BY ?cve

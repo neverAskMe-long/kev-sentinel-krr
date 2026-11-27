@@ -1,0 +1,493 @@
+otherVendorName,cweId
+ASUS,CWE-287
+ASUS,CWE-78
+Accellion,CWE-20
+Accellion,CWE-78
+Accellion,CWE-89
+Accellion,CWE-918
+Adminer,CWE-918
+Adobe,CWE-119
+Adobe,CWE-120
+Adobe,CWE-20
+Adobe,CWE-200
+Adobe,CWE-22
+Adobe,CWE-284
+Adobe,CWE-399
+Adobe,CWE-502
+Adobe,CWE-787
+Adobe,CWE-79
+Adobe,CWE-94
+Advantive,CWE-89
+Ahsay,CWE-287
+Ahsay,CWE-77
+Ahsay,CWE-78
+Ajax.NET Professional,CWE-502
+Alcatel,CWE-20
+Amcrest,CWE-121
+Android,CWE-20
+Android,CWE-200
+Apache,CWE-116
+Apache,CWE-20
+Apache,CWE-22
+Apache,CWE-284
+Apache,CWE-400
+Apache,CWE-502
+Apache,CWE-74
+Apache,CWE-77
+Apache,CWE-78
+Apache,CWE-918
+Apache,CWE-94
+Apple,CWE-119
+Apple,CWE-120
+Apple,CWE-20
+Apple,CWE-200
+Apple,CWE-287
+Apple,CWE-502
+Apple,CWE-787
+Apple,CWE-79
+Apple,CWE-862
+Arcadyan,CWE-22
+Arcserve,CWE-22
+Arista,CWE-20
+Arista,CWE-78
+Arista,CWE-89
+Arm,CWE-119
+Arm,CWE-787
+Array Networks,CWE-78
+Atlassian,CWE-22
+Atlassian,CWE-74
+Atlassian,CWE-78
+Aviatrix,CWE-25
+Aviatrix,CWE-78
+BQE,CWE-89
+Barracuda Networks,CWE-20
+BerriAI,CWE-287
+BerriAI,CWE-77
+BerriAI,CWE-78
+BerriAI,CWE-89
+BeyondTrust,CWE-77
+BeyondTrust,CWE-78
+Broadcom,CWE-22
+Broadcom,CWE-77
+Broadcom,CWE-787
+Broadcom,CWE-94
+CWP,CWE-78
+Cacti,CWE-74
+Check Point,CWE-200
+Check Point,CWE-22
+Check Point,CWE-287
+Checkbox,CWE-502
+Citrix,CWE-119
+Citrix,CWE-20
+Citrix,CWE-22
+Citrix,CWE-284
+Citrix,CWE-288
+Citrix,CWE-502
+Citrix,CWE-78
+Citrix,CWE-89
+Citrix,CWE-94
+Code Aurora,CWE-119
+Collabora,CWE-78
+Commvault,CWE-22
+ConnectWise,CWE-22
+ConnectWise,CWE-287
+ConnectWise,CWE-288
+ConnectWise,CWE-862
+Craft CMS,CWE-94
+Crestron,CWE-79
+CrushFTP,CWE-420
+D-Link,CWE-119
+D-Link,CWE-120
+D-Link,CWE-22
+D-Link,CWE-352
+D-Link,CWE-77
+D-Link,CWE-78
+D-Link,CWE-79
+D-Link and TRENDnet,CWE-287
+DD-WRT,CWE-121
+Dahua,CWE-287
+Dasan,CWE-287
+Dasan,CWE-78
+Dassault Systèmes,CWE-502
+Dassault Systèmes,CWE-862
+Dassault Systèmes,CWE-94
+Delta Electronics,CWE-787
+Digiever,CWE-862
+DotNetNuke (DNN),CWE-20
+DrayTek,CWE-22
+DrayTek,CWE-78
+Drupal,CWE-20
+Drupal,CWE-502
+Drupal,CWE-89
+EG Secure Solutions,CWE-78
+Edimax,CWE-78
+Elastic,CWE-284
+Elastic,CWE-94
+Embedthis,CWE-20
+Exim,CWE-119
+Exim,CWE-78
+Exim,CWE-787
+F5,CWE-119
+F5,CWE-121
+F5,CWE-22
+F5,CWE-288
+F5,CWE-89
+FXC,CWE-78
+ForgeRock,CWE-502
+Fortinet,CWE-134
+Fortinet,CWE-200
+Fortinet,CWE-22
+Fortinet,CWE-23
+Fortinet,CWE-284
+Fortinet,CWE-287
+Fortinet,CWE-288
+Fortinet,CWE-347
+Fortinet,CWE-78
+Fortinet,CWE-787
+Fortinet,CWE-89
+Fortra,CWE-116
+Fortra,CWE-20
+Fortra,CWE-502
+Fortra,CWE-77
+Fortra,CWE-79
+FreeType,CWE-787
+Fuel CMS,CWE-89
+GNU,CWE-78
+GeoVision,CWE-78
+GitLab,CWE-20
+GitLab,CWE-284
+GitLab,CWE-918
+Gitea,CWE-94
+Gladinet,CWE-284
+Gogs,CWE-22
+Google,CWE-119
+Google,CWE-20
+Google,CWE-787
+Google,CWE-862
+Grafana Labs,CWE-22
+Grafana Labs,CWE-287
+Grandstream,CWE-89
+Hewlett Packard (HP),CWE-94
+Hewlett Packard Enterprise (HPE),CWE-94
+Hikvision,CWE-287
+Hikvision,CWE-78
+Hitachi Vantara,CWE-74
+IBM,CWE-22
+IBM,CWE-502
+IBM,CWE-78
+IBM,CWE-94
+IETF,CWE-400
+Ignite Realtime,CWE-22
+ImageMagick,CWE-20
+ImageMagick,CWE-284
+InduSoft,CWE-22
+Intel,CWE-20
+Ivanti,CWE-121
+Ivanti,CWE-20
+Ivanti,CWE-22
+Ivanti,CWE-287
+Ivanti,CWE-288
+Ivanti,CWE-77
+Ivanti,CWE-78
+Ivanti,CWE-862
+Ivanti,CWE-89
+Ivanti,CWE-918
+Ivanti,CWE-94
+JFrog,CWE-22
+JFrog,CWE-287
+JQuery,CWE-79
+Jenkins,CWE-200
+Jenkins,CWE-502
+JetBrains,CWE-23
+JetBrains,CWE-288
+JetBrains,CWE-502
+Joomla!,CWE-284
+Joomlack,CWE-284
+Juniper,CWE-22
+Juniper,CWE-287
+Kaseya,CWE-89
+Kentico,CWE-22
+Kentico,CWE-288
+Kentico,CWE-502
+Kestra,CWE-287
+Kestra,CWE-78
+Kestra,CWE-918
+Kingsoft,CWE-22
+LG,CWE-78
+Langflow,CWE-94
+Lantronix,CWE-78
+Lantronix,CWE-94
+Laravel,CWE-502
+Laravel,CWE-94
+Libraesva,CWE-77
+Liferay,CWE-502
+Linux,CWE-119
+Linux,CWE-20
+Linux,CWE-282
+Linux,CWE-287
+Linux,CWE-787
+Linux,CWE-862
+Looking Glass,CWE-119
+MDaemon,CWE-79
+MLflow,CWE-918
+McAfee,CWE-284
+MediaTek,CWE-787
+Meta Platforms,CWE-79
+Metabase,CWE-200
+Metabase,CWE-89
+Micro Focus,CWE-20
+Micro Focus,CWE-78
+Microsoft,CWE-119
+Microsoft,CWE-120
+Microsoft,CWE-20
+Microsoft,CWE-200
+Microsoft,CWE-22
+Microsoft,CWE-284
+Microsoft,CWE-287
+Microsoft,CWE-347
+Microsoft,CWE-399
+Microsoft,CWE-502
+Microsoft,CWE-77
+Microsoft,CWE-787
+Microsoft,CWE-79
+Microsoft,CWE-89
+Microsoft,CWE-918
+Microsoft,CWE-94
+MikroTik,CWE-119
+MikroTik,CWE-22
+MinIO,CWE-200
+Mirasvit,CWE-502
+Mitel,CWE-20
+Mitel,CWE-22
+Mitel,CWE-77
+Mitel,CWE-94
+Mozilla,CWE-119
+Mozilla,CWE-20
+Mozilla,CWE-200
+N-able,CWE-288
+NETGEAR,CWE-119
+NETGEAR,CWE-200
+NETGEAR,CWE-352
+NETGEAR,CWE-77
+NETGEAR,CWE-78
+NUUO,CWE-78
+Nagios,CWE-78
+Netis,CWE-78
+Netwrix,CWE-502
+NextGen Healthcare,CWE-502
+Nice,CWE-78
+Nostromo,CWE-22
+Novi Survey,CWE-94
+Npm package,CWE-78
+ONLYOFFICE,CWE-22
+OSGeo,CWE-94
+October CMS,CWE-287
+Omnissa,CWE-918
+OpenBSD,CWE-78
+OpenPLC,CWE-79
+Oracle,CWE-22
+Oracle,CWE-284
+Oracle,CWE-287
+Oracle,CWE-502
+Oracle,CWE-74
+Oracle,CWE-78
+Oracle,CWE-787
+Oracle,CWE-918
+PEAR,CWE-22
+PEAR,CWE-74
+PHP,CWE-120
+PHP,CWE-20
+PHP,CWE-77
+PHP Group,CWE-78
+PHPUnit,CWE-94
+PTC,CWE-20
+PTC,CWE-502
+PTZOptics,CWE-287
+PTZOptics,CWE-78
+Paessler,CWE-78
+Palo Alto Networks,CWE-134
+Palo Alto Networks,CWE-20
+Palo Alto Networks,CWE-347
+Palo Alto Networks,CWE-77
+Palo Alto Networks,CWE-78
+Palo Alto Networks,CWE-787
+Palo Alto Networks,CWE-89
+Palo Alto Networks,CWE-94
+PaperCut,CWE-284
+PaperCut,CWE-287
+PaperCut,CWE-352
+Pi-hole,CWE-78
+PlaySMS,CWE-94
+Plex,CWE-502
+Plex,CWE-918
+ProFTPD,CWE-284
+Progress,CWE-22
+Progress,CWE-502
+Progress,CWE-77
+Progress,CWE-78
+Progress,CWE-89
+ProjectSend,CWE-287
+Pulse Secure,CWE-94
+QNAP,CWE-20
+QNAP,CWE-22
+QNAP,CWE-77
+QNAP,CWE-78
+QNAP,CWE-79
+QNAP Systems,CWE-284
+Qlik,CWE-20
+Qualcomm,CWE-20
+Qualitia,CWE-121
+Quest,CWE-287
+Quest,CWE-78
+RARLAB,CWE-22
+Rails,CWE-22
+Ray-Project,CWE-352
+Ray-Project,CWE-94
+React Native Community,CWE-78
+Realtek,CWE-20
+Realtek,CWE-78
+Red Hat,CWE-20
+Red Hat,CWE-502
+Red Hat,CWE-787
+Red Hat,CWE-94
+Redis,CWE-862
+Rejetto,CWE-94
+Reolink,CWE-78
+Roundcube,CWE-502
+Roundcube,CWE-78
+Roundcube,CWE-79
+Roundcube,CWE-89
+Ruckus Wireless,CWE-94
+SAP,CWE-200
+SAP,CWE-22
+SAP,CWE-23
+SAP,CWE-502
+SAP,CWE-89
+SKYSEA,CWE-287
+SaltStack,CWE-22
+SaltStack,CWE-78
+Samba,CWE-94
+Samsung,CWE-20
+Samsung,CWE-200
+Samsung,CWE-22
+Samsung,CWE-787
+Samsung,CWE-912
+Sangoma,CWE-287
+Sangoma,CWE-288
+Sangoma,CWE-78
+Sangoma,CWE-89
+Schneider Electric,CWE-89
+Siemens,CWE-20
+Siemens,CWE-427
+SimpleHelp,CWE-22
+SimpleHelp,CWE-347
+SimpleHelp,CWE-862
+Sitecore,CWE-502
+Smartbedded,CWE-77
+SmarterTools,CWE-288
+SolarView,CWE-78
+SolarWinds,CWE-20
+SolarWinds,CWE-22
+SolarWinds,CWE-288
+SolarWinds,CWE-400
+SolarWinds,CWE-502
+SolarWinds,CWE-787
+Soliton Systems K.K,CWE-78
+SonicWall,CWE-120
+SonicWall,CWE-121
+SonicWall,CWE-22
+SonicWall,CWE-284
+SonicWall,CWE-287
+SonicWall,CWE-502
+SonicWall,CWE-78
+SonicWall,CWE-862
+SonicWall,CWE-89
+SonicWall,CWE-918
+SonicWall,CWE-94
+Sophos,CWE-120
+Sophos,CWE-77
+Sophos,CWE-78
+Sophos,CWE-89
+Sophos,CWE-94
+Srimax,CWE-22
+SugarCRM,CWE-20
+Sumavision,CWE-352
+Sunhillo,CWE-78
+Symantec,CWE-20
+Synacor,CWE-116
+Synacor,CWE-22
+Synacor,CWE-23
+Synacor,CWE-284
+Synacor,CWE-78
+Synacor,CWE-79
+Synacor,CWE-918
+SysAid,CWE-22
+TIBCO,CWE-22
+TP-Link,CWE-22
+TP-Link,CWE-77
+TP-Link,CWE-78
+TVT,CWE-22
+Teclib,CWE-74
+TeleMessage,CWE-912
+Telerik,CWE-20
+Tenda,CWE-78
+Tenda,CWE-787
+ThinkPHP,CWE-20
+ThinkPHP,CWE-94
+Trend Micro,CWE-20
+Trend Micro,CWE-22
+Trend Micro,CWE-23
+Trend Micro,CWE-74
+Trend Micro,CWE-78
+Trihedral,CWE-119
+Trimble,CWE-502
+TrueConf,CWE-94
+Ubiquiti,CWE-20
+Ubiquiti,CWE-22
+Ubiquiti,CWE-284
+Ubiquiti,CWE-77
+Unraid,CWE-287
+VMware,CWE-20
+VMware,CWE-23
+VMware,CWE-287
+VMware,CWE-77
+VMware,CWE-78
+VMware,CWE-787
+VMware,CWE-918
+VMware,CWE-94
+VMware Tanzu,CWE-23
+VMware Tanzu,CWE-94
+Veeam,CWE-22
+Veeam,CWE-502
+Veritas,CWE-287
+Versa,CWE-288
+Vite,CWE-200
+Vite,CWE-284
+WSO2,CWE-22
+WSO2,CWE-347
+WatchGuard,CWE-787
+Wazuh,CWE-502
+WebKitGTK,CWE-119
+Webmin,CWE-78
+Widget Factory,CWE-284
+WordPress,CWE-22
+WordPress,CWE-79
+WordPress,CWE-89
+XStream,CWE-502
+XStream,CWE-94
+Yealink,CWE-78
+ZKTeco,CWE-22
+Zabbix,CWE-284
+Zoho,CWE-259
+Zoho,CWE-502
+Zoho,CWE-78
+Zyxel,CWE-120
+Zyxel,CWE-121
+Zyxel,CWE-22
+Zyxel,CWE-78
+dotCMS,CWE-22
+ownCloud,CWE-287
+phpMyAdmin,CWE-94
+rConfig,CWE-78
+vBulletin,CWE-74
+vBulletin,CWE-94

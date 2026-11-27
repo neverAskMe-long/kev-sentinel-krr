@@ -1,0 +1,14 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: INFERENCE-DEPENDENT (defined class via owl:hasValue).  Answers: CQ6
+# kev:RansomwareLinkedVulnerability is never stored. The reasoner classifies each
+# vulnerability whose knownRansomwareUse is true.
+SELECT ?cve ?name
+WHERE {
+  ?v a kev:RansomwareLinkedVulnerability ;
+     kev:cveId ?cve ;
+     kev:vulnerabilityName ?name .
+}
+ORDER BY ?cve

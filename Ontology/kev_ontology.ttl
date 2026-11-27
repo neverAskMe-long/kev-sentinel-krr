@@ -1,0 +1,195 @@
+@prefix kev:  <http://example.org/kevsentinel/ontology#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# =====================================================================
+# KEV-Sentinel ontology (T-Box) - AI-3001 Iteration 1
+# Sources modelled: CISA KEV catalog + MITRE CWE Research Concepts (view 1000)
+# =====================================================================
+
+<http://example.org/kevsentinel/ontology> a owl:Ontology ;
+    rdfs:label "KEV-Sentinel ontology" ;
+    rdfs:comment "Models exploited software vulnerabilities, the products and vendors they affect, and the CWE weakness hierarchy." ;
+    owl:versionInfo "Iteration 1" .
+
+# ---------------------------------------------------------------------
+# CLASSES (11)
+# ---------------------------------------------------------------------
+
+kev:Vulnerability a owl:Class ;
+    rdfs:label "Vulnerability" ;
+    rdfs:comment "A software vulnerability identified by a CVE ID." .
+
+kev:ExploitedVulnerability a owl:Class ;
+    rdfs:subClassOf kev:Vulnerability ;
+    rdfs:label "Exploited vulnerability" ;
+    rdfs:comment "A vulnerability with evidence of active exploitation, i.e. listed in the CISA KEV catalog. Instances are inferred through the rdfs:domain of the KEV-only properties." .
+
+kev:RansomwareLinkedVulnerability a owl:Class ;
+    rdfs:subClassOf kev:ExploitedVulnerability ;
+    owl:equivalentClass [
+        a owl:Restriction ;
+        owl:onProperty kev:knownRansomwareUse ;
+        owl:hasValue true
+    ] ;
+    rdfs:label "Ransomware-linked vulnerability" ;
+    rdfs:comment "Defined class: an exploited vulnerability whose knownRansomwareUse flag is true. Membership is inferred, never stored." .
+
+kev:Vendor a owl:Class ;
+    rdfs:label "Vendor" ;
+    rdfs:comment "An organisation or project that publishes affected software (KEV field vendorProject)." .
+
+kev:Product a owl:Class ;
+    rdfs:label "Product" ;
+    rdfs:comment "A software product affected by a vulnerability (KEV field product)." .
+
+kev:Weakness a owl:Class ;
+    rdfs:label "Weakness" ;
+    rdfs:comment "A CWE weakness type (MITRE Common Weakness Enumeration)." .
+
+kev:WeaknessPillar a owl:Class ;
+    rdfs:subClassOf kev:Weakness ;
+    rdfs:label "Weakness pillar" ;
+    rdfs:comment "Top-level CWE abstraction level." .
+
+kev:WeaknessClass a owl:Class ;
+    rdfs:subClassOf kev:Weakness ;
+    rdfs:label "Weakness class" ;
+    rdfs:comment "CWE class-level abstraction (very abstract, not tied to a technology)." .
+
+kev:WeaknessBase a owl:Class ;
+    rdfs:subClassOf kev:Weakness ;
+    rdfs:label "Weakness base" ;
+    rdfs:comment "CWE base-level abstraction (specific enough to detect or prevent)." .
+
+kev:WeaknessVariant a owl:Class ;
+    rdfs:subClassOf kev:Weakness ;
+    rdfs:label "Weakness variant" ;
+    rdfs:comment "CWE variant-level abstraction (tied to a language, technology or context)." .
+
+kev:Advisory a owl:Class ;
+    rdfs:label "Advisory" ;
+    rdfs:comment "A web page (vendor advisory, CISA page) cited in the KEV notes field. Used as provenance for answers." .
+
+# Constraints: these classes cannot share instances
+[] a owl:AllDisjointClasses ;
+    owl:members ( kev:Vulnerability kev:Vendor kev:Product kev:Weakness kev:Advisory ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( kev:WeaknessPillar kev:WeaknessClass kev:WeaknessBase kev:WeaknessVariant ) .
+
+# ---------------------------------------------------------------------
+# OBJECT PROPERTIES
+# ---------------------------------------------------------------------
+
+kev:affectsProduct a owl:ObjectProperty ;
+    rdfs:label "affects product" ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range kev:Product .
+
+kev:hasVendor a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:label "has vendor" ;
+    rdfs:comment "Functional constraint: a product has exactly one vendor." ;
+    rdfs:domain kev:Product ;
+    rdfs:range kev:Vendor .
+
+kev:hasWeakness a owl:ObjectProperty ;
+    rdfs:label "has weakness" ;
+    rdfs:comment "The CWE weakness recorded for a vulnerability in the KEV cwes field." ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range kev:Weakness .
+
+kev:hasAdvisory a owl:ObjectProperty ;
+    rdfs:label "has advisory" ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range kev:Advisory .
+
+# Weakness hierarchy: isChildOf is stored; isDescendantOf is its transitive closure.
+kev:isChildOf a owl:ObjectProperty ;
+    rdfs:label "is child of" ;
+    rdfs:comment "Direct parent link from CWE view 1000 (ChildOf)." ;
+    rdfs:subPropertyOf kev:isDescendantOf ;
+    owl:inverseOf kev:isParentOf ;
+    rdfs:domain kev:Weakness ;
+    rdfs:range kev:Weakness .
+
+kev:isParentOf a owl:ObjectProperty ;
+    rdfs:label "is parent of" ;
+    rdfs:domain kev:Weakness ;
+    rdfs:range kev:Weakness .
+
+kev:isDescendantOf a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:label "is descendant of" ;
+    rdfs:comment "Any depth below: child, grandchild and so on. Inferred from isChildOf." ;
+    rdfs:domain kev:Weakness ;
+    rdfs:range kev:Weakness .
+
+# Property chains (derived shortcuts, never stored)
+kev:affectsVendor a owl:ObjectProperty ;
+    rdfs:label "affects vendor" ;
+    rdfs:comment "Derived: affectsProduct followed by hasVendor." ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range kev:Vendor ;
+    owl:propertyChainAxiom ( kev:affectsProduct kev:hasVendor ) .
+
+kev:hasWeaknessAncestor a owl:ObjectProperty ;
+    rdfs:label "has weakness ancestor" ;
+    rdfs:comment "Derived: hasWeakness followed by isDescendantOf. Points to every family the vulnerability's weakness sits under." ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range kev:Weakness ;
+    owl:propertyChainAxiom ( kev:hasWeakness kev:isDescendantOf ) .
+
+# ---------------------------------------------------------------------
+# DATATYPE PROPERTIES
+# ---------------------------------------------------------------------
+
+kev:cveId a owl:DatatypeProperty ;
+    rdfs:label "CVE ID" ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range xsd:string .
+
+kev:vulnerabilityName a owl:DatatypeProperty ;
+    rdfs:label "vulnerability name" ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range xsd:string .
+
+kev:shortDescription a owl:DatatypeProperty ;
+    rdfs:label "short description" ;
+    rdfs:domain kev:Vulnerability ;
+    rdfs:range xsd:string .
+
+# KEV-only properties: using them proves a vulnerability is in the catalog,
+# so rdfs:domain lets the reasoner infer kev:ExploitedVulnerability.
+kev:addedToKevOn a owl:DatatypeProperty ;
+    rdfs:label "added to KEV on" ;
+    rdfs:domain kev:ExploitedVulnerability ;
+    rdfs:range xsd:date .
+
+kev:dueDate a owl:DatatypeProperty ;
+    rdfs:label "due date" ;
+    rdfs:comment "CISA required-action due date (set for US federal networks; used here as an urgency proxy)." ;
+    rdfs:domain kev:ExploitedVulnerability ;
+    rdfs:range xsd:date .
+
+kev:requiredAction a owl:DatatypeProperty ;
+    rdfs:label "required action" ;
+    rdfs:domain kev:ExploitedVulnerability ;
+    rdfs:range xsd:string .
+
+kev:knownRansomwareUse a owl:DatatypeProperty ;
+    rdfs:label "known ransomware use" ;
+    rdfs:comment "True when KEV says Known. False means Unknown (CISA lacks confirmation), NOT proven unused." ;
+    rdfs:domain kev:ExploitedVulnerability ;
+    rdfs:range xsd:boolean .
+
+kev:cweId a owl:DatatypeProperty ;
+    rdfs:label "CWE ID" ;
+    rdfs:domain kev:Weakness ;
+    rdfs:range xsd:string .
+
+kev:advisoryUrl a owl:DatatypeProperty ;
+    rdfs:label "advisory URL" ;
+    rdfs:domain kev:Advisory ;
+    rdfs:range xsd:anyURI .

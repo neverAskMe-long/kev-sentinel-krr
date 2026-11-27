@@ -1,0 +1,18 @@
+PREFIX kev:  <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+# Feature: OPTIONAL.  Supports: CQ3, CQ13 (shows entries with and without a weakness)
+# Every vulnerability, with its weakness if one is recorded.
+SELECT ?cve ?cweId ?cweName
+WHERE {
+  ?v a kev:Vulnerability ;
+     kev:cveId ?cve .
+  OPTIONAL {
+    ?v kev:hasWeakness ?w .
+    ?w kev:cweId ?cweId ;
+       rdfs:label ?cweName .
+  }
+}
+ORDER BY ?cve
+LIMIT 200
