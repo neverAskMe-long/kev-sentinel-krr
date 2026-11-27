@@ -1,0 +1,4 @@
+# Python packages needed by scripts/build_kg.py and scripts/run_queries_local.py
+# Tested with: rdflib 7.6.0, owlrl 7.6.2 (Python 3.13 and 3.14)
+rdflib>=7.0
+owlrl>=7.0
