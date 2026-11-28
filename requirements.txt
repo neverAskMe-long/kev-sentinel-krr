@@ -4,3 +4,6 @@ rdflib>=7.0
 owlrl>=7.0
 pykeen>=1.10
 pytorch
+streamlit
+pandas
+requests
