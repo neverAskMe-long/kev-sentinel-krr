@@ -1,0 +1,82 @@
+[
+    {
+        "id": "CQ-01",
+        "cq": "CQ1",
+        "question": "Which exploited vulnerabilities in Cisco products have a weakness that falls under the Improper Access Control family (CWE-284), including all of its sub-weaknesses?",
+        "truth_query": "q10_inference_cisco_cwe284.rq",
+        "mode": "list",
+        "tags": "multi-hop, inference"
+    },
+    {
+        "id": "CQ-02",
+        "cq": "CQ2",
+        "question": "Which vendors have exploited vulnerabilities whose weakness falls under CWE-74 (Injection) or below, and how many each?",
+        "truth_query": "q19_injection_family_vendors.rq",
+        "mode": "list",
+        "tags": "multi-hop, aggregation"
+    },
+    {
+        "id": "CQ-03",
+        "cq": "CQ6",
+        "question": "How many vulnerabilities in the CISA KEV catalog have known ransomware campaign use?",
+        "truth_query": "q11_inference_ransomware_class.rq",
+        "mode": "count_rows",
+        "tags": "inference"
+    },
+    {
+        "id": "CQ-04",
+        "cq": "CQ7",
+        "question": "What are all the ancestors of CWE-78 (OS Command Injection) in the CWE Research Concepts hierarchy, up to its top-level pillar?",
+        "truth_query": "q13_inference_weakness_ancestors.rq",
+        "mode": "list",
+        "tags": "inference, hierarchy"
+    },
+    {
+        "id": "CQ-05",
+        "cq": "CQ9",
+        "question": "Which ten vendors had the most exploited vulnerabilities added to the CISA KEV catalog in 2025, and how many of those have known ransomware use?",
+        "truth_query": "q05_aggregation_top_vendors_2025.rq",
+        "mode": "list",
+        "tags": "aggregation, filtering"
+    },
+    {
+        "id": "CQ-06",
+        "cq": "CQ10",
+        "question": "How many exploited vulnerabilities fall under each top-level CWE pillar?",
+        "truth_query": "q09_aggregation_by_pillar.rq",
+        "mode": "list",
+        "tags": "aggregation, multi-hop"
+    },
+    {
+        "id": "CQ-07",
+        "cq": "CQ11",
+        "question": "How many vulnerabilities were added to the CISA KEV catalog in 2025 and have a due date before 1 January 2026?",
+        "truth_query": "q02_filter_dates.rq",
+        "mode": "count_rows",
+        "tags": "filtering"
+    },
+    {
+        "id": "CQ-08",
+        "cq": "CQ12",
+        "question": "Which products have more than 5 exploited vulnerabilities in the KEV catalog, and how many each?",
+        "truth_query": "q15_aggregation_having_products.rq",
+        "mode": "list",
+        "tags": "aggregation"
+    },
+    {
+        "id": "CQ-09",
+        "cq": "CQ13",
+        "question": "How many exploited vulnerabilities in the KEV catalog have no recorded CWE weakness type?",
+        "truth_query": "q08_negation_no_weakness.rq",
+        "mode": "count_rows",
+        "tags": "negation"
+    },
+    {
+        "id": "CQ-10",
+        "cq": "CQ15",
+        "question": "Which CWE pillars account for the most ransomware-linked vulnerabilities in the KEV catalog, and how many each?",
+        "truth_query": "q20_ransomware_by_pillar.rq",
+        "mode": "list",
+        "tags": "aggregation, multi-hop"
+    }
+]

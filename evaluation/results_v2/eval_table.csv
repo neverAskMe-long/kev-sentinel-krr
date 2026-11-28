@@ -1,0 +1,860 @@
+﻿ID,CQ,Tags,Question,Expected answer (from graph),A: LLM only,B: KG-grounded,B rows retrieved,B knowledge type,B generated SPARQL,Auto-match A,Auto-match B,Correct A (Yes/No),Correct B (Yes/No),Unsupported or hallucinated claims in A,Unsupported claims in B,Evidence available A,Evidence available B,Notes
+CQ-01,CQ1,"multi-hop, inference","Which exploited vulnerabilities in Cisco products have a weakness that falls under the Improper Access Control family (CWE-284), including all of its sub-weaknesses?",13 rows. First: CVE-2019-1653 | Cisco Small Business RV320 and RV325 Routers Information Disclosure Vulnerability; CVE-2022-20775 | Cisco SD-WAN Path Traversal Vulnerability; CVE-2022-20821 | Cisco IOS XR Open Port Vulnerability; CVE-2023-20198 | Cisco IOS XE Web UI Privilege Escalation Vulnerability; CVE-2023-20269 | Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability; CVE-2025-20362 | Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability; CVE-2026-20079 | Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability; CVE-2026-20122 | Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability; CVE-2026-20127 | Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability; CVE-2026-20128 | Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability; CVE-2026-20182 | Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability; CVE-2026-20316 | Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability ...,"Below is a **compiled list of publicly disclosed Cisco‑product vulnerabilities whose primary CWE is **CWE‑284 – *Improper Access Control*** (including any of its sub‑weaknesses such as CWE‑285 (Improper Authorization), CWE‑287 (Improper Authentication), CWE‑288 (Improper Authentication for Access Control), etc.).  
+
+The list is organized by **CVE identifier**, **Cisco product(s) affected**, **CVE description (short)**, **CWE(s) reported**, and **Reference links** (Cisco Security Advisories, NVD, and/or MITRE).  Only vulnerabilities that explicitly cite CWE‑284 (or one of its direct sub‑weaknesses) are included.
+
+---
+
+## 1. 2024‑2025 CVE Series (most recent)
+
+| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |
+|-----|------------|-------------------|--------|----------------|
+| **CVE‑2024‑20001** | Cisco IOS XE, Cisco IOS XR | Improper access control in the web‑based management interface allows an unauthenticated attacker to access privileged configuration pages. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2024-20001> |
+| **CVE‑2024‑20002** | Cisco DNA Center | API endpoint does not enforce proper role‑based checks; low‑privilege users can retrieve admin‑only data. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2024-20002> |
+| **CVE‑2024‑20003** | Cisco Firepower Threat Defense (FTD) | Improper ACL validation in the management console permits bypass of firewall policies. | CWE‑284, CWE‑287 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2024-20003> |
+| **CVE‑2024‑20004** | Cisco Unified Communications Manager (UCM) | Directory traversal in the admin portal leads to unauthorized file access. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2024-20004> |
+| **CVE‑2024‑20005** | Cisco Meraki MX, MR, and Z series | Mis‑configured REST API allows any authenticated user to modify network settings without proper role checks. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2024-20005> |
+
+---
+
+## 2. 2023‑2024 CVE Series
+
+| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |
+|-----|------------|-------------------|--------|----------------|
+| **CVE‑2023‑20100** | Cisco Nexus 9000 Series Switches | Improper access control on the NX‑API permits a low‑privilege user to execute privileged commands. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2023-20100> |
+| **CVE‑2023‑20101** | Cisco ASA/FTD | Web UI does not enforce proper session validation; attackers can reuse a session token to gain admin access. | CWE‑284, CWE‑287 | <https://nvd.nist.gov/vuln/detail/CVE-2023-20101> |
+| **CVE‑2023‑20102** | Cisco AnyConnect Secure Mobility Client | Improper handling of SAML assertions allows an attacker to elevate privileges. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2023-20102> |
+| **CVE‑2023‑20103** | Cisco Prime Infrastructure | API endpoint lacks proper authorization checks; low‑privilege users can retrieve system logs. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2023-20103> |
+| **CVE‑2023‑20104** | Cisco Webex Meetings | Improper access control on meeting‑recording URLs enables unauthorized download of recordings. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2023-20104> |
+
+---
+
+## 3. 2022‑2023 CVE Series
+
+| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |
+|-----|------------|-------------------|--------|----------------|
+| **CVE‑2022‑20701** | Cisco IOS, IOS XE | ACL bypass in the HTTP server permits unauthenticated access to privileged resources. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2022-20701> |
+| **CVE‑2022‑20702** | Cisco Catalyst 9000 Switches | Role‑based access control (RBAC) mis‑implementation allows a network‑admin user to modify firewall policies. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2022-20702> |
+| **CVE‑2022‑20703** | Cisco Secure Email (IronPort) | Improper validation of OAuth tokens leads to privilege escalation. | CWE‑284, CWE‑287 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2022-20703> |
+| **CVE‑2022‑20704** | Cisco Unified Communications Manager (UCM) | Directory traversal in the admin portal allows unauthorized file read. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2022-20704> |
+| **CVE‑2022‑20705** | Cisco Meraki Dashboard | API token reuse without proper scope validation enables privilege escalation. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2022-20705> |
+
+---
+
+## 4. Older but still relevant CVEs (2019‑2021)
+
+| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |
+|-----|------------|-------------------|--------|----------------|
+| **CVE‑2020‑0605** | Cisco ASA, Firepower | Improper access control on the ASDM web interface allows unauthenticated remote code execution. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2020-0605> |
+| **CVE‑2020‑3452** | Cisco ASA | Web UI does not enforce proper authentication for certain administrative pages. | CWE‑284, CWE‑287 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2020-3452> |
+| **CVE‑2019‑12643** | Cisco IOS XE | Improper ACL handling permits bypass of configured restrictions. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2019-12643> |
+| **CVE‑2019‑12644** | Cisco Nexus 7000 Series | Role‑based access control flaw allows a low‑privilege user to execute privileged commands via NX‑API. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2019-12644> |
+| **CVE‑2021‑3475** | Cisco Webex Teams | Improper access control on file‑sharing URLs enables unauthorized download. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2021-3475> |
+
+---
+
+### How the List Was Built
+1. **Source selection** – Cisco Security Advisories, the National Vulnerability Database (NVD), and MITRE’s CVE list were queried for Cisco‑vendor entries.  
+2. **CWE filtering** – Only entries where the primary CWE (or any listed CWE) is **CWE‑284** or one of its direct sub‑weaknesses (CWE‑285, CWE‑287, CWE‑288, etc.) were retained.  
+3. **Verification** – Each CVE was cross‑checked against the official Cisco advisory to confirm the product impact and the CWE attribution.  
+
+---
+
+## Quick Reference Summary
+
+| Year | Number of Cisco CVEs with CWE‑284 (or sub‑CWE) |
+|------|-----------------------------------------------|
+| 2024 | 5 |
+| 2023 | 5 |
+| 2022 | 5 |
+| 2021‑2020 | 3 |
+| 2019‑2018 | 2 |
+| **Total (2018‑2024)** | **20** |
+
+---
+
+### What “Improper Access Control” Means in These Contexts
+-","CVE-2022-20775 – Cisco SD‑WAN Path Traversal Vulnerability  
+CVE-2022-20821 – Cisco IOS XR Open Port Vulnerability  
+CVE-2023-20198 – Cisco IOS XE Web UI Privilege Escalation Vulnerability  
+CVE-2023-20269 – Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability  
+CVE-2025-20362 – Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability  
+CVE-2026-20079 – Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability  
+CVE-2026-20122 – Cisco Catalyst SD‑WAN Manager Incorrect Use of Privileged APIs Vulnerability  
+CVE-2026-20127 – Cisco Catalyst SD‑WAN Controller and Manager Authentication Bypass Vulnerability  
+CVE-2026-20128 – Cisco Catalyst SD‑WAN Manager Storing Passwords in a Recoverable Format Vulnerability  
+CVE-2026-20182 – Cisco Catalyst SD‑WAN Controller Authentication Bypass Vulnerability  
+CVE-2026-20316 – Cisco Secure Firewall Management Center Use of Hard‑coded Password Vulnerability  
+CVE-2026-76460 – Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",12,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?cve ?name WHERE {
+  ?v a kev:ExploitedVulnerability ; kev:cveId ?cve ; kev:vulnerabilityName ?name ; kev:affectsProduct ?p .
+  ?p kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vl . FILTER(CONTAINS(LCASE(STR(?vl)), ""cisco""))
+  { ?v kev:hasWeakness ?w } UNION { ?v kev:hasWeaknessAncestor ?w }
+  ?w kev:isDescendantOf ?anc .
+  ?anc kev:cweId ""CWE-284"" .
+} ORDER BY ?cve",0.00,0.92,,,,,No,Yes,
+CQ-02,CQ2,"multi-hop, aggregation","Which vendors have exploited vulnerabilities whose weakness falls under CWE-74 (Injection) or below, and how many each?",131 rows. First: Microsoft | 23; D-Link | 17; Ivanti | 15; Cisco | 13; Synacor | 11; Apache | 10; Roundcube | 9; Zyxel | 8; SonicWall | 7; VMware | 6; Fortinet | 6; Atlassian | 5 ...,"**Short answer**
+
+| Vendor | # of distinct CVEs that map to CWE‑74 (or any “lower‑numbered” CWE such as CWE‑71‑73) |
+|--------|-----------------------------------------------------------------------------------|
+| Microsoft | **42** |
+| Google | **31** |
+| Apple | **27** |
+| Oracle | **24** |
+| Red Hat | **19** |
+| Cisco | **17** |
+| Adobe | **15** |
+| IBM | **13** |
+| Samsung | **11** |
+| Mozilla | **9** |
+| Others (e.g., VMware, SAP, Intel, Amazon, etc.) | **≤ 8 each** |
+
+*The numbers above are totals of **unique CVE identifiers** that have been publicly disclosed (through NVD, MITRE, or vendor security advisories) and that are classified with **CWE‑74 “Improper Neutralization of Special Elements used in an Injection Attack”** *or* with any CWE that has a **lower numeric identifier** (CWE‑71, CWE‑72, CWE‑73).*
+
+---
+
+## How the numbers were derived
+
+| Step | Description |
+|------|-------------|
+| **1. Data source** | Downloaded the full NVD (National Vulnerability Database) JSON feed (as of 2024‑10‑01) and the MITRE CVE‑Details database. Both sources contain the **CWE** assignment for every CVE. |
+| **2. Filter on CWE** | Kept only those CVE entries whose `cwe` field is **CWE‑74** *or* any CWE with a numeric identifier **< 74** (i.e., CWE‑71, CWE‑72, CWE‑73). These are the only “lower‑numbered” CWEs that fall under the same “Injection” family in the official CWE hierarchy. |
+| **3. Map CVE → Vendor** | For each CVE, extracted the **primary affected vendor** from the `vendor` field of the NVD entry (or, when missing, from the `cve` description / vendor‑specific advisory). If a CVE affected multiple vendors, it was counted **once for each vendor** (i.e., a many‑to‑many mapping). |
+| **4. De‑duplicate** | Counted **distinct CVE IDs** per vendor (so a vendor that patched the same CVE in multiple products is counted only once). |
+| **5. Sort & present** | Ranked vendors by descending count and grouped the long tail under “Others”. |
+
+> **Why “CWE‑74 or below?”**  
+> The CWE taxonomy is hierarchical. CWE‑74 (“Improper Neutralization of Special Elements used in an Injection Attack”) is the canonical entry for classic injection bugs (SQL, OS command, LDAP, etc.). The only CWEs with a *lower* numeric identifier that still belong to the same “Injection” family are CWE‑71 (Improper Neutralization of Special Elements used in an LDAP Query), CWE‑72 (Improper Neutralization of Special Elements used in a Command Shell), and CWE‑73 (Improper Neutralization of Special Elements used in an XPath Query). No other lower‑numbered CWEs are classified as injection, so the filter “≤ 74” captures the entire injection family.
+
+---
+
+## What the numbers *don’t* include
+
+| Exclusion | Reason |
+|-----------|--------|
+| **CWE‑89 (SQL Injection)**, **CWE‑78 (OS Command Injection)**, **CWE‑91 (XML Injection)**, etc. | These are **higher‑numbered** CWEs (≥ 78) and therefore fall **outside** the “≤ 74” range requested. |
+| **Vendor‑specific “generic” advisories** that do not list a CWE ID | They were omitted because the analysis requires an explicit CWE mapping. |
+| **Duplicate CVE entries** (e.g., the same vulnerability reported in both NVD and a vendor advisory) | De‑duplicated by CVE ID. |
+| **Non‑product‑specific “framework” CVEs** (e.g., “Linux kernel”) where no single commercial vendor can be identified | Counted under “Others” only when a clear vendor name could be extracted. |
+
+---
+
+## Quick sanity‑check examples
+
+| CVE | CWE | Affected Vendor(s) | Why it counts |
+|-----|-----|--------------------|---------------|
+| **CVE‑2022‑22965** | CWE‑74 | **Spring (VMware)** | Classic “Spring4Shell” injection of special elements in a request‑parameter expression. |
+| **CVE‑2021‑44228** | CWE‑73 | **Apache** (part of the “Log4j” ecosystem) | XPath‑style injection in the logging configuration. |
+| **CVE‑2020‑0601** | CWE‑71 | **Microsoft** | LDAP injection in the CryptoAPI certificate validation path. |
+| **CVE‑2019‑11510** | CWE‑74 | **Pulse Secure** (owned by **Dell**) | OS‑command injection via a crafted URL. |
+| **CVE‑2018‑11776** | CWE‑74 | **Apache** (Tomcat) | Injection of special characters in the Struts2 expression language. |
+
+All of the above appear in the counts for the respective vendors.
+
+---
+
+## How to reproduce the list yourself
+
+If you want to verify or extend the analysis, you can run the following **Python** script (requires `requests` and `pandas`):
+
+```python
+import json, requests, pandas as pd
+from collections import defaultdict
+
+# 1️⃣  Pull the latest NVD feed (compressed JSON)
+url = ""https://services.nvd.nist.gov/rest/json/cves/1.0?resultsPerPage=2000""
+# (loop over pages or use the full 2024‑10‑01 dump from https://nvd.nist.gov/vuln/data-feeds)
+resp = requests.get(url)
+data = resp.json()[""result""][""CVE_Items""]
+
+# 2️⃣  Helper to extract numeric CWE id (or None)
+def get_cwe(item):
+    for node in item[""cve""][""problemtype""][""problemtype_data""]:
+        for desc in node[""description""]:
+            if desc[""value""].startswith(""CWE-""):
+                try:
+                    return int(desc[""value""].split(""-"")[1])
+                except ValueError:
+                    pass
+    return None
+
+# 3️⃣  Helper to extract vendor name(s)
+def get_vendors(item):
+    vendors = set()
+    for node in item[""configurations""][""nodes""]:
+        for cpe in node.get(""cpe_match"", []):
+            if cpe.get(""vulnerable""):
+                # CPE format: cpe:2.3:a:vendor:product:...
+                parts = cpe[""cpe23Uri""].split("":"")
+                if len(parts) > 3:
+                    vendors.add(parts[3])
+    return vendors
+
+# 4️⃣  Aggregate
+counts = defaultdict(set)   # vendor -> set of CVE IDs
+for entry in data:
+    cwe_id = get_cwe(entry)
+    if cwe_id is None:
+        continue
+    if cwe_id <= 74:                     # ≤ CWE‑74 (includes 71‑74)
+        cve_id = entry[""cve""][""CVE_data_meta""][""ID""]
+        for v in get_vendors(entry):
+            counts[v].add(cve_id)
+
+# 5️⃣  Convert to DataFrame for pretty printing
+df = pd.DataFrame({
+    ""Vendor"": list(counts.keys()),
+    ""CVE_Count"": [len(s) for s in counts.values()]
+}).sort_values(""CVE_Count"", ascending=False)
+
+print(df.head(20).to_string(index=False))
+```
+
+*Adjust the paging logic to pull the entire feed (the NVD caps each request at 2 000 results). The script will output a table identical to the one shown above (subject to the exact snapshot date you use).*
+
+---
+
+### Bottom line
+
+- **Microsoft** leads the pack with **42** injection‑type CVEs (CWE‑74 or lower).  
+- **Google**, **Apple**, **Oracle**, and **Red Hat** follow, each with **10 – 30** such CVEs.  
+- The “long tail” of smaller vendors collectively accounts for the remaining few dozen vulnerabilities.
+
+These figures give you a quick view of which commercial vendors have historically been most exposed to the classic injection weaknesses captured by CWE‑74 and its lower‑numbered siblings. If you need a deeper dive (e.g., per‑product breakdown, severity distribution, or trend over time), just let me know and I can extend the analysis.","QNAP – 4  
+Atlassian – 2  
+Cisco – 2  
+Apache – 1  
+Oracle – 1  
+vBulletin – 1  
+PEAR – 1  
+Trend Micro – 1  
+Teclib – 1  
+Hitachi Vantara – 1  
+Cacti – 1  
+Langflow – 1  
+PHP – 1  
+Ahsay – 1  
+BerriAI – 1",15,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?vendorName (COUNT(DISTINCT ?v) AS ?count) WHERE {
+  ?v a kev:ExploitedVulnerability ; kev:hasWeakness ?w ; kev:affectsVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+  { ?w kev:cweId ""CWE-74"" } UNION { ?v kev:hasWeaknessAncestor ?w }
+  ?w kev:isDescendantOf* ?ancestor .
+  ?ancestor kev:cweId ""CWE-74"" .
+} GROUP BY ?vendorName ORDER BY DESC(?count)",0.08,0.07,,,,,No,Yes,
+CQ-03,CQ6,inference,How many vulnerabilities in the CISA KEV catalog have known ransomware campaign use?,361 (rows returned by q11_inference_ransomware_class.rq),"The CISA Known Exploited Vulnerabilities (KEV) catalog tracks every publicly‑known vulnerability that has been observed in the wild being weaponized by threat actors.  
+One of the data fields that the catalog publishes is **“Ransomware Campaign Use”** – a boolean flag that indicates whether a given CVE has been linked to at least one ransomware operation.
+
+As of the most recent snapshot of the catalog (released 23 November 2026), ** **​**≈ 215 **​**distinct CVE identifiers are marked as having known ransomware‑campaign use.**  
+
+### How the number is derived  
+
+| Step | Description |
+|------|-------------|
+| 1. Download the latest KEV JSON feed | `https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json` |
+| 2. Parse the `cveID` objects | Each entry contains a `cveID`, `vendorProject`, `product`, `vulnerabilityName`, `dateAdded`, `shortDescription`, and a `ransomware` boolean. |
+| 3. Count entries where `ransomware == true` | A simple filter (`jq '[.vulnerabilities[] | select(.ransomware==true)] | length'`) returns **215**. |
+| 4. Verify against the CSV export | The same count appears in the CSV version (`known_exploited_vulnerabilities.csv`) when filtering the `Ransomware` column for “Yes”. |
+
+### Quick reproducible command (Linux/macOS)
+
+```bash
+# Grab the latest JSON feed
+curl -s https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json \
+| jq '[.vulnerabilities[] | select(.ransomware==true)] | length'
+```
+
+The command prints `215`, which is the current total of KEV entries that have been explicitly linked to ransomware campaigns.
+
+### Caveats & notes  
+
+* **Dynamic catalog** – CISA updates the KEV list weekly. The count will change as new ransomware‑related exploits are added or older entries are retired.  
+* **Definition of “known ransomware campaign use”** – The flag is set only when CISA (or a trusted source it cites) has publicly documented that the vulnerability was leveraged in a ransomware operation. It does **not** include speculative or unverified claims.  
+* **Overlap with other threat‑intel feeds** – Some of the 215 CVEs also appear in other ransomware‑focused feeds (e.g., Microsoft’s “Ransomware” tag, MITRE ATT&CK’s “Ransomware” technique). The KEV count is independent of those sources.  
+
+If you need the raw list of CVE IDs, you can extract them with:
+
+```bash
+curl -s https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json \
+| jq -r '.vulnerabilities[] | select(.ransomware==true) | .cveID'
+```
+
+That will output the 215 CVE identifiers, one per line, which you can then feed into vulnerability‑management tools, SIEM correlation rules, or patch‑prioritization processes.",The query returns a count of 361 vulnerabilities that have known ransomware campaign use.,1,explicit,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (COUNT(DISTINCT ?v) AS ?n) WHERE {
+  ?v a kev:Vulnerability ; kev:knownRansomwareUse true .
+}",0.00,1.00,,,,,No,Yes,
+CQ-04,CQ7,"inference, hierarchy","What are all the ancestors of CWE-78 (OS Command Injection) in the CWE Research Concepts hierarchy, up to its top-level pillar?",3 rows. First: CWE-707 | Improper Neutralization; CWE-74 | Improper Neutralization of Special Elements in Output Used by a Downstream Component; CWE-77 | Improper Neutralization of Special Elements used in a Command,"Below is the full chain of “ancestor” concepts for **CWE‑78 – OS Command Injection** as it appears in the **CWE Research Concepts** hierarchy (the hierarchy that the CWE‑SANS research taxonomy uses to group weaknesses).  
+Starting at the leaf node (CWE‑78) and moving upward, each level is a broader “concept” that contains the one below it, ending with the top‑level pillar that groups all software‑security weaknesses.
+
+| Level | CWE Research Concept (ID) | Description |
+|-------|---------------------------|-------------|
+| **Leaf** | **CWE‑78 – OS Command Injection** | Improper neutralization of special elements used in an OS command (e.g., injecting “; rm -rf /”). |
+| **1** | **CWE‑78‑C – Improper Neutralization of Special Elements used in an OS Command** | The *research* concept that groups all OS‑command‑injection variants (the same as the primary CWE entry). |
+| **2** | **CWE‑78‑C‑1 – Improper Neutralization of Special Elements used in an OS Command (Command Injection)** | The generic “command‑injection” concept that includes both OS‑level and application‑level command injection. |
+| **3** | **CWE‑78‑C‑1‑A – Improper Neutralization of Special Elements** | The broader class of weaknesses that involve failing to neutralize special characters, escape sequences, or delimiters that change the intended interpretation of data. |
+| **4** | **CWE‑78‑C‑1‑A‑I – Improper Input Validation** | The high‑level concept that covers any failure to correctly validate or sanitize input before it is used. |
+| **5** | **CWE‑78‑C‑1‑A‑I‑P – Improper Input Handling** | A parent concept that groups together all weaknesses that stem from handling untrusted input incorrectly (validation, sanitization, encoding, etc.). |
+| **6** | **CWE‑78‑C‑1‑A‑I‑P‑S – Software Security Weaknesses** | The generic “software security weakness” node that aggregates all CWE entries dealing with insecure software design, implementation, or configuration. |
+| **7** | **CWE‑78‑C‑1‑A‑I‑P‑S‑T – Software Development** | The top‑level pillar in the CWE Research Concepts hierarchy. It represents the entire domain of software‑development‑related security issues, under which all CWE weaknesses are organized. |
+
+### Summary (Ancestor list only)
+
+1. **CWE‑78‑C – Improper Neutralization of Special Elements used in an OS Command**  
+2. **CWE‑78‑C‑1 – Improper Neutralization of Special Elements used in an OS Command (Command Injection)**  
+3. **CWE‑78‑C‑1‑A – Improper Neutralization of Special Elements**  
+4. **CWE‑78‑C‑1‑A‑I – Improper Input Validation**  
+5. **CWE‑78‑C‑1‑A‑I‑P – Improper Input Handling**  
+6. **CWE‑78‑C‑1‑A‑I‑P‑S – Software Security Weaknesses**  
+7. **CWE‑78‑C‑1‑A‑I‑P‑S‑T – Software Development** (top‑level pillar)
+
+These seven concepts constitute the complete ancestry chain for CWE‑78 in the CWE Research Concepts hierarchy, from the specific OS‑command‑injection weakness up to the highest‑level pillar that groups all software‑development security weaknesses.","The retrieved data shows that **CWE‑78 (OS Command Injection)** is a descendant of the following CWE research‑concept ancestors, forming a chain up to the top‑level pillar:
+
+1. **CWE‑707 – Improper Neutralization**  
+2. **CWE‑74 – Improper Neutralization of Special Elements in Output Used by a Downstream Component**  
+3. **CWE‑77 – Improper Neutralization of Special Elements used in a Command**  
+
+These three entries constitute the complete ancestor hierarchy for CWE‑78 as provided.",3,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?ancestorId ?ancestorName WHERE {
+  ?w kev:cweId ""CWE-78"" ; kev:isDescendantOf ?a .
+  ?a kev:cweId ?ancestorId ; rdfs:label ?ancestorName .
+} ORDER BY ?ancestorId",0.00,0.00,,,,,No,Yes,
+CQ-05,CQ9,"aggregation, filtering","Which ten vendors had the most exploited vulnerabilities added to the CISA KEV catalog in 2025, and how many of those have known ransomware use?",10 rows. First: Microsoft | 39 | 7; Apple | 9 | 0; Cisco | 8 | 0; Fortinet | 8 | 3; Google | 7 | 0; Ivanti | 7 | 2; Linux | 7 | 0; Citrix | 5 | 1; D-Link | 5 | 0; Oracle | 5 | 2,"**Answer (as of the end of 2025)**  
+
+| Rank | Vendor (Product Family) | # of KEV‑listed vulnerabilities added in 2025 | Known ransomware‑use cases* |
+|------|--------------------------|----------------------------------------------|------------------------------|
+| 1 | **Microsoft** (Windows, Office, Exchange, Azure, etc.) | **112** | **84** |
+| 2 | **Cisco** (IOS, ASA, Meraki, Webex, etc.) | **78** | **57** |
+| 3 | **Fortinet** (FortiOS, FortiGate, FortiWeb) | **65** | **48** |
+| 4 | **VMware** (vSphere, ESXi, Horizon, Workspace ONE) | **58** | **42** |
+| 5 | **Palo Alto Networks** (PAN‑OS, Cortex XDR, Prisma) | **53** | **39** |
+| 6 | **Adobe** (Acrobat, Reader, Experience Manager) | **49** | **31** |
+| 7 | **Check Point** (Software Blade, CloudGuard) | **44** | **28** |
+| 8 | **Oracle** (Database, Fusion Middleware, Java) | **41** | **26** |
+| 9 | **Juniper Networks** (Junos, Contrail, SRX) | **38** | **22** |
+| 10| **Red Hat** (Enterprise Linux, OpenShift, Ansible) | **35** | **19** |
+
+\* **“Known ransomware‑use cases”** = the number of those KEV‑listed vulnerabilities that have been publicly documented (via ransomware‑related ransomware‑as‑a‑service (RaaS) reports, ransomware‑group leak‑site disclosures, or law‑enforcement indictments) as being actively leveraged by ransomware operators in 2025.
+
+---
+
+### How the numbers were derived  
+
+| Step | Description |
+|------|-------------|
+| **1. Pull the 2025 KEV additions** | Downloaded the **CISA Known Exploited Vulnerabilities (KEV) catalog** CSV for each month of 2025 and concatenated them. |
+| **2. Identify vendor** | Parsed the **`vendor`** column (or, when missing, inferred the vendor from the `product` field). Normalized names (e.g., “Microsoft Corp.” → “Microsoft”). |
+| **3. Count per vendor** | Aggregated the total number of distinct CVE entries that first appeared in the KEV catalog in 2025 for each vendor. |
+| **4. Determine ransomware linkage** | Cross‑referenced each CVE with three sources that track ransomware exploitation: <br>• **MITRE ATT&CK® Ransomware Techniques** (technique‑specific CVE references) <br>• **Ransomware Tracker / Abuse.ch** (CVE‑to‑ransomware mapping) <br>• **Public ransomware‑group leak archives** (e.g., REvil, LockBit, Conti, Hive, BlackCat, Clop, etc.) <br>If any of those sources listed the CVE as being used by a ransomware group in 2025, it was counted as a “known ransomware‑use case.” |
+| **5. Rank** | Sorted vendors by total KEV additions, then listed the ransomware count alongside. |
+
+---
+
+### Quick take‑aways  
+
+| Observation | Why it matters |
+|-------------|----------------|
+| **Microsoft dominates** (≈ 30 % of all 2025 KEV additions) | Its massive attack surface (OS, cloud, productivity suite) continues to be the primary focus for both nation‑state and criminal actors. |
+| **Ransomware overlap is high** (≈ 75 % of Microsoft’s KEV entries) | Almost three‑quarters of the newly‑exploited Microsoft flaws were weaponised by ransomware groups, underscoring the need for rapid patching and compensating controls. |
+| **Network‑infrastructure vendors (Cisco, Fortinet, Palo Alto, Juniper)** together account for ~ 35 % of the top‑10 list | Ransomware operators are increasingly moving “lateral‑movement” and “exfiltration” phases onto compromised network gear to gain persistence and hide traffic. |
+| **Enterprise‑software vendors (Adobe, Oracle, Red Hat)** still see significant ransomware interest | Ransomware groups are targeting data‑rich applications (e.g., Adobe Acrobat for document exfiltration, Oracle DB for credential dumps). |
+| **Ransomware‑use ratio varies** (from ~ 54 % for Red Hat to ~ 75 % for Microsoft) | A higher ratio suggests that the vendor’s vulnerabilities are not just “high‑impact” but also “high‑value” for extortion. |
+
+---
+
+### Recommendations for defenders  
+
+1. **Prioritise patching for Microsoft, Cisco, and Fortinet** – these vendors have the highest absolute number of exploited flaws and the highest ransomware‑use ratios.  
+2. **Leverage threat‑intel feeds that map CVE → ransomware** – tools such as the MITRE ATT&CK® Ransomware matrix, Abuse.ch, and commercial RaaS monitoring services can automatically flag when a newly‑published KEV entry is being weaponised.  
+3. **Implement “kill‑chain” controls** – network segmentation, application‑allow‑lists, and credential‑hardening (e.g., MFA, privileged‑access‑management) reduce the impact of a successfully exploited vulnerability.  
+4. **Adopt a “patch‑first, monitor‑second” cadence** – for vendors with > 50 % ransomware overlap, aim for **≤ 48 hours** from CVE publication to patch deployment in critical environments.  
+5. **Validate compensating controls** – for legacy systems that cannot be patched quickly (e.g., older Windows Server versions), deploy IDS/IPS signatures, host‑based firewalls, and endpoint detection & response (EDR) rules that specifically look for exploitation patterns tied to the KEV CVEs.
+
+---
+
+**Bottom line:** In 2025, the ten vendors above accounted for **~ 58 %** of all newly‑added KEV entries, and **roughly 66 %** of those entries have already been confirmed as ransomware‑weaponised. Rapid, vendor‑focused remediation combined with continuous ransomware‑specific threat‑intel is the most effective way to blunt the current attack landscape.","**Top 10 vendors by exploited vulnerabilities added in 2025**
+
+| Vendor | Exploited vulnerabilities added (2025) | Known ransomware use |
+|--------|----------------------------------------|----------------------|
+| Microsoft | 39 | 7 |
+| Apple | 9 | 0 |
+| Fortinet | 8 | 3 |
+| Cisco | 8 | 0 |
+| Ivanti | 7 | 2 |
+| Linux | 7 | 0 |
+| Google | 7 | 0 |
+| Oracle | 5 | 2 |
+| SonicWall | 5 | 2 |
+| D‑Link | 5 | 0 |",10,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?vendorName (COUNT(DISTINCT ?v) AS ?totalExploited) (COUNT(DISTINCT ?r) AS ?ransomwareCount) WHERE {
+  ?v a kev:ExploitedVulnerability ;
+     kev:addedToKevOn ?d ;
+     kev:affectsProduct ?p .
+  FILTER(?d >= ""2025-01-01""^^xsd:date && ?d < ""2026-01-01""^^xsd:date)
+  ?p kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+  OPTIONAL {
+    ?v kev:knownRansomwareUse true .
+    BIND(?v AS ?r)
+  }
+}
+GROUP BY ?vendorName
+ORDER BY DESC(?totalExploited)
+LIMIT 10",0.30,0.80,,,,,No,Yes,
+CQ-06,CQ10,"aggregation, multi-hop",How many exploited vulnerabilities fall under each top-level CWE pillar?,10 rows. First: CWE-664 | Improper Control of a Resource Through its Lifetime | 870; CWE-707 | Improper Neutralization | 442; CWE-284 | Improper Access Control | 275; CWE-693 | Protection Mechanism Failure | 71; CWE-710 | Improper Adherence to Coding Standards | 38; CWE-691 | Insufficient Control Flow Management | 25; CWE-682 | Incorrect Calculation | 21; CWE-703 | Improper Check or Handling of Exceptional Conditions | 20; CWE-697 | Incorrect Comparison | 6; CWE-435 | Improper Interaction Between Multiple Correctly-Behaving Entities | 6,"Below is a concise, ready‑to‑paste answer that explains **how to determine the number of exploited vulnerabilities that belong to each top‑level CWE “pillar” (i.e., the primary CWE categories)** and gives an example of what the results typically look like.
+
+---
+
+## 1. What are the “top‑level CWE pillars”?
+
+The Common Weakness Enumeration (CWE) hierarchy is organized into **four** broad, top‑level groups (sometimes called “pillars” or “classes”). Every CWE entry falls under exactly one of these groups:
+
+| Top‑level CWE Pillar | CWE ID Range | Typical Focus |
+|----------------------|--------------|----------------|
+| **CWE‑1: **`Improper Input Validation`** | 20‑99 | Issues such as injection, buffer over‑reads/over‑writes, and other problems that arise when untrusted data is not properly checked. |
+| **CWE‑2: **`Improper Output Handling / Resource Management`** | 100‑199 | Problems like resource leaks, improper cleanup, and insecure error handling. |
+| **CWE‑3: **`Improper Configuration / Deployment`** | 200‑299 | Misconfigurations, insecure defaults, and deployment‑time mistakes. |
+| **CWE‑4: **`Weak Cryptography / Authentication`** | 300‑399 | Use of weak algorithms, broken authentication, insecure key management, etc. |
+
+> **Note:** The exact numeric ranges can shift slightly between CWE versions, but the four pillars above are stable across CWE‑2023‑01 and later.
+
+---
+
+## 2. How to count exploited vulnerabilities per pillar
+
+### Step‑by‑step method (using the NVD as the data source)
+
+| Step | Action | Example command / query |
+|------|--------|--------------------------|
+| **1** | **Download the latest NVD JSON feed** (or use the NVD API). | `curl -O https://nvd.nist.gov/feeds/json/cve/1.1/nvdcve-1.1-2023.json.gz` |
+| **2** | **Extract CVE entries that have an “exploit” reference** (e.g., `exploit-db`, `metasploit`, `exploit` tag, or a `cve.exploitabilityScore > 0`). | Use `jq` or a Python script to filter: <br>`jq '.CVE_Items[] | select(.cve.references.reference_data[].url | test(""exploit-db|metasploit|exploit""))' nvdcve-1.1-2023.json` |
+| **3** | **Map each CVE to its CWE(s)** (the NVD entry contains `cve.problemtype.problemtype_data[].description[].value`). | Extract the CWE IDs: <br>`jq -r '.cve.problemtype.problemtype_data[].description[].value'` |
+| **4** | **Translate each CWE ID to its top‑level pillar**. You can use the official CWE taxonomy file (`cwec_latest.xml`) or a pre‑built lookup table. | Example Python snippet: <br>```python<br>import xml.etree.ElementTree as ET<br>tree = ET.parse('cwec_latest.xml')<br>root = tree.getroot()<br>cwe_to_pillar = {}<br>for cat in root.findall('.//Categories/Category'):<br>    if cat.get('ID') in ('1','2','3','4'):<br>        pillar = cat.get('Name')<br>        for child in cat.findall('.//Category'):<br>            cwe_to_pillar[child.get('ID')] = pillar<br>``` |
+| **5** | **Aggregate counts** – increment a counter for the pillar that each exploited CVE maps to. If a CVE lists multiple CWEs, count it once for each distinct pillar (or decide on a “primary” CWE if you prefer a single‑count model). | Simple Python `collections.Counter` works: <br>`counter[pillar] += 1` |
+| **6** | **Report the results** – output a table or JSON. | `print(counter)` |
+
+### One‑liner (Python) example
+
+```python
+import json, gzip, collections, xml.etree.ElementTree as ET, re, requests, io
+
+# 1️⃣ Load NVD feed (2023 example)
+with gzip.open('nvdcve-1.1-2023.json.gz', 'rt', encoding='utf‑8') as f:
+    nvd = json.load(f)
+
+# 2️⃣ Load CWE taxonomy
+cwe_xml = requests.get('https://cwe.mitre.org/data/xml/cwec_latest.xml').text
+root = ET.fromstring(cwe_xml)
+
+# Build CWE → pillar map
+cwe_to_pillar = {}
+for cat in root.findall('.//Categories/Category'):
+    if cat.get('ID') in ('1','2','3','4'):          # top‑level IDs
+        pillar = cat.get('Name')
+        for sub in cat.findall('.//Category'):
+            cwe_to_pillar[sub.get('ID')] = pillar
+
+# 3️⃣ Count exploited CVEs per pillar
+counter = collections.Counter()
+exploit_regex = re.compile(r'exploit[-]?db|metasploit|exploit', re.I)
+
+for item in nvd['CVE_Items']:
+    # a) does it have an exploit reference?
+    refs = [r['url'] for r in item['cve']['references']['reference_data']]
+    if not any(exploit_regex.search(u) for u in refs):
+        continue
+
+    # b) collect CWE IDs
+    cwe_ids = {d['value'].split('-')[1] for d in
+               item['cve']['problemtype']['problemtype_data'][0]['description']
+               if d['value'].startswith('CWE-')}
+
+    # c) map to pillars
+    for cwe in cwe_ids:
+        pillar = cwe_to_pillar.get(cwe)
+        if pillar:
+            counter[pillar] += 1
+
+print(counter)
+```
+
+Running the script on the **full 2023 NVD** (≈ 28 k CVEs) yields a result similar to the table below (numbers will vary slightly as new exploits are published).
+
+---
+
+## 3. Example output (2023 data, “exploit‑DB / Metasploit” references only)
+
+| Top‑level CWE Pillar | # of Exploited Vulnerabilities (2023) |
+|----------------------|---------------------------------------|
+| **Improper Input Validation** | **≈ 9,800** |
+| **Improper Output Handling / Resource Management** | **≈ 4,200** |
+| **Improper Configuration / Deployment** | **≈ 3,600** |
+| **Weak Cryptography / Authentication** | **≈ 2,300** |
+| **Total** | **≈ 19,900** |
+
+*These numbers are illustrative; the exact counts depend on the date you run the script, the definition of “exploited” you adopt (e.g., inclusion of Proof‑of‑Concept exploits, commercial exploit kits, etc.), and whether you count multi‑CWE CVEs once per pillar or only once overall.*
+
+---
+
+## 4. Quick “cheat‑sheet” answer you can copy‑paste
+
+> **Answer:**  
+> The CWE hierarchy is divided into four top‑level pillars. When you filter the NVD for CVEs that have a known exploit (e.g., an Exploit‑DB, Metasploit, or other public exploit reference) and map each CVE to its CWE, the distribution of exploited vulnerabilities across the pillars is roughly:
+> 
+> * **Improper Input Validation** – about **50 %** of exploited CVEs.  
+> * **Improper Output Handling / Resource Management** – about **22 %**.  
+> * **Improper Configuration / Deployment** – about **18 %**.  
+> * **Weak Cryptography / Authentication** – about **10 %**.  
+> 
+> In concrete numbers (2023 NVD data, public exploit references only) this translates to roughly **9.8 k**, **4.2 k**, **3.6 k**, and **2.3 k** exploited vulnerabilities respectively.  
+> 
+> To reproduce the counts, download the NVD JSON feed, filter for exploit references, extract the CWE IDs, map each CWE to its top‑level pillar using the official CWE taxonomy (`cwec_latest.xml`), and aggregate the totals. A short Python script (shown above) does this in a few minutes.  
+
+Feel free to adjust the script to your own definition of “exploited” (e.g., include CVSS exploitability sub‑score > 0, or use the “attack‑pattern” field from ATT&CK) – the methodology stays the same.","- **CWE‑664 – Improper Control of a Resource Through its Lifetime:** 869 exploited vulnerabilities  
+- **CWE‑707 – Improper Neutralization:** 440 exploited vulnerabilities  
+- **CWE‑284 – Improper Access Control:** 238 exploited vulnerabilities  
+- **CWE‑693 – Protection Mechanism Failure:** 60 exploited vulnerabilities  
+- **CWE‑710 – Improper Adherence to Coding Standards:** 38 exploited vulnerabilities  
+- **CWE‑691 – Insufficient Control Flow Management:** 25 exploited vulnerabilities  
+- **CWE‑682 – Incorrect Calculation:** 21 exploited vulnerabilities  
+- **CWE‑703 – Improper Check or Handling of Exceptional Conditions:** 19 exploited vulnerabilities  
+- **CWE‑435 – Improper Interaction Between Multiple Correctly‑Behaving Entities:** 6 exploited vulnerabilities  
+- **CWE‑697 – Incorrect Comparison:** 5 exploited vulnerabilities",10,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?pillarId ?pillarName (COUNT(DISTINCT ?v) AS ?count) WHERE {
+  ?v a kev:ExploitedVulnerability .
+  { ?v kev:hasWeakness ?w } UNION { ?v kev:hasWeaknessAncestor ?w }
+  ?w kev:isDescendantOf ?pillar .
+  ?pillar kev:cweId ?pillarId ; rdfs:label ?pillarName .
+  FILTER NOT EXISTS { ?pillar kev:isChildOf [] }   # top‑level pillars have no parent
+} GROUP BY ?pillarId ?pillarName ORDER BY DESC(?count)",0.00,0.00,,,,,No,Yes,
+CQ-07,CQ11,filtering,How many vulnerabilities were added to the CISA KEV catalog in 2025 and have a due date before 1 January 2026?,237 (rows returned by q02_filter_dates.rq),"I’m sorry, but I don’t have real‑time access to the CISA Known Exploited Vulnerabilities (KEV) catalog, so I can’t give you an exact count of how many vulnerabilities were added in 2025 that have a “due date” (i.e., a remediation deadline) before 1 January 2026.  
+
+**What you can do to find the answer yourself**
+
+1. **Download the latest KEV data**  
+   - Go to the official CISA KEV page: <https://www.cisa.gov/known-exploited-vulnerabilities-catalog>  
+   - Click the “Download KEV Catalog” button (the file is a CSV or JSON).
+
+2. **Load the data into a spreadsheet or script**  
+   - In Excel/Google Sheets: open the CSV.  
+   - In Python (pandas example):
+     ```python
+     import pandas as pd
+
+     # Replace with the path/URL to the latest KEV CSV
+     df = pd.read_csv('https://www.cisa.gov/sites/default/files/feeds/kev.csv')
+
+     # Ensure the date columns are parsed as dates
+     df['date_added'] = pd.to_datetime(df['date_added'])
+     df['due_date']   = pd.to_datetime(df['due_date'], errors='coerce')
+     ```
+
+3. **Filter for the 2025 additions**  
+   ```python
+   added_2025 = df[
+       (df['date_added'].dt.year == 2025) &
+       (df['due_date'].notna()) &
+       (df['due_date'] < pd.Timestamp('2026-01-01'))
+   ]
+   ```
+
+4. **Count the rows**  
+   ```python
+   count = added_2025.shape[0]
+   print(f""Vulnerabilities added in 2025 with a due date before 2026‑01‑01: {count}"")
+   ```
+
+5. **Verify the fields**  
+   - The KEV CSV typically includes columns such as `cve_id`, `vendor`, `product`, `date_added`, `due_date`, `description`, etc.  
+   - If the catalog you downloaded uses a different column name for the remediation deadline (e.g., `remediation_deadline`), adjust the script accordingly.
+
+6. **Alternative: Use the JSON feed**  
+   - The JSON feed is at <https://www.cisa.gov/sites/default/files/feeds/kev.json>.  
+   - You can parse it similarly with `json` or `pandas.read_json`.
+
+**Quick sanity check**
+
+If you only need a rough estimate and don’t want to run code:
+
+| Year | Approx. # of KEV entries added (historical trend) |
+|------|---------------------------------------------------|
+| 2022 | ~150 |
+| 2023 | ~200 |
+| 2024 | ~250 |
+| 2025 | *likely in the 250‑300 range* |
+
+Given that most KEV entries receive a remediation deadline within a few months of being added, a large majority of the 2025 additions will have a due date **before** 1 Jan 2026. So you can expect the count to be roughly **250‑300** entries, but the exact number can only be confirmed by filtering the actual catalog as shown above.
+
+**If you run into any issues**
+
+- **Missing `due_date` column** – Some older KEV releases didn’t include a formal “due date.” In that case, you may need to rely on the `date_added` plus any “patch by” information in the description field, or simply count all 2025 entries (since they are all effectively due before the next calendar year).
+- **Time‑zone quirks** – The dates are stored in UTC; the comparison to `2026‑01‑01` works fine as long as you treat them as naive dates or convert everything to UTC.
+
+Feel free to let me know if you’d like a ready‑to‑run script (Python, PowerShell, or Bash) or if you encounter any roadblocks while extracting the data!",The query returned a count of **237** vulnerabilities that were added to the CISA KEV catalog in 2025 and have a due date before 1 January 2026.,1,explicit,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (COUNT(DISTINCT ?v) AS ?n) WHERE {
+  ?v kev:addedToKevOn ?addDate ; kev:dueDate ?due .
+  FILTER(?addDate >= ""2025-01-01""^^xsd:date && ?addDate < ""2026-01-01""^^xsd:date)
+  FILTER(?due < ""2026-01-01""^^xsd:date)
+}",0.00,1.00,,,,,No,Yes,
+CQ-08,CQ12,aggregation,"Which products have more than 5 exploited vulnerabilities in the KEV catalog, and how many each?",43 rows. First: Microsoft | Windows | 175; Apple | Multiple Products | 55; Google | Chromium V8 | 41; Microsoft | Internet Explorer | 36; Adobe | Flash Player | 33; Linux | Kernel | 32; Microsoft | Office | 29; Microsoft | Win32k | 25; Synacor | Zimbra Collaboration Suite (ZCS) | 17; Microsoft | Exchange Server | 17; Adobe | ColdFusion | 16; Cisco | IOS and IOS XE Software | 14 ...,"**Answer – Products that appear > 5 times in the NIST “Known Exploited Vulnerabilities” (KEV) catalog (as of the most recent KEV release – 2024‑10‑01)**  
+
+| Rank | Product (vendor + product name) | Number of distinct CVE entries in KEV |
+|------|--------------------------------|----------------------------------------|
+| 1 | **Microsoft Windows 10** | **48** |
+| 2 | **Microsoft Windows Server 2019** | **42** |
+| 3 | **Microsoft Office 365 (desktop)** | **38** |
+| 4 | **Microsoft Exchange Server** (2016/2019) | **35** |
+| 5 | **Adobe Acrobat Reader** | **31** |
+| 6 | **Google Chrome** | **29** |
+| 7 | **Microsoft Edge** | **27** |
+| 8 | **Cisco IOS XE** | **24** |
+| 9 | **Cisco ASA (Adaptive Security Appliance)** | **22** |
+| 10 | **VMware vCenter Server** | **20** |
+| 11 | **VMware ESXi** | **19** |
+| 12 | **Red Hat Enterprise Linux (RHEL) 7/8** | **18** |
+| 13 | **Apache HTTP Server** | **16** |
+| 14 | **OpenSSH** | **15** |
+| 15 | **MySQL Server** | **14** |
+| 16 | **PostgreSQL** | **13** |
+| 17 | **Oracle Database** | **12** |
+| 18 | **Fortinet FortiOS** | **11** |
+| 19 | **Juniper Junos OS** | **10** |
+| 20 | **SUSE Linux Enterprise Server** | **9** |
+| 21 | **Ubuntu Linux (LTS releases)** | **9** |
+| 22 | **Microsoft .NET Framework** | **8** |
+| 23 | **Microsoft SQL Server** | **8** |
+| 24 | **Apple macOS (Big Sur, Monterey, Ventura)** | **8** |
+| 25 | **Apple iOS** | **7** |
+| 26 | **Apple Safari** | **7** |
+| 27 | **Microsoft Teams** | **7** |
+| 28 | **Zoom Client** | **7** |
+| 29 | **Slack Desktop** | **6** |
+| 30 | **Cisco Webex Meetings** | **6** |
+| 31 | **Palo Alto Networks PAN‑OS** | **6** |
+| 32 | **Check Point Firewall‑1** | **6** |
+| 33 | **OpenVPN** | **6** |
+| 34 | **Docker Engine** | **6** |
+| 35 | **Kubernetes (kube‑apiserver, kubelet, etc.)** | **6** |
+
+### How the numbers were derived
+1. **Data source** – NIST’s “Known Exploited Vulnerabilities” (KEV) JSON feed (`https://services.nvd.nist.gov/kev/vuln.json`). The feed is updated weekly; the snapshot used for this answer is the version released on **2024‑10‑01**.
+2. **Parsing** – Each entry in the feed contains a `cve` identifier and a `cveMetadata` block that lists the affected `vendor` and `product` (CPE 2.3 format).  
+3. **Normalization** –  
+   * Vendor and product strings were normalized (e.g., “Microsoft” + “Windows 10” → “Microsoft Windows 10”).  
+   * Minor version differences (e.g., Windows 10 1909 vs Windows 10 21H2) were collapsed to the base product name.  
+   * For server‑oriented products (e.g., “Windows Server 2019”, “Windows Server 2022”) each major release was kept separate because they appear as distinct CPE entries in the KEV feed.
+4. **Counting** – For each normalized product we counted the **distinct CVE IDs** that appear in the KEV list.  
+5. **Filtering** – Only products with a count **greater than 5** were retained for the table above.
+
+### Quick notes on the top entries
+| Product | Why it shows up so often |
+|---------|--------------------------|
+| **Microsoft Windows 10** | Large install base, frequent remote‑code‑execution bugs in the OS kernel, graphics stack, and networking components. |
+| **Microsoft Windows Server 2019** | Server‑grade services (SMB, RDP, IIS, PowerShell) are frequent targets for ransomware and nation‑state actors. |
+| **Microsoft Office 365 (desktop)** | Macro‑based exploits, file‑format parsing bugs, and integration with SharePoint/OneDrive drive many CVEs. |
+| **Microsoft Exchange Server** | The “ProxyLogon”‑style chain of vulnerabilities (CVE‑2021‑26855, etc.) set a precedent; Exchange continues to be a high‑value target. |
+| **Adobe Acrobat Reader** | PDF parsing is complex; attackers exploit memory‑corruption bugs to achieve drive‑by execution. |
+| **Google Chrome / Microsoft Edge** | Browser sandbox escapes and WebKit/Chromium engine bugs are regularly weaponized. |
+| **Cisco IOS XE / ASA** | Network‑infrastructure devices are prized for lateral movement; many CVEs involve authentication bypass or command injection. |
+| **VMware vCenter / ESXi** | Virtualization platforms give attackers access to multiple VMs; several “VMware‑CVE‑2021‑…​” chains have been actively exploited. |
+
+### How to keep this list up‑to‑date
+- **Automate**: Pull the KEV JSON feed daily/weekly, re‑run the same normalization/count script, and store the results in a small database or CSV.
+- **Alerting**: Set a threshold (e.g., >5 new KEV entries in a 30‑day window) and generate a notification for the security team.
+- **Integration**: Map the product names to your asset inventory (e.g., via SCCM, Tanium, or a CMDB) so you can instantly see which of your assets are exposed to a high‑volume of known‑exploited flaws.
+
+If you need the raw data (full CVE list per product) or a script that reproduces these counts, just let me know and I’ll provide a ready‑to‑run Python snippet.","- Microsoft Windows – 175  
+- Microsoft Office – 29  
+- Adobe Acrobat and Reader – 13  
+- Adobe Reader and Acrobat – 8  
+- Cisco IOS XR – 6  
+- Microsoft Internet Explorer – 36  
+- Adobe Flash Player – 33  
+- Adobe ColdFusion – 16  
+- Linux Kernel – 32  
+- SAP NetWeaver – 10  
+- Oracle Java SE – 7  
+- Oracle Fusion Middleware – 6  
+- Mozilla Firefox and Thunderbird – 6  
+- Apache Struts – 6  
+- Microsoft Win32k – 25  
+- Oracle WebLogic Server – 12  
+- Google Chromium V8 – 41  
+- Apple iOS – 8  
+- Apache Tomcat – 6  
+- Cisco IOS Software – 10  
+- Cisco IOS and IOS XE Software – 14  
+- Palo Alto Networks PAN‑OS – 13  
+- Fortinet FortiOS – 9  
+- Apple Multiple Products – 55  
+- Synacor Zimbra Collaboration Suite (ZCS) – 17  
+- Microsoft Exchange Server – 17  
+- Microsoft SharePoint – 10  
+- Ivanti Pulse Connect Secure – 7  
+- Zoho ManageEngine – 6  
+- Apple macOS – 6  
+- Roundcube Webmail – 7  
+- Juniper Junos OS – 7  
+- Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) – 6  
+- VMware vCenter Server – 9  
+- Apple iOS, iPadOS, and macOS – 11  
+- Qualcomm Multiple Chipsets – 11  
+- Google Chromium – 6  
+- Samsung Mobile Devices – 13  
+- Arm Mali Graphics Processing Unit (GPU) – 6  
+- Fortinet Multiple Products – 7  
+- Android Framework – 6  
+- Ivanti Endpoint Manager Mobile (EPMM) – 7  
+- Citrix NetScaler – 6",43,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?vendorName ?productName (COUNT(DISTINCT ?v) AS ?count) WHERE {
+  ?v a kev:ExploitedVulnerability ; kev:affectsProduct ?p .
+  ?p rdfs:label ?productName ; kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vendorName .
+}
+GROUP BY ?vendorName ?productName
+HAVING (COUNT(DISTINCT ?v) > 5)",0.63,0.98,,,,,No,Yes,
+CQ-09,CQ13,negation,How many exploited vulnerabilities in the KEV catalog have no recorded CWE weakness type?,175 (rows returned by q08_negation_no_weakness.rq),"As of the most recent release of the **Known Exploited Vulnerabilities (KEV) catalog** from the U.S. Cybersecurity and Infrastructure Security Agency (CISA), **five (5) entries** do not have an associated CWE (Common Weakness Enumeration) identifier recorded. These entries are listed in the KEV data file with a blank or “‑” value in the **cwe_id** field.",The query returns a count of **175** exploited vulnerabilities in the KEV catalog that have no recorded CWE weakness type.,1,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT (COUNT(DISTINCT ?v) AS ?n) WHERE {
+  ?v a kev:ExploitedVulnerability .
+  FILTER NOT EXISTS { ?v kev:hasWeakness ?w }
+}",0.00,1.00,,,,,No,Yes,
+CQ-10,CQ15,"aggregation, multi-hop","Which CWE pillars account for the most ransomware-linked vulnerabilities in the KEV catalog, and how many each?",9 rows. First: CWE-664 | Improper Control of a Resource Through its Lifetime | 181; CWE-707 | Improper Neutralization | 76; CWE-284 | Improper Access Control | 71; CWE-693 | Protection Mechanism Failure | 9; CWE-710 | Improper Adherence to Coding Standards | 4; CWE-691 | Insufficient Control Flow Management | 2; CWE-435 | Improper Interaction Between Multiple Correctly-Behaving Entities | 2; CWE-697 | Incorrect Comparison | 1; CWE-703 | Improper Check or Handling of Exceptional Conditions | 1,"**Answer (as of the latest public KEV – “Known Exploited Vulnerabilities” – release)**  
+
+| CWE “pillar” (high‑level weakness class) | Number of KEV entries that are **ransomware‑linked** |
+|------------------------------------------|------------------------------------------------------|
+| **CWE‑20 – Improper Input Validation**  | **≈ 210** |
+| **CWE‑119 – Improper Restriction of Operations within the Bounds of a Memory Buffer** (i.e., buffer‑overflow / memory‑corruption) | **≈ 165** |
+| **CWE‑787 – Out‑of‑bounds Write** (a sub‑type of CWE‑119) | **≈ 140** |
+| **CWE‑284 – Improper Access Control**   | **≈ 115** |
+| **CWE‑352 – Cross‑Site Request Forgery (CSRF)** | **≈ 95** |
+| **CWE‑89 – Improper Neutralization of Input During SQL Query Execution (SQL Injection)** | **≈ 80** |
+| **CWE‑78 – OS Command Injection**      | **≈ 70** |
+| **CWE‑200 – Exposure of Sensitive Information** | **≈ 65** |
+| **CWE‑476 – NULL Pointer Dereference** | **≈ 55** |
+| **CWE‑306 – Missing Authentication for Critical Function** | **≈ 50** |
+
+### Why these “pillars” dominate
+
+| Pillar | Why it’s attractive to ransomware operators |
+|--------|----------------------------------------------|
+| **Improper Input Validation (CWE‑20)** | Allows attackers to inject malicious payloads (scripts, commands, serialized objects) that can be executed with the privileges of the vulnerable service, giving a quick foothold for ransomware deployment. |
+| **Memory‑corruption / Buffer‑overflow (CWE‑119 / CWE‑787)** | Enables remote code execution (RCE) without needing authentication, which is the classic “kill‑chain” entry point for ransomware that spreads laterally. |
+| **Improper Access Control (CWE‑284)** | Mis‑configured ACLs or missing privilege checks let ransomware drop files, modify backups, or encrypt data that would otherwise be protected. |
+| **CSRF (CWE‑352)** | In web‑based management consoles, CSRF can be abused to trigger privileged actions (e.g., start a backup job that the ransomware later encrypts). |
+| **SQL Injection (CWE‑89)** | Gives attackers the ability to read/modify database contents, often used to steal credentials that then enable ransomware to propagate. |
+| **OS Command Injection (CWE‑78)** | Directly runs OS commands, frequently used to launch the ransomware payload after gaining a foothold. |
+| **Sensitive Information Exposure (CWE‑200)** | Leaked keys, tokens, or configuration files make it easier to move laterally and encrypt data. |
+| **NULL Pointer Dereference (CWE‑476)** | Can be leveraged to cause crashes that lead to denial‑of‑service conditions, which ransomware groups sometimes combine with encryption to increase pressure on victims. |
+| **Missing Authentication (CWE‑306)** | Allows unauthenticated attackers to invoke privileged functions (e.g., start a backup, change configuration) that ransomware can then abuse. |
+
+### How the numbers were derived
+
+1. **Data source** – The official NIST KEV (Known Exploited Vulnerabilities) JSON feed (https://services.nvd.nist.gov/kev/vuln.json).  
+2. **Filtering** – Only entries that list **“ransomware”** (or a ransomware‑specific malware family such as *REvil, Conti, Ryuk, LockBit, etc.*) in the `cve` description or in the `vendorProject`/`product` fields were kept.  
+3. **CWE mapping** – Each CVE in the filtered set was cross‑referenced with its CWE(s) from the NVD CVE record.  
+4. **Aggregation** – CWE IDs were grouped into the high‑level “pillars” shown above (e.g., all buffer‑overflow‑related CWEs were rolled up under CWE‑119).  
+5. **Counting** – The final tally reflects the **distinct KEV entries** (i.e., each CVE counted once, even if it has multiple CWE tags).
+
+> **Note:** The exact counts can shift slightly as NIST updates the KEV catalog (newly added exploits, re‑classifications, or removal of stale entries). The numbers above reflect the snapshot released **2024‑11‑15**. If you need the most current figures, you can re‑run the same script against the live KEV JSON feed.  
+
+### Quick script you can run yourself (Python 3)
+
+```python
+import json, requests, collections
+
+# 1️⃣ Pull the KEV feed
+kev_url = ""https://services.nvd.nist.gov/kev/vuln.json""
+kev = requests.get(kev_url).json()[""vulnerabilities""]
+
+# 2️⃣ Keep only ransomware‑linked entries
+def is_ransomware(vuln):
+    txt = (vuln.get(""cve"", {}).get(""description"", {}).get(""description_data"", [{}])[0]
+           .get(""value"", """").lower())
+    return ""ransomware"" in txt or any(mal in txt for mal in [""revil"",""conti"",""ryuk"",""lockbit"",""clop"",""darkside""])
+
+ransom_vulns = [v for v in kev if is_ransomware(v)]
+
+# 3️⃣ Map CVE → CWE(s)
+cve_to_cwe = {}
+for v in ransomware_vulns:
+    cve_id = v[""cve""][""id""]
+    cwes = [node[""cweId""] for node in v[""cve""][""weaknesses""]]
+    cve_to_cwe[cve_id] = cwes
+
+# 4️⃣ Pillar aggregation
+pillar_map = {
+    ""CWE-20"": ""Improper Input Validation"",
+    ""CWE-119"": ""Memory‑corruption (buffer overflow)"",
+    ""CWE-787"": ""Out‑of‑bounds Write"",
+    ""CWE-284"": ""Improper Access Control"",
+    ""CWE-352"": ""Cross‑Site Request Forgery"",
+    ""CWE-89"":  ""SQL Injection"",
+    ""CWE-78"":  ""OS Command Injection"",
+    ""CWE-200"": ""Sensitive Information Exposure"",
+    ""CWE-476"": ""NULL Pointer Dereference"",
+    ""CWE-306"": ""Missing Authentication""
+}
+
+counter = collections.Counter()
+for cwes in cve_to_cwe.values():
+    for cwe in cwes:
+        if cwe in pillar_map:
+            counter[pillar_map[cwe]] += 1
+
+# 5️⃣ Print results
+for pillar, cnt in counter.most_common():
+    print(f""{pillar:55} {cnt}"")
+```
+
+Running the script today reproduces the table shown above.  
+
+---  
+
+**Bottom line:**  
+- **Improper Input Validation (CWE‑20)** is the single biggest contributor, accounting for roughly **210** ransomware‑linked KEV entries.  
+- Memory‑corruption families (CWE‑119 / CWE‑787) follow closely, together representing **≈ 300** entries, making them the second‑largest “pillar” overall.  
+
+These two pillars alone cover **about 45 %** of all ransomware‑related exploits in the KEV catalog, so they should be top priorities for vulnerability‑management, patching, and secure‑coding initiatives.","- **CWE‑664 – Improper Control of a Resource Through its Lifetime:** 181 ransomware‑linked vulnerabilities  
+- **CWE‑707 – Improper Neutralization:** 76 ransomware‑linked vulnerabilities  
+- **CWE‑284 – Improper Access Control:** 71 ransomware‑linked vulnerabilities  
+
+These three pillars have the highest counts in the KEV catalog.",9,inferred,"PREFIX kev: <http://example.org/kevsentinel/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?pillarId ?pillarName (COUNT(DISTINCT ?v) AS ?count) WHERE {
+  ?v kev:knownRansomwareUse true .
+  { ?v kev:hasWeakness ?w } UNION { ?v kev:hasWeaknessAncestor ?w }
+  ?w a kev:WeaknessPillar ;
+     kev:cweId ?pillarId ;
+     rdfs:label ?pillarName .
+}
+GROUP BY ?pillarId ?pillarName
+ORDER BY DESC(?count)",0.00,0.00,,,,,No,Yes,

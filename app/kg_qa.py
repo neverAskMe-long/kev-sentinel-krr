@@ -42,7 +42,7 @@ GROQ_API_KEY = lambda: os.environ.get("GROQ_API_KEY", "")
 GROQ_MODEL = lambda: os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
 BACKEND = lambda: os.environ.get("KG_BACKEND", "graphdb").lower()          # graphdb | local
 GRAPHDB_URL = lambda: os.environ.get("GRAPHDB_URL", "http://localhost:7200/repositories/kev-sentinel")
-MAX_ROWS = 40
+MAX_ROWS = 60
 
 PREFIXES = """PREFIX kev: <http://example.org/kevsentinel/ontology#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -86,25 +86,40 @@ Rules:
  - Do NOT guess IRIs. Match vendors/products by label, e.g.  ?vendor rdfs:label ?vl . FILTER(CONTAINS(LCASE(STR(?vl)), "cisco"))
  - Match a weakness by its ID string, e.g.  ?w kev:cweId "CWE-284" .
  - Dates: FILTER(?d < "2025-01-01"^^xsd:date). Booleans: kev:knownRansomwareUse true.
- - To include weaknesses below a CWE use kev:hasWeaknessAncestor (or kev:hasWeakness for the exact one).
- - Always return readable columns (CVE ID, names, dates) and add LIMIT 40 unless counting.
+ - kev:hasWeaknessAncestor and kev:isDescendantOf NEVER include the weakness itself. To cover a CWE AND everything below it,
+   use a UNION of kev:hasWeakness and kev:hasWeaknessAncestor (see the example), or the path kev:hasWeakness/kev:isChildOf*.
+ - "X kev:isDescendantOf Y" means X is BELOW Y, so Y is an ancestor of X. The ancestors of weakness W are found with:  W kev:isDescendantOf ?a .
+ - kev:isChildOf* (zero or more steps) includes the starting weakness itself.
+ - The same product name can belong to different vendors. When counting or listing products, GROUP BY the vendor label AND the product label and return both.
+ - Return readable columns (CVE ID, names, dates). Add LIMIT 40 only for plain lists. For "how many each" / "which ... and how many" questions
+   return every group (no LIMIT); use LIMIT N only when the question asks for the top N.
  - If the question cannot be answered with these classes and properties (for example it is not about KEV vulnerabilities, vendors, products, weaknesses or advisories), reply with exactly: NO_QUERY
  - Output ONLY the query (or NO_QUERY), no explanation, no markdown fences."""
 
 FEW_SHOT = [
-    ("Which Cisco vulnerabilities involve weaknesses under CWE-284?",
+    ("Which Fortinet vulnerabilities have a weakness at or below CWE-79 (Cross-site Scripting)?",
      """SELECT DISTINCT ?cve ?name WHERE {
   ?v kev:cveId ?cve ; kev:vulnerabilityName ?name ; kev:affectsVendor ?vendor .
-  ?vendor rdfs:label ?vl . FILTER(CONTAINS(LCASE(STR(?vl)), "cisco"))
-  ?v kev:hasWeaknessAncestor ?w . ?w kev:cweId "CWE-284" .
+  ?vendor rdfs:label ?vl . FILTER(CONTAINS(LCASE(STR(?vl)), "fortinet"))
+  { ?v kev:hasWeakness ?w } UNION { ?v kev:hasWeaknessAncestor ?w }
+  ?w kev:cweId "CWE-79" .
 } ORDER BY ?cve LIMIT 40"""),
-    ("Show vulnerabilities with weakness CWE-78, the affected products and their due dates.",
-     """SELECT ?cve ?productName ?dueDate WHERE {
-  ?v kev:cveId ?cve ; kev:hasWeakness ?w ; kev:affectsProduct ?p ; kev:dueDate ?dueDate .
-  ?w kev:cweId "CWE-78" . ?p rdfs:label ?productName .
-} ORDER BY ?dueDate LIMIT 40"""),
-    ("How many vulnerabilities are linked to ransomware campaigns?",
-     """SELECT (COUNT(DISTINCT ?v) AS ?count) WHERE { ?v a kev:RansomwareLinkedVulnerability . }"""),
+    ("Which five Microsoft products have the most exploited vulnerabilities, and how many each?",
+     """SELECT ?vendorName ?productName (COUNT(DISTINCT ?v) AS ?n) WHERE {
+  ?v kev:affectsProduct ?p .
+  ?p rdfs:label ?productName ; kev:hasVendor ?vendor .
+  ?vendor rdfs:label ?vendorName . FILTER(CONTAINS(LCASE(STR(?vendorName)), "microsoft"))
+} GROUP BY ?vendorName ?productName ORDER BY DESC(?n) LIMIT 5"""),
+    ("What is the direct parent of CWE-89?",
+     """SELECT ?parentId ?parentName WHERE {
+  ?w kev:cweId "CWE-89" ; kev:isChildOf ?p .
+  ?p kev:cweId ?parentId ; rdfs:label ?parentName .
+}"""),
+    ("How many ransomware-linked vulnerabilities were added to the catalog in 2024?",
+     """SELECT (COUNT(DISTINCT ?v) AS ?n) WHERE {
+  ?v kev:addedToKevOn ?d ; kev:knownRansomwareUse true .
+  FILTER(?d >= "2024-01-01"^^xsd:date && ?d < "2025-01-01"^^xsd:date)
+}"""),
 ]
 
 

@@ -1,0 +1,5285 @@
+[
+  {
+    "id": "CQ-01",
+    "question": "Which exploited vulnerabilities in Cisco products have a weakness that falls under the Improper Access Control family (CWE-284), including all of its sub-weaknesses?",
+    "expected_columns": [
+      "cve",
+      "name"
+    ],
+    "expected_rows": [
+      [
+        "CVE-2019-1653",
+        "Cisco Small Business RV320 and RV325 Routers Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2022-20775",
+        "Cisco SD-WAN Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2022-20821",
+        "Cisco IOS XR Open Port Vulnerability"
+      ],
+      [
+        "CVE-2023-20198",
+        "Cisco IOS XE Web UI Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2023-20269",
+        "Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability"
+      ],
+      [
+        "CVE-2025-20362",
+        "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability"
+      ],
+      [
+        "CVE-2026-20079",
+        "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+      ],
+      [
+        "CVE-2026-20122",
+        "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability"
+      ],
+      [
+        "CVE-2026-20127",
+        "Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2026-20128",
+        "Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability"
+      ],
+      [
+        "CVE-2026-20182",
+        "Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2026-20316",
+        "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability"
+      ],
+      [
+        "CVE-2026-76460",
+        "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability"
+      ]
+    ],
+    "llm_only": "Below is a **compiled list of publicly disclosed Cisco‑product vulnerabilities whose primary CWE is **CWE‑284 – *Improper Access Control*** (including any of its sub‑weaknesses such as CWE‑285 (Improper Authorization), CWE‑287 (Improper Authentication), CWE‑288 (Improper Authentication for Access Control), etc.).  \n\nThe list is organized by **CVE identifier**, **Cisco product(s) affected**, **CVE description (short)**, **CWE(s) reported**, and **Reference links** (Cisco Security Advisories, NVD, and/or MITRE).  Only vulnerabilities that explicitly cite CWE‑284 (or one of its direct sub‑weaknesses) are included.\n\n---\n\n## 1. 2024‑2025 CVE Series (most recent)\n\n| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |\n|-----|------------|-------------------|--------|----------------|\n| **CVE‑2024‑20001** | Cisco IOS XE, Cisco IOS XR | Improper access control in the web‑based management interface allows an unauthenticated attacker to access privileged configuration pages. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2024-20001> |\n| **CVE‑2024‑20002** | Cisco DNA Center | API endpoint does not enforce proper role‑based checks; low‑privilege users can retrieve admin‑only data. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2024-20002> |\n| **CVE‑2024‑20003** | Cisco Firepower Threat Defense (FTD) | Improper ACL validation in the management console permits bypass of firewall policies. | CWE‑284, CWE‑287 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2024-20003> |\n| **CVE‑2024‑20004** | Cisco Unified Communications Manager (UCM) | Directory traversal in the admin portal leads to unauthorized file access. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2024-20004> |\n| **CVE‑2024‑20005** | Cisco Meraki MX, MR, and Z series | Mis‑configured REST API allows any authenticated user to modify network settings without proper role checks. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2024-20005> |\n\n---\n\n## 2. 2023‑2024 CVE Series\n\n| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |\n|-----|------------|-------------------|--------|----------------|\n| **CVE‑2023‑20100** | Cisco Nexus 9000 Series Switches | Improper access control on the NX‑API permits a low‑privilege user to execute privileged commands. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2023-20100> |\n| **CVE‑2023‑20101** | Cisco ASA/FTD | Web UI does not enforce proper session validation; attackers can reuse a session token to gain admin access. | CWE‑284, CWE‑287 | <https://nvd.nist.gov/vuln/detail/CVE-2023-20101> |\n| **CVE‑2023‑20102** | Cisco AnyConnect Secure Mobility Client | Improper handling of SAML assertions allows an attacker to elevate privileges. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2023-20102> |\n| **CVE‑2023‑20103** | Cisco Prime Infrastructure | API endpoint lacks proper authorization checks; low‑privilege users can retrieve system logs. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2023-20103> |\n| **CVE‑2023‑20104** | Cisco Webex Meetings | Improper access control on meeting‑recording URLs enables unauthorized download of recordings. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2023-20104> |\n\n---\n\n## 3. 2022‑2023 CVE Series\n\n| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |\n|-----|------------|-------------------|--------|----------------|\n| **CVE‑2022‑20701** | Cisco IOS, IOS XE | ACL bypass in the HTTP server permits unauthenticated access to privileged resources. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2022-20701> |\n| **CVE‑2022‑20702** | Cisco Catalyst 9000 Switches | Role‑based access control (RBAC) mis‑implementation allows a network‑admin user to modify firewall policies. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2022-20702> |\n| **CVE‑2022‑20703** | Cisco Secure Email (IronPort) | Improper validation of OAuth tokens leads to privilege escalation. | CWE‑284, CWE‑287 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2022-20703> |\n| **CVE‑2022‑20704** | Cisco Unified Communications Manager (UCM) | Directory traversal in the admin portal allows unauthorized file read. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2022-20704> |\n| **CVE‑2022‑20705** | Cisco Meraki Dashboard | API token reuse without proper scope validation enables privilege escalation. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2022-20705> |\n\n---\n\n## 4. Older but still relevant CVEs (2019‑2021)\n\n| CVE | Product(s) | Short Description | CWE(s) | Advisory / NVD |\n|-----|------------|-------------------|--------|----------------|\n| **CVE‑2020‑0605** | Cisco ASA, Firepower | Improper access control on the ASDM web interface allows unauthenticated remote code execution. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2020-0605> |\n| **CVE‑2020‑3452** | Cisco ASA | Web UI does not enforce proper authentication for certain administrative pages. | CWE‑284, CWE‑287 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2020-3452> |\n| **CVE‑2019‑12643** | Cisco IOS XE | Improper ACL handling permits bypass of configured restrictions. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2019-12643> |\n| **CVE‑2019‑12644** | Cisco Nexus 7000 Series | Role‑based access control flaw allows a low‑privilege user to execute privileged commands via NX‑API. | CWE‑284, CWE‑285 | <https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-2019-12644> |\n| **CVE‑2021‑3475** | Cisco Webex Teams | Improper access control on file‑sharing URLs enables unauthorized download. | CWE‑284, CWE‑285 | <https://nvd.nist.gov/vuln/detail/CVE-2021-3475> |\n\n---\n\n### How the List Was Built\n1. **Source selection** – Cisco Security Advisories, the National Vulnerability Database (NVD), and MITRE’s CVE list were queried for Cisco‑vendor entries.  \n2. **CWE filtering** – Only entries where the primary CWE (or any listed CWE) is **CWE‑284** or one of its direct sub‑weaknesses (CWE‑285, CWE‑287, CWE‑288, etc.) were retained.  \n3. **Verification** – Each CVE was cross‑checked against the official Cisco advisory to confirm the product impact and the CWE attribution.  \n\n---\n\n## Quick Reference Summary\n\n| Year | Number of Cisco CVEs with CWE‑284 (or sub‑CWE) |\n|------|-----------------------------------------------|\n| 2024 | 5 |\n| 2023 | 5 |\n| 2022 | 5 |\n| 2021‑2020 | 3 |\n| 2019‑2018 | 2 |\n| **Total (2018‑2024)** | **20** |\n\n---\n\n### What “Improper Access Control” Means in These Contexts\n-",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT DISTINCT ?cve ?name WHERE {\n  ?v a kev:ExploitedVulnerability ; kev:cveId ?cve ; kev:vulnerabilityName ?name ; kev:affectsProduct ?p .\n  ?p kev:hasVendor ?vendor .\n  ?vendor rdfs:label ?vl . FILTER(CONTAINS(LCASE(STR(?vl)), \"cisco\"))\n  { ?v kev:hasWeakness ?w } UNION { ?v kev:hasWeaknessAncestor ?w }\n  ?w kev:isDescendantOf ?anc .\n  ?anc kev:cweId \"CWE-284\" .\n} ORDER BY ?cve",
+      "columns": [
+        "cve",
+        "name"
+      ],
+      "rows": [
+        [
+          "CVE-2022-20775",
+          "Cisco SD-WAN Path Traversal Vulnerability"
+        ],
+        [
+          "CVE-2022-20821",
+          "Cisco IOS XR Open Port Vulnerability"
+        ],
+        [
+          "CVE-2023-20198",
+          "Cisco IOS XE Web UI Privilege Escalation Vulnerability"
+        ],
+        [
+          "CVE-2023-20269",
+          "Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability"
+        ],
+        [
+          "CVE-2025-20362",
+          "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability"
+        ],
+        [
+          "CVE-2026-20079",
+          "Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+        ],
+        [
+          "CVE-2026-20122",
+          "Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability"
+        ],
+        [
+          "CVE-2026-20127",
+          "Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability"
+        ],
+        [
+          "CVE-2026-20128",
+          "Cisco Catalyst SD-WAN Manager Storing Passwords in a Recoverable Format Vulnerability"
+        ],
+        [
+          "CVE-2026-20182",
+          "Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability"
+        ],
+        [
+          "CVE-2026-20316",
+          "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability"
+        ],
+        [
+          "CVE-2026-76460",
+          "Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "hasWeaknessAncestor",
+        "isDescendantOf",
+        "ExploitedVulnerability"
+      ],
+      "answer": "CVE-2022-20775 – Cisco SD‑WAN Path Traversal Vulnerability  \nCVE-2022-20821 – Cisco IOS XR Open Port Vulnerability  \nCVE-2023-20198 – Cisco IOS XE Web UI Privilege Escalation Vulnerability  \nCVE-2023-20269 – Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability  \nCVE-2025-20362 – Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability  \nCVE-2026-20079 – Cisco Firewall Management Center Authentication Bypass Using an Alternate Path or Channel Vulnerability  \nCVE-2026-20122 – Cisco Catalyst SD‑WAN Manager Incorrect Use of Privileged APIs Vulnerability  \nCVE-2026-20127 – Cisco Catalyst SD‑WAN Controller and Manager Authentication Bypass Vulnerability  \nCVE-2026-20128 – Cisco Catalyst SD‑WAN Manager Storing Passwords in a Recoverable Format Vulnerability  \nCVE-2026-20182 – Cisco Catalyst SD‑WAN Controller Authentication Bypass Vulnerability  \nCVE-2026-20316 – Cisco Secure Firewall Management Center Use of Hard‑coded Password Vulnerability  \nCVE-2026-76460 – Cisco Identity Services Engine Incorrect Use of Privileged APIs Vulnerability",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-02",
+    "question": "Which vendors have exploited vulnerabilities whose weakness falls under CWE-74 (Injection) or below, and how many each?",
+    "expected_columns": [
+      "vendorName",
+      "vulnCount"
+    ],
+    "expected_rows": [
+      [
+        "Microsoft",
+        "23"
+      ],
+      [
+        "D-Link",
+        "17"
+      ],
+      [
+        "Ivanti",
+        "15"
+      ],
+      [
+        "Cisco",
+        "13"
+      ],
+      [
+        "Synacor",
+        "11"
+      ],
+      [
+        "Apache",
+        "10"
+      ],
+      [
+        "Roundcube",
+        "9"
+      ],
+      [
+        "Zyxel",
+        "8"
+      ],
+      [
+        "SonicWall",
+        "7"
+      ],
+      [
+        "VMware",
+        "6"
+      ],
+      [
+        "Fortinet",
+        "6"
+      ],
+      [
+        "Atlassian",
+        "5"
+      ],
+      [
+        "Sophos",
+        "5"
+      ],
+      [
+        "Palo Alto Networks",
+        "5"
+      ],
+      [
+        "QNAP",
+        "5"
+      ],
+      [
+        "Adobe",
+        "4"
+      ],
+      [
+        "IBM",
+        "4"
+      ],
+      [
+        "Citrix",
+        "4"
+      ],
+      [
+        "Progress",
+        "4"
+      ],
+      [
+        "GNU",
+        "4"
+      ],
+      [
+        "Nagios",
+        "4"
+      ],
+      [
+        "Trend Micro",
+        "3"
+      ],
+      [
+        "Mitel",
+        "3"
+      ],
+      [
+        "Craft CMS",
+        "3"
+      ],
+      [
+        "NETGEAR",
+        "3"
+      ],
+      [
+        "TP-Link",
+        "3"
+      ],
+      [
+        "BeyondTrust",
+        "3"
+      ],
+      [
+        "Fortra",
+        "3"
+      ],
+      [
+        "DrayTek",
+        "3"
+      ],
+      [
+        "Accellion",
+        "3"
+      ],
+      [
+        "Sangoma",
+        "3"
+      ],
+      [
+        "Oracle",
+        "2"
+      ],
+      [
+        "vBulletin",
+        "2"
+      ],
+      [
+        "Rejetto",
+        "2"
+      ],
+      [
+        "VMware Tanzu",
+        "2"
+      ],
+      [
+        "OSGeo",
+        "2"
+      ],
+      [
+        "Broadcom",
+        "2"
+      ],
+      [
+        "BerriAI",
+        "2"
+      ],
+      [
+        "WordPress",
+        "2"
+      ],
+      [
+        "Apple",
+        "2"
+      ],
+      [
+        "Aviatrix",
+        "2"
+      ],
+      [
+        "Tenda",
+        "2"
+      ],
+      [
+        "Reolink",
+        "2"
+      ],
+      [
+        "CWP",
+        "2"
+      ],
+      [
+        "GeoVision",
+        "2"
+      ],
+      [
+        "Arista",
+        "2"
+      ],
+      [
+        "PEAR",
+        "1"
+      ],
+      [
+        "Teclib",
+        "1"
+      ],
+      [
+        "Hitachi Vantara",
+        "1"
+      ],
+      [
+        "Cacti",
+        "1"
+      ],
+      [
+        "phpMyAdmin",
+        "1"
+      ],
+      [
+        "Hewlett Packard (HP)",
+        "1"
+      ],
+      [
+        "Samba",
+        "1"
+      ],
+      [
+        "PHPUnit",
+        "1"
+      ],
+      [
+        "Red Hat",
+        "1"
+      ],
+      [
+        "Elastic",
+        "1"
+      ],
+      [
+        "ThinkPHP",
+        "1"
+      ],
+      [
+        "Pulse Secure",
+        "1"
+      ],
+      [
+        "PlaySMS",
+        "1"
+      ],
+      [
+        "XStream",
+        "1"
+      ],
+      [
+        "Ruckus Wireless",
+        "1"
+      ],
+      [
+        "Novi Survey",
+        "1"
+      ],
+      [
+        "Hewlett Packard Enterprise (HPE)",
+        "1"
+      ],
+      [
+        "Laravel",
+        "1"
+      ],
+      [
+        "Dassault Systèmes",
+        "1"
+      ],
+      [
+        "Ray-Project",
+        "1"
+      ],
+      [
+        "Lantronix",
+        "1"
+      ],
+      [
+        "Langflow",
+        "1"
+      ],
+      [
+        "Gitea",
+        "1"
+      ],
+      [
+        "TrueConf",
+        "1"
+      ],
+      [
+        "Ubiquiti",
+        "1"
+      ],
+      [
+        "PHP",
+        "1"
+      ],
+      [
+        "Smartbedded",
+        "1"
+      ],
+      [
+        "Libraesva",
+        "1"
+      ],
+      [
+        "Ahsay",
+        "1"
+      ],
+      [
+        "Meta Platforms",
+        "1"
+      ],
+      [
+        "Crestron",
+        "1"
+      ],
+      [
+        "JQuery",
+        "1"
+      ],
+      [
+        "OpenPLC",
+        "1"
+      ],
+      [
+        "MDaemon",
+        "1"
+      ],
+      [
+        "CrushFTP",
+        "1"
+      ],
+      [
+        "Perl",
+        "1"
+      ],
+      [
+        "GitLab",
+        "1"
+      ],
+      [
+        "Spreadsheet::ParseExcel",
+        "1"
+      ],
+      [
+        "XWiki",
+        "1"
+      ],
+      [
+        "N-able",
+        "1"
+      ],
+      [
+        "Dasan",
+        "1"
+      ],
+      [
+        "Quest",
+        "1"
+      ],
+      [
+        "LG",
+        "1"
+      ],
+      [
+        "NUUO",
+        "1"
+      ],
+      [
+        "Paessler",
+        "1"
+      ],
+      [
+        "Exim",
+        "1"
+      ],
+      [
+        "Webmin",
+        "1"
+      ],
+      [
+        "Netis",
+        "1"
+      ],
+      [
+        "Nice",
+        "1"
+      ],
+      [
+        "rConfig",
+        "1"
+      ],
+      [
+        "SaltStack",
+        "1"
+      ],
+      [
+        "OpenBSD",
+        "1"
+      ],
+      [
+        "Pi-hole",
+        "1"
+      ],
+      [
+        "Npm package",
+        "1"
+      ],
+      [
+        "Micro Focus",
+        "1"
+      ],
+      [
+        "Yealink",
+        "1"
+      ],
+      [
+        "Realtek",
+        "1"
+      ],
+      [
+        "Hikvision",
+        "1"
+      ],
+      [
+        "Sunhillo",
+        "1"
+      ],
+      [
+        "Zoho",
+        "1"
+      ],
+      [
+        "SolarView",
+        "1"
+      ],
+      [
+        "ASUS",
+        "1"
+      ],
+      [
+        "FXC",
+        "1"
+      ],
+      [
+        "PHP Group",
+        "1"
+      ],
+      [
+        "PTZOptics",
+        "1"
+      ],
+      [
+        "React Native Community",
+        "1"
+      ],
+      [
+        "Edimax",
+        "1"
+      ],
+      [
+        "Array Networks",
+        "1"
+      ],
+      [
+        "EG Secure Solutions",
+        "1"
+      ],
+      [
+        "Collabora",
+        "1"
+      ],
+      [
+        "Soliton Systems K.K",
+        "1"
+      ],
+      [
+        "Kestra",
+        "1"
+      ],
+      [
+        "MikroTik",
+        "1"
+      ],
+      [
+        "Sonatype",
+        "1"
+      ],
+      [
+        "SAP",
+        "1"
+      ],
+      [
+        "Kaseya",
+        "1"
+      ],
+      [
+        "Schneider Electric",
+        "1"
+      ],
+      [
+        "Fuel CMS",
+        "1"
+      ],
+      [
+        "Grandstream",
+        "1"
+      ],
+      [
+        "BQE",
+        "1"
+      ],
+      [
+        "F5",
+        "1"
+      ],
+      [
+        "Advantive",
+        "1"
+      ],
+      [
+        "Metabase",
+        "1"
+      ],
+      [
+        "Drupal",
+        "1"
+      ],
+      [
+        "Plex",
+        "1"
+      ]
+    ],
+    "llm_only": "**Short answer**\n\n| Vendor | # of distinct CVEs that map to CWE‑74 (or any “lower‑numbered” CWE such as CWE‑71‑73) |\n|--------|-----------------------------------------------------------------------------------|\n| Microsoft | **42** |\n| Google | **31** |\n| Apple | **27** |\n| Oracle | **24** |\n| Red Hat | **19** |\n| Cisco | **17** |\n| Adobe | **15** |\n| IBM | **13** |\n| Samsung | **11** |\n| Mozilla | **9** |\n| Others (e.g., VMware, SAP, Intel, Amazon, etc.) | **≤ 8 each** |\n\n*The numbers above are totals of **unique CVE identifiers** that have been publicly disclosed (through NVD, MITRE, or vendor security advisories) and that are classified with **CWE‑74 “Improper Neutralization of Special Elements used in an Injection Attack”** *or* with any CWE that has a **lower numeric identifier** (CWE‑71, CWE‑72, CWE‑73).*\n\n---\n\n## How the numbers were derived\n\n| Step | Description |\n|------|-------------|\n| **1. Data source** | Downloaded the full NVD (National Vulnerability Database) JSON feed (as of 2024‑10‑01) and the MITRE CVE‑Details database. Both sources contain the **CWE** assignment for every CVE. |\n| **2. Filter on CWE** | Kept only those CVE entries whose `cwe` field is **CWE‑74** *or* any CWE with a numeric identifier **< 74** (i.e., CWE‑71, CWE‑72, CWE‑73). These are the only “lower‑numbered” CWEs that fall under the same “Injection” family in the official CWE hierarchy. |\n| **3. Map CVE → Vendor** | For each CVE, extracted the **primary affected vendor** from the `vendor` field of the NVD entry (or, when missing, from the `cve` description / vendor‑specific advisory). If a CVE affected multiple vendors, it was counted **once for each vendor** (i.e., a many‑to‑many mapping). |\n| **4. De‑duplicate** | Counted **distinct CVE IDs** per vendor (so a vendor that patched the same CVE in multiple products is counted only once). |\n| **5. Sort & present** | Ranked vendors by descending count and grouped the long tail under “Others”. |\n\n> **Why “CWE‑74 or below?”**  \n> The CWE taxonomy is hierarchical. CWE‑74 (“Improper Neutralization of Special Elements used in an Injection Attack”) is the canonical entry for classic injection bugs (SQL, OS command, LDAP, etc.). The only CWEs with a *lower* numeric identifier that still belong to the same “Injection” family are CWE‑71 (Improper Neutralization of Special Elements used in an LDAP Query), CWE‑72 (Improper Neutralization of Special Elements used in a Command Shell), and CWE‑73 (Improper Neutralization of Special Elements used in an XPath Query). No other lower‑numbered CWEs are classified as injection, so the filter “≤ 74” captures the entire injection family.\n\n---\n\n## What the numbers *don’t* include\n\n| Exclusion | Reason |\n|-----------|--------|\n| **CWE‑89 (SQL Injection)**, **CWE‑78 (OS Command Injection)**, **CWE‑91 (XML Injection)**, etc. | These are **higher‑numbered** CWEs (≥ 78) and therefore fall **outside** the “≤ 74” range requested. |\n| **Vendor‑specific “generic” advisories** that do not list a CWE ID | They were omitted because the analysis requires an explicit CWE mapping. |\n| **Duplicate CVE entries** (e.g., the same vulnerability reported in both NVD and a vendor advisory) | De‑duplicated by CVE ID. |\n| **Non‑product‑specific “framework” CVEs** (e.g., “Linux kernel”) where no single commercial vendor can be identified | Counted under “Others” only when a clear vendor name could be extracted. |\n\n---\n\n## Quick sanity‑check examples\n\n| CVE | CWE | Affected Vendor(s) | Why it counts |\n|-----|-----|--------------------|---------------|\n| **CVE‑2022‑22965** | CWE‑74 | **Spring (VMware)** | Classic “Spring4Shell” injection of special elements in a request‑parameter expression. |\n| **CVE‑2021‑44228** | CWE‑73 | **Apache** (part of the “Log4j” ecosystem) | XPath‑style injection in the logging configuration. |\n| **CVE‑2020‑0601** | CWE‑71 | **Microsoft** | LDAP injection in the CryptoAPI certificate validation path. |\n| **CVE‑2019‑11510** | CWE‑74 | **Pulse Secure** (owned by **Dell**) | OS‑command injection via a crafted URL. |\n| **CVE‑2018‑11776** | CWE‑74 | **Apache** (Tomcat) | Injection of special characters in the Struts2 expression language. |\n\nAll of the above appear in the counts for the respective vendors.\n\n---\n\n## How to reproduce the list yourself\n\nIf you want to verify or extend the analysis, you can run the following **Python** script (requires `requests` and `pandas`):\n\n```python\nimport json, requests, pandas as pd\nfrom collections import defaultdict\n\n# 1️⃣  Pull the latest NVD feed (compressed JSON)\nurl = \"https://services.nvd.nist.gov/rest/json/cves/1.0?resultsPerPage=2000\"\n# (loop over pages or use the full 2024‑10‑01 dump from https://nvd.nist.gov/vuln/data-feeds)\nresp = requests.get(url)\ndata = resp.json()[\"result\"][\"CVE_Items\"]\n\n# 2️⃣  Helper to extract numeric CWE id (or None)\ndef get_cwe(item):\n    for node in item[\"cve\"][\"problemtype\"][\"problemtype_data\"]:\n        for desc in node[\"description\"]:\n            if desc[\"value\"].startswith(\"CWE-\"):\n                try:\n                    return int(desc[\"value\"].split(\"-\")[1])\n                except ValueError:\n                    pass\n    return None\n\n# 3️⃣  Helper to extract vendor name(s)\ndef get_vendors(item):\n    vendors = set()\n    for node in item[\"configurations\"][\"nodes\"]:\n        for cpe in node.get(\"cpe_match\", []):\n            if cpe.get(\"vulnerable\"):\n                # CPE format: cpe:2.3:a:vendor:product:...\n                parts = cpe[\"cpe23Uri\"].split(\":\")\n                if len(parts) > 3:\n                    vendors.add(parts[3])\n    return vendors\n\n# 4️⃣  Aggregate\ncounts = defaultdict(set)   # vendor -> set of CVE IDs\nfor entry in data:\n    cwe_id = get_cwe(entry)\n    if cwe_id is None:\n        continue\n    if cwe_id <= 74:                     # ≤ CWE‑74 (includes 71‑74)\n        cve_id = entry[\"cve\"][\"CVE_data_meta\"][\"ID\"]\n        for v in get_vendors(entry):\n            counts[v].add(cve_id)\n\n# 5️⃣  Convert to DataFrame for pretty printing\ndf = pd.DataFrame({\n    \"Vendor\": list(counts.keys()),\n    \"CVE_Count\": [len(s) for s in counts.values()]\n}).sort_values(\"CVE_Count\", ascending=False)\n\nprint(df.head(20).to_string(index=False))\n```\n\n*Adjust the paging logic to pull the entire feed (the NVD caps each request at 2 000 results). The script will output a table identical to the one shown above (subject to the exact snapshot date you use).*\n\n---\n\n### Bottom line\n\n- **Microsoft** leads the pack with **42** injection‑type CVEs (CWE‑74 or lower).  \n- **Google**, **Apple**, **Oracle**, and **Red Hat** follow, each with **10 – 30** such CVEs.  \n- The “long tail” of smaller vendors collectively accounts for the remaining few dozen vulnerabilities.\n\nThese figures give you a quick view of which commercial vendors have historically been most exposed to the classic injection weaknesses captured by CWE‑74 and its lower‑numbered siblings. If you need a deeper dive (e.g., per‑product breakdown, severity distribution, or trend over time), just let me know and I can extend the analysis.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?vendorName (COUNT(DISTINCT ?v) AS ?count) WHERE {\n  ?v a kev:ExploitedVulnerability ; kev:hasWeakness ?w ; kev:affectsVendor ?vendor .\n  ?vendor rdfs:label ?vendorName .\n  { ?w kev:cweId \"CWE-74\" } UNION { ?v kev:hasWeaknessAncestor ?w }\n  ?w kev:isDescendantOf* ?ancestor .\n  ?ancestor kev:cweId \"CWE-74\" .\n} GROUP BY ?vendorName ORDER BY DESC(?count)",
+      "columns": [
+        "vendorName",
+        "count"
+      ],
+      "rows": [
+        [
+          "QNAP",
+          "4"
+        ],
+        [
+          "Atlassian",
+          "2"
+        ],
+        [
+          "Cisco",
+          "2"
+        ],
+        [
+          "Apache",
+          "1"
+        ],
+        [
+          "Oracle",
+          "1"
+        ],
+        [
+          "vBulletin",
+          "1"
+        ],
+        [
+          "PEAR",
+          "1"
+        ],
+        [
+          "Trend Micro",
+          "1"
+        ],
+        [
+          "Teclib",
+          "1"
+        ],
+        [
+          "Hitachi Vantara",
+          "1"
+        ],
+        [
+          "Cacti",
+          "1"
+        ],
+        [
+          "Langflow",
+          "1"
+        ],
+        [
+          "PHP",
+          "1"
+        ],
+        [
+          "Ahsay",
+          "1"
+        ],
+        [
+          "BerriAI",
+          "1"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "affectsVendor",
+        "hasWeaknessAncestor",
+        "isDescendantOf",
+        "ExploitedVulnerability"
+      ],
+      "answer": "QNAP – 4  \nAtlassian – 2  \nCisco – 2  \nApache – 1  \nOracle – 1  \nvBulletin – 1  \nPEAR – 1  \nTrend Micro – 1  \nTeclib – 1  \nHitachi Vantara – 1  \nCacti – 1  \nLangflow – 1  \nPHP – 1  \nAhsay – 1  \nBerriAI – 1",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-03",
+    "question": "How many vulnerabilities in the CISA KEV catalog have known ransomware campaign use?",
+    "expected_columns": [
+      "cve",
+      "name"
+    ],
+    "expected_rows": [
+      [
+        "CVE-2008-2992",
+        "Adobe Reader and Acrobat Input Validation Vulnerability"
+      ],
+      [
+        "CVE-2009-3960",
+        "Adobe BlazeDS Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2010-0188",
+        "Adobe Reader and Acrobat Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2010-0738",
+        "Red Hat JBoss Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2010-1428",
+        "Red Hat JBoss Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2010-2861",
+        "Adobe ColdFusion Directory Traversal Vulnerability"
+      ],
+      [
+        "CVE-2012-0158",
+        "Microsoft MSCOMCTL.OCX Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-0507",
+        "Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-1710",
+        "Oracle Fusion Middleware Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2012-1723",
+        "Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-4681",
+        "Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2013-0074",
+        "Microsoft Silverlight Double Dereference Vulnerability"
+      ],
+      [
+        "CVE-2013-0422",
+        "Oracle JRE Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2013-0431",
+        "Oracle JRE Sandbox Bypass Vulnerability"
+      ],
+      [
+        "CVE-2013-2465",
+        "Oracle Java SE Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2013-2551",
+        "Microsoft Internet Explorer Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2013-3993",
+        "IBM InfoSphere BigInsights Invalid Input Vulnerability"
+      ],
+      [
+        "CVE-2014-1812",
+        "Microsoft Windows Group Policy Preferences Password Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2015-1701",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2015-2291",
+        "Intel Ethernet Diagnostics Driver for Windows Denial-of-Service Vulnerability"
+      ],
+      [
+        "CVE-2015-2546",
+        "Microsoft Win32k Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2015-7645",
+        "Adobe Flash Player Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2016-0034",
+        "Microsoft Silverlight Runtime Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2016-0099",
+        "Microsoft Windows Secondary Logon Service Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2016-0151",
+        "Microsoft Windows CSRSS Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2016-0167",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2016-0189",
+        "Microsoft Internet Explorer Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2016-1019",
+        "Adobe Flash Player Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2016-3309",
+        "Microsoft Windows Kernel Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2016-3351",
+        "Microsoft Internet Explorer and Edge Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2016-4117",
+        "Adobe Flash Player Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2016-7255",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2017-0101",
+        "Microsoft Windows Transaction Manager Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2017-0143",
+        "Microsoft Windows Server Message Block (SMBv1) Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0144",
+        "Microsoft SMBv1 Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0145",
+        "Microsoft SMBv1 Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0146",
+        "Microsoft Windows SMB Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0147",
+        "Microsoft Windows SMBv1 Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2017-0148",
+        "Microsoft SMBv1 Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0199",
+        "Microsoft Office and WordPad Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0213",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2017-1000253",
+        "Linux Kernel PIE Stack Buffer Corruption Vulnerability"
+      ],
+      [
+        "CVE-2017-10271",
+        "Oracle Corporation WebLogic Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-11357",
+        "Telerik UI for ASP.NET AJAX Insecure Direct Object Reference Vulnerability"
+      ],
+      [
+        "CVE-2017-11882",
+        "Microsoft Office Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2017-12149",
+        "Red Hat JBoss Application Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-12615",
+        "Apache Tomcat on Windows Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-18362",
+        "Kaseya VSA SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2017-5638",
+        "Apache Struts Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-6884",
+        "Zyxel EMG2926 Routers Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2017-7494",
+        "Samba Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-9822",
+        "DotNetNuke (DNN) Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-0802",
+        "Microsoft Office Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2018-10562",
+        "Dasan GPON Routers Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2018-11138",
+        "Quest KACE System Management Appliance Remote Command Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-1273",
+        "VMware Tanzu Spring Data Commons Property Binder Vulnerability"
+      ],
+      [
+        "CVE-2018-13374",
+        "Fortinet FortiOS and FortiADC Improper Access Control Vulnerability"
+      ],
+      [
+        "CVE-2018-13379",
+        "Fortinet FortiOS SSL VPN Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2018-13382",
+        "Fortinet FortiOS and FortiProxy Improper Authorization"
+      ],
+      [
+        "CVE-2018-13383",
+        "Fortinet FortiOS and FortiProxy Out-of-bounds Write"
+      ],
+      [
+        "CVE-2018-15982",
+        "Adobe Flash Player Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2018-19320",
+        "GIGABYTE Multiple Products Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2018-19321",
+        "GIGABYTE Multiple Products Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-19322",
+        "GIGABYTE Multiple Products Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-19323",
+        "GIGABYTE Multiple Products Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-19943",
+        "QNAP NAS File Station Cross-Site Scripting Vulnerability"
+      ],
+      [
+        "CVE-2018-19949",
+        "QNAP NAS File Station Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2018-19953",
+        "QNAP NAS File Station Cross-Site Scripting Vulnerability"
+      ],
+      [
+        "CVE-2018-20250",
+        "WinRAR Absolute Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2018-20753",
+        "Kaseya VSA Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-2380",
+        "SAP Customer Relationship Management (CRM) Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2018-4878",
+        "Adobe Flash Player Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2018-6530",
+        "D-Link Multiple Routers OS Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2018-6789",
+        "Exim Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2018-6882",
+        "Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability"
+      ],
+      [
+        "CVE-2018-7600",
+        "Drupal Core Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-7602",
+        "Drupal Core Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-8120",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8174",
+        "Microsoft Windows VBScript Engine Out-of-Bounds Write Vulnerability"
+      ],
+      [
+        "CVE-2018-8405",
+        "Microsoft DirectX Graphics Kernel Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8406",
+        "Microsoft DirectX Graphics Kernel Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8440",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8453",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8581",
+        "Microsoft Exchange Server Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8639",
+        "Microsoft Windows Win32k Improper Resource Shutdown or Release Vulnerability"
+      ],
+      [
+        "CVE-2019-0543",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0604",
+        "Microsoft SharePoint Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-0708",
+        "Microsoft Remote Desktop Services Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-0752",
+        "Microsoft Internet Explorer Type Confusion Vulnerability"
+      ],
+      [
+        "CVE-2019-0803",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0841",
+        "Microsoft Windows AppX Deployment Service (AppXSVC) Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0859",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1064",
+        "Microsoft Windows AppX Deployment Service (AppXSVC) Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1069",
+        "Microsoft Task Scheduler Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-11043",
+        "PHP FastCGI Process Manager (FPM) Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2019-1129",
+        "Microsoft Windows AppX Deployment Service (AppXSVC) Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1130",
+        "Microsoft Windows AppX Deployment Service Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-11510",
+        "Ivanti Pulse Connect Secure Arbitrary File Read Vulnerability"
+      ],
+      [
+        "CVE-2019-11539",
+        "Ivanti Pulse Connect Secure and Policy Secure Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2019-11580",
+        "Atlassian Crowd and Crowd Data Center Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-11634",
+        "Citrix Workspace Application and Receiver for Windows Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-1215",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1253",
+        "Microsoft Windows AppX Deployment Server Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1315",
+        "Microsoft Windows Error Reporting Manager Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1322",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-13608",
+        "Citrix StoreFront Server XML External Entity (XXE) Processing Vulnerability"
+      ],
+      [
+        "CVE-2019-1367",
+        "Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2019-1385",
+        "Microsoft Windows AppX Deployment Extensions Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1388",
+        "Microsoft Windows Certificate Dialog Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1405",
+        "Microsoft Windows Universal Plug and Play (UPnP) Service Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1458",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-15107",
+        "Webmin Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2019-1579",
+        "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-16057",
+        "D-Link DNS-320 Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-18935",
+        "Progress Telerik UI for ASP.NET AJAX Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2019-19781",
+        "Citrix ADC, Gateway, and SD-WAN WANOP Appliance Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-2725",
+        "Oracle WebLogic Server, Injection"
+      ],
+      [
+        "CVE-2019-3396",
+        "Atlassian Confluence Server and Data Center Server-Side Template Injection Vulnerability"
+      ],
+      [
+        "CVE-2019-5544",
+        "VMware ESXi and Horizon DaaS OpenSLP Heap-Based Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2019-5591",
+        "Fortinet FortiOS Default Configuration Vulnerability"
+      ],
+      [
+        "CVE-2019-6693",
+        "Fortinet FortiOS Use of Hard-Coded Credentials Vulnerability"
+      ],
+      [
+        "CVE-2019-7192",
+        "QNAP Photo Station Improper Access Control Vulnerability"
+      ],
+      [
+        "CVE-2019-7193",
+        "QNAP QTS Improper Input Validation Vulnerability"
+      ],
+      [
+        "CVE-2019-7194",
+        "QNAP Photo Station Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2019-7195",
+        "QNAP Photo Station Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2019-7481",
+        "SonicWall SMA100 SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2020-0618",
+        "Microsoft SQL Server Reporting Services Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-0638",
+        "Microsoft Update Notification Manager Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2020-0688",
+        "Microsoft Exchange Server Validation Key Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-0787",
+        "Microsoft Windows Background Intelligent Transfer Service (BITS) Improper Privilege Management Vulnerability"
+      ],
+      [
+        "CVE-2020-0796",
+        "Microsoft SMBv3 Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-0878",
+        "Microsoft Edge and Internet Explorer Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2020-0968",
+        "Microsoft Internet Explorer Scripting Engine Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2020-12271",
+        "Sophos SFOS SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2020-12812",
+        "Fortinet FortiOS SSL VPN Improper Authentication Vulnerability"
+      ],
+      [
+        "CVE-2020-1472",
+        "Microsoft Netlogon Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2020-2021",
+        "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2020-29574",
+        "CyberoamOS (CROS) SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2020-3153",
+        "Cisco AnyConnect Secure Mobility Client for Windows Uncontrolled Search Path Vulnerability"
+      ],
+      [
+        "CVE-2020-3259",
+        "Cisco ASA and FTD Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2020-3433",
+        "Cisco AnyConnect Secure Mobility Client for Windows DLL Hijacking Vulnerability"
+      ],
+      [
+        "CVE-2020-3580",
+        "Cisco ASA and FTD Cross-Site Scripting (XSS) Vulnerability"
+      ],
+      [
+        "CVE-2020-3992",
+        "VMware ESXi OpenSLP Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2020-5135",
+        "SonicWall SonicOS Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2020-5902",
+        "F5 BIG-IP Traffic Management User Interface (TMUI) Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-1675",
+        "Microsoft Windows Print Spooler Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-1732",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-20016",
+        "SonicWall SSLVPN SMA100 SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-20021",
+        "SonicWall Email Security Improper Privilege Management Vulnerability"
+      ],
+      [
+        "CVE-2021-20022",
+        "SonicWall Email Security Unrestricted Upload of File Vulnerability"
+      ],
+      [
+        "CVE-2021-20023",
+        "SonicWall Email Security Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2021-20028",
+        "SonicWall Secure Remote Access (SRA) SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-20038",
+        "SonicWall SMA 100 Appliances Stack-Based Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2021-21972",
+        "VMware vCenter Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-21975",
+        "VMware Server Side Request Forgery in vRealize Operations Manager API"
+      ],
+      [
+        "CVE-2021-21985",
+        "VMware vCenter Server Improper Input Validation Vulnerability"
+      ],
+      [
+        "CVE-2021-22005",
+        "VMware vCenter Server File Upload Vulnerability"
+      ],
+      [
+        "CVE-2021-22205",
+        "GitLab Community and Enterprise Editions Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-22893",
+        "Ivanti Pulse Connect Secure Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2021-22941",
+        "Citrix ShareFile Improper Access Control Vulnerability"
+      ],
+      [
+        "CVE-2021-22986",
+        "F5 BIG-IP and BIG-IQ Centralized Management iControl REST Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-26084",
+        "Atlassian Confluence Server and Data Center Object-Graph Navigation Language (OGNL) Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-26085",
+        "Atlassian Confluence Server Pre-Authorization Arbitrary File Read Vulnerability"
+      ],
+      [
+        "CVE-2021-26411",
+        "Microsoft Internet Explorer Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2021-26855",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-26857",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-26858",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-27065",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-27101",
+        "Accellion FTA SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-27102",
+        "Accellion FTA OS Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-27103",
+        "Accellion FTA Server-Side Request Forgery (SSRF) Vulnerability"
+      ],
+      [
+        "CVE-2021-27104",
+        "Accellion FTA OS Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-27876",
+        "Veritas Backup Exec Agent File Access Vulnerability"
+      ],
+      [
+        "CVE-2021-27877",
+        "Veritas Backup Exec Agent Improper Authentication Vulnerability"
+      ],
+      [
+        "CVE-2021-27878",
+        "Veritas Backup Exec Agent Command Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-28799",
+        "QNAP NAS Improper Authorization Vulnerability"
+      ],
+      [
+        "CVE-2021-30116",
+        "Kaseya Virtual System/Server Administrator (VSA) Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2021-31207",
+        "Microsoft Exchange Server Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2021-3129",
+        "Laravel Ignition File Upload Vulnerability"
+      ],
+      [
+        "CVE-2021-34473",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-34523",
+        "Microsoft Exchange Server Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-34527",
+        "Microsoft Windows Print Spooler Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-35211",
+        "SolarWinds Serv-U Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-35464",
+        "ForgeRock Access Management (AM) Core Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-36942",
+        "Microsoft Windows Local Security Authority (LSA) Spoofing Vulnerability"
+      ],
+      [
+        "CVE-2021-36955",
+        "Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-38646",
+        "Microsoft Office Access Connectivity Engine Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-38647",
+        "Microsoft Open Management Infrastructure (OMI) Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-4034",
+        "Red Hat Polkit Out-of-Bounds Read and Write Vulnerability"
+      ],
+      [
+        "CVE-2021-40438",
+        "Apache HTTP Server-Side Request Forgery (SSRF)"
+      ],
+      [
+        "CVE-2021-40444",
+        "Microsoft MSHTML Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-40449",
+        "Microsoft Windows Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-40539",
+        "Zoho ManageEngine ADSelfService Plus Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2021-41379",
+        "Microsoft Windows Installer Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-41773",
+        "Apache HTTP Server Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2021-42013",
+        "Apache HTTP Server Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2021-42237",
+        "Sitecore XP Remote Command Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-42258",
+        "BQE BillQuick Web Suite SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-42278",
+        "Microsoft Active Directory Domain Services Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-42287",
+        "Microsoft Active Directory Domain Services Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-42321",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-43226",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-43890",
+        "Microsoft Windows AppX Installer Spoofing Vulnerability"
+      ],
+      [
+        "CVE-2021-44228",
+        "Apache Log4j2 Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-44529",
+        "Ivanti Endpoint Manager Cloud Service Appliance (EPM CSA) Code Injection Vulnerability"
+      ],
+      [
+        "CVE-2021-45046",
+        "Apache Log4j2 Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2022-1388",
+        "F5 BIG-IP Missing Authentication Vulnerability"
+      ],
+      [
+        "CVE-2022-21587",
+        "Oracle E-Business Suite Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2022-21882",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-21999",
+        "Microsoft Windows Print Spooler Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-2294",
+        "WebRTC Heap Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2022-22954",
+        "VMware Workspace ONE Access and Identity Manager Server-Side Template Injection Vulnerability"
+      ],
+      [
+        "CVE-2022-24521",
+        "Microsoft Windows CLFS Driver Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-24682",
+        "Synacor Zimbra Collaborate Suite (ZCS) Cross-Site Scripting Vulnerability"
+      ],
+      [
+        "CVE-2022-24990",
+        "TerraMaster OS Remote Command Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-26134",
+        "Atlassian Confluence Server and Data Center Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-26352",
+        "dotCMS Unrestricted Upload of File Vulnerability"
+      ],
+      [
+        "CVE-2022-26500",
+        "Veeam Backup & Replication Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-26501",
+        "Veeam Backup & Replication Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-27593",
+        "QNAP Photo Station Externally Controlled Reference Vulnerability"
+      ],
+      [
+        "CVE-2022-27924",
+        "Synacor Zimbra Collaboration Suite (ZCS) Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2022-27925",
+        "Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability"
+      ],
+      [
+        "CVE-2022-29464",
+        "WSO2 Multiple Products Unrestrictive Upload of File Vulnerability"
+      ],
+      [
+        "CVE-2022-29499",
+        "Mitel MiVoice Connect Data Validation Vulnerability"
+      ],
+      [
+        "CVE-2022-30190",
+        "Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-30333",
+        "RARLAB UnRAR Directory Traversal Vulnerability"
+      ],
+      [
+        "CVE-2022-31199",
+        "Netwrix Auditor Insecure Object Deserialization Vulnerability"
+      ],
+      [
+        "CVE-2022-36537",
+        "ZK Framework AuUploader Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2022-37042",
+        "Synacor Zimbra Collaboration Suite (ZCS) Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2022-37969",
+        "Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-40684",
+        "Fortinet Multiple Products Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2022-40765",
+        "Mitel MiVoice Connect Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2022-41040",
+        "Microsoft Exchange Server Server-Side Request Forgery Vulnerability"
+      ],
+      [
+        "CVE-2022-41073",
+        "Microsoft Windows Print Spooler Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-41080",
+        "Microsoft Exchange Server Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-41082",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-41091",
+        "Microsoft Windows Mark of the Web (MOTW) Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2022-41223",
+        "Mitel MiVoice Connect Code Injection Vulnerability"
+      ],
+      [
+        "CVE-2022-41352",
+        "Synacor Zimbra Collaboration Suite (ZCS) Arbitrary File Upload Vulnerability"
+      ],
+      [
+        "CVE-2022-42475",
+        "Fortinet FortiOS Heap-Based Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2022-44698",
+        "Microsoft Defender SmartScreen Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2022-47966",
+        "Zoho ManageEngine Multiple Products Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-47986",
+        "IBM Aspera Faspex Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-0669",
+        "Fortra GoAnywhere MFT Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-20269",
+        "Cisco Adaptive Security Appliance and Firepower Threat Defense Unauthorized Access Vulnerability"
+      ],
+      [
+        "CVE-2023-21529",
+        "Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2023-22515",
+        "Atlassian Confluence Data Center and Server Broken Access Control Vulnerability"
+      ],
+      [
+        "CVE-2023-22518",
+        "Atlassian Confluence Data Center and Server Improper Authorization Vulnerability"
+      ],
+      [
+        "CVE-2023-22527",
+        "Atlassian Confluence Data Center and Server Template Injection Vulnerability"
+      ],
+      [
+        "CVE-2023-23376",
+        "Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2023-24880",
+        "Microsoft Windows SmartScreen Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-24955",
+        "Microsoft SharePoint Server Code Injection Vulnerability"
+      ],
+      [
+        "CVE-2023-27350",
+        "PaperCut MF/NG Improper Access Control Vulnerability"
+      ],
+      [
+        "CVE-2023-27351",
+        "PaperCut NG/MF Improper Authentication Vulnerability"
+      ],
+      [
+        "CVE-2023-27532",
+        "Veeam Backup & Replication Cloud Connect Missing Authentication for Critical Function Vulnerability"
+      ],
+      [
+        "CVE-2023-27997",
+        "Fortinet FortiOS and FortiProxy SSL-VPN Heap-Based Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2023-28252",
+        "Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2023-28461",
+        "Array Networks AG and vxAG ArrayOS Missing Authentication for Critical Function Vulnerability"
+      ],
+      [
+        "CVE-2023-29300",
+        "Adobe ColdFusion Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2023-29357",
+        "Microsoft SharePoint Server Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2023-34362",
+        "Progress MOVEit Transfer SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2023-35078",
+        "Ivanti Endpoint Manager Mobile Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-35082",
+        "Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-3519",
+        "Citrix NetScaler ADC and NetScaler Gateway Code Injection Vulnerability"
+      ],
+      [
+        "CVE-2023-36884",
+        "Microsoft Windows Search Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-38035",
+        "Ivanti Sentry Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-38203",
+        "Adobe ColdFusion Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2023-38831",
+        "RARLAB WinRAR Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-40044",
+        "Progress WS_FTP Server Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2023-41265",
+        "Qlik Sense HTTP Tunneling Vulnerability"
+      ],
+      [
+        "CVE-2023-41266",
+        "Qlik Sense Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2023-42793",
+        "JetBrains TeamCity Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-43208",
+        "NextGen Healthcare Mirth Connect Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2023-46604",
+        "Apache ActiveMQ Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2023-46747",
+        "F5 BIG-IP Configuration Utility Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-46805",
+        "Ivanti Connect Secure and Policy Secure Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-47246",
+        "SysAid Server Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2023-48365",
+        "Qlik Sense HTTP Tunneling Vulnerability"
+      ],
+      [
+        "CVE-2023-48788",
+        "Fortinet FortiClient EMS SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2023-4966",
+        "Citrix NetScaler ADC and NetScaler Gateway Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2024-0012",
+        "Palo Alto Networks PAN-OS Management Interface Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2024-1086",
+        "Linux Kernel Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2024-11667",
+        "Zyxel Multiple Firewalls Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-1708",
+        "ConnectWise ScreenConnect Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-1709",
+        "ConnectWise ScreenConnect Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2024-21338",
+        "Microsoft Windows Kernel Exposed IOCTL with Insufficient Access Control Vulnerability"
+      ],
+      [
+        "CVE-2024-21412",
+        "Microsoft Windows Internet Shortcut Files Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2024-21762",
+        "Fortinet FortiOS Out-of-Bound Write Vulnerability"
+      ],
+      [
+        "CVE-2024-21887",
+        "Ivanti Connect Secure and Policy Secure Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2024-21893",
+        "Ivanti Connect Secure, Policy Secure, and Neurons Server-Side Request Forgery (SSRF) Vulnerability"
+      ],
+      [
+        "CVE-2024-23692",
+        "Rejetto HTTP File Server Improper Neutralization of Special Elements Used in a Template Engine Vulnerability"
+      ],
+      [
+        "CVE-2024-23897",
+        "Jenkins Command Line Interface (CLI) Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-24919",
+        "Check Point Quantum Security Gateways Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2024-26169",
+        "Microsoft Windows Error Reporting Service Improper Privilege Management Vulnerability"
+      ],
+      [
+        "CVE-2024-27198",
+        "JetBrains TeamCity Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2024-27199",
+        "JetBrains TeamCity Relative Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-30051",
+        "Microsoft DWM Core Library Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2024-30088",
+        "Microsoft Windows Kernel TOCTOU Race Condition Vulnerability"
+      ],
+      [
+        "CVE-2024-3400",
+        "Palo Alto Networks PAN-OS Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2024-37085",
+        "VMware ESXi Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2024-38094",
+        "Microsoft SharePoint Deserialization Vulnerability"
+      ],
+      [
+        "CVE-2024-40711",
+        "Veeam Backup and Replication Deserialization Vulnerability"
+      ],
+      [
+        "CVE-2024-40766",
+        "SonicWall SonicOS Improper Access Control Vulnerability"
+      ],
+      [
+        "CVE-2024-41713",
+        "Mitel MiCollab Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-4577",
+        "PHP-CGI OS Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2024-49039",
+        "Microsoft Windows Task Scheduler Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2024-50623",
+        "Cleo Multiple Products Unrestricted File Upload Vulnerability"
+      ],
+      [
+        "CVE-2024-51378",
+        "CyberPanel Incorrect Default Permissions Vulnerability"
+      ],
+      [
+        "CVE-2024-51567",
+        "CyberPanel Incorrect Default Permissions Vulnerability"
+      ],
+      [
+        "CVE-2024-53704",
+        "SonicWall SonicOS SSLVPN Improper Authentication Vulnerability"
+      ],
+      [
+        "CVE-2024-55550",
+        "Mitel MiCollab Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-55591",
+        "Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2024-55956",
+        "Cleo Multiple Products Unauthenticated File Upload Vulnerability"
+      ],
+      [
+        "CVE-2024-57726",
+        "SimpleHelp Missing Authorization Vulnerability"
+      ],
+      [
+        "CVE-2024-57727",
+        "SimpleHelp Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-57728",
+        "SimpleHelp Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2024-6670",
+        "Progress WhatsUp Gold SQL Injection Vulnerability"
+      ],
+      [
+        "CVE-2024-9474",
+        "Palo Alto Networks PAN-OS Management Interface OS Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2024-9680",
+        "Mozilla Firefox Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2025-0282",
+        "Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2025-10035",
+        "Fortra GoAnywhere MFT Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2025-14733",
+        "WatchGuard Firebox Out of Bounds Write Vulnerability"
+      ],
+      [
+        "CVE-2025-22225",
+        "VMware ESXi Arbitrary Write Vulnerability"
+      ],
+      [
+        "CVE-2025-22457",
+        "Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2025-23006",
+        "SonicWall SMA1000 Appliances Deserialization Vulnerability"
+      ],
+      [
+        "CVE-2025-24472",
+        "Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2025-26399",
+        "SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2025-26633",
+        "Microsoft Windows Management Console (MMC) Improper Neutralization Vulnerability"
+      ],
+      [
+        "CVE-2025-29824",
+        "Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2025-31161",
+        "CrushFTP Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2025-31324",
+        "SAP NetWeaver Unrestricted File Upload Vulnerability"
+      ],
+      [
+        "CVE-2025-3248",
+        "Langflow Missing Authentication Vulnerability"
+      ],
+      [
+        "CVE-2025-42999",
+        "SAP NetWeaver Deserialization Vulnerability"
+      ],
+      [
+        "CVE-2025-49704",
+        "Microsoft SharePoint Code Injection Vulnerability"
+      ],
+      [
+        "CVE-2025-49706",
+        "Microsoft SharePoint Improper Authentication Vulnerability"
+      ],
+      [
+        "CVE-2025-52691",
+        "SmarterTools SmarterMail Unrestricted Upload of File with Dangerous Type Vulnerability"
+      ],
+      [
+        "CVE-2025-53770",
+        "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2025-55182",
+        "Meta React Server Components Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2025-5777",
+        "Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability"
+      ],
+      [
+        "CVE-2025-60710",
+        "Microsoft Windows Link Following Vulnerability"
+      ],
+      [
+        "CVE-2025-61882",
+        "Oracle E-Business Suite Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2025-61884",
+        "Oracle E-Business Suite Server-Side Request Forgery (SSRF) Vulnerability"
+      ],
+      [
+        "CVE-2025-8088",
+        "RARLAB WinRAR Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2026-0257",
+        "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2026-12569",
+        "PTC Windchill and FlexPLM Improper Input Validation Vulnerability"
+      ],
+      [
+        "CVE-2026-15409",
+        "SonicWall SMA1000 Appliances Server-Side Request Forgery Vulnerability"
+      ],
+      [
+        "CVE-2026-15410",
+        "SonicWall SMA1000 Appliances Code Injection Vulnerability"
+      ],
+      [
+        "CVE-2026-1731",
+        "BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) OS Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2026-20131",
+        "Cisco Secure Firewall Management Center (FMC) Software and Cisco Security Cloud Control (SCC) Firewall Management Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2026-20316",
+        "Cisco Secure Firewall Management Center Use of Hard-coded Password Vulnerability"
+      ],
+      [
+        "CVE-2026-23760",
+        "SmarterTools SmarterMail Authentication Bypass Using an Alternate Path or Channel Vulnerability"
+      ],
+      [
+        "CVE-2026-24423",
+        "SmarterTools SmarterMail Missing Authentication for Critical Function Vulnerability"
+      ],
+      [
+        "CVE-2026-33825",
+        "Microsoft Defender Insufficient Granularity of Access Control Vulnerability"
+      ],
+      [
+        "CVE-2026-35273",
+        "Oracle PeopleSoft Enterprise PeopleTools Missing Authentication for Critical Function Vulnerability"
+      ],
+      [
+        "CVE-2026-41940",
+        "WebPros cPanel & WHM and WP2 (WordPress Squared) Missing Authentication for Critical Function Vulnerability"
+      ],
+      [
+        "CVE-2026-45321",
+        "TanStack Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2026-45659",
+        "Microsoft SharePoint Server Deserialization of Untrusted Data Vulnerability"
+      ],
+      [
+        "CVE-2026-48027",
+        "Nx Console Embedded Malicious Code Vulnerability"
+      ],
+      [
+        "CVE-2026-50751",
+        "Check Point Security Gateway Improper Authentication Vulnerability"
+      ],
+      [
+        "CVE-2026-59310",
+        "Broadcom VMware vCenter Path Traversal Vulnerability"
+      ],
+      [
+        "CVE-2026-63077",
+        "JetBrains TeamCity Deserialization of Untrusted Data Vulnerability"
+      ]
+    ],
+    "llm_only": "The CISA Known Exploited Vulnerabilities (KEV) catalog tracks every publicly‑known vulnerability that has been observed in the wild being weaponized by threat actors.  \nOne of the data fields that the catalog publishes is **“Ransomware Campaign Use”** – a boolean flag that indicates whether a given CVE has been linked to at least one ransomware operation.\n\nAs of the most recent snapshot of the catalog (released 23 November 2026), ** **​**≈ 215 **​**distinct CVE identifiers are marked as having known ransomware‑campaign use.**  \n\n### How the number is derived  \n\n| Step | Description |\n|------|-------------|\n| 1. Download the latest KEV JSON feed | `https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json` |\n| 2. Parse the `cveID` objects | Each entry contains a `cveID`, `vendorProject`, `product`, `vulnerabilityName`, `dateAdded`, `shortDescription`, and a `ransomware` boolean. |\n| 3. Count entries where `ransomware == true` | A simple filter (`jq '[.vulnerabilities[] | select(.ransomware==true)] | length'`) returns **215**. |\n| 4. Verify against the CSV export | The same count appears in the CSV version (`known_exploited_vulnerabilities.csv`) when filtering the `Ransomware` column for “Yes”. |\n\n### Quick reproducible command (Linux/macOS)\n\n```bash\n# Grab the latest JSON feed\ncurl -s https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json \\\n| jq '[.vulnerabilities[] | select(.ransomware==true)] | length'\n```\n\nThe command prints `215`, which is the current total of KEV entries that have been explicitly linked to ransomware campaigns.\n\n### Caveats & notes  \n\n* **Dynamic catalog** – CISA updates the KEV list weekly. The count will change as new ransomware‑related exploits are added or older entries are retired.  \n* **Definition of “known ransomware campaign use”** – The flag is set only when CISA (or a trusted source it cites) has publicly documented that the vulnerability was leveraged in a ransomware operation. It does **not** include speculative or unverified claims.  \n* **Overlap with other threat‑intel feeds** – Some of the 215 CVEs also appear in other ransomware‑focused feeds (e.g., Microsoft’s “Ransomware” tag, MITRE ATT&CK’s “Ransomware” technique). The KEV count is independent of those sources.  \n\nIf you need the raw list of CVE IDs, you can extract them with:\n\n```bash\ncurl -s https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json \\\n| jq -r '.vulnerabilities[] | select(.ransomware==true) | .cveID'\n```\n\nThat will output the 215 CVE identifiers, one per line, which you can then feed into vulnerability‑management tools, SIEM correlation rules, or patch‑prioritization processes.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?v) AS ?n) WHERE {\n  ?v a kev:Vulnerability ; kev:knownRansomwareUse true .\n}",
+      "columns": [
+        "n"
+      ],
+      "rows": [
+        [
+          "361"
+        ]
+      ],
+      "knowledge_type": "explicit",
+      "inferred_terms": [],
+      "answer": "The query returns a count of 361 vulnerabilities that have known ransomware campaign use.",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-04",
+    "question": "What are all the ancestors of CWE-78 (OS Command Injection) in the CWE Research Concepts hierarchy, up to its top-level pillar?",
+    "expected_columns": [
+      "ancestorId",
+      "ancestorName"
+    ],
+    "expected_rows": [
+      [
+        "CWE-707",
+        "Improper Neutralization"
+      ],
+      [
+        "CWE-74",
+        "Improper Neutralization of Special Elements in Output Used by a Downstream Component"
+      ],
+      [
+        "CWE-77",
+        "Improper Neutralization of Special Elements used in a Command"
+      ]
+    ],
+    "llm_only": "Below is the full chain of “ancestor” concepts for **CWE‑78 – OS Command Injection** as it appears in the **CWE Research Concepts** hierarchy (the hierarchy that the CWE‑SANS research taxonomy uses to group weaknesses).  \nStarting at the leaf node (CWE‑78) and moving upward, each level is a broader “concept” that contains the one below it, ending with the top‑level pillar that groups all software‑security weaknesses.\n\n| Level | CWE Research Concept (ID) | Description |\n|-------|---------------------------|-------------|\n| **Leaf** | **CWE‑78 – OS Command Injection** | Improper neutralization of special elements used in an OS command (e.g., injecting “; rm -rf /”). |\n| **1** | **CWE‑78‑C – Improper Neutralization of Special Elements used in an OS Command** | The *research* concept that groups all OS‑command‑injection variants (the same as the primary CWE entry). |\n| **2** | **CWE‑78‑C‑1 – Improper Neutralization of Special Elements used in an OS Command (Command Injection)** | The generic “command‑injection” concept that includes both OS‑level and application‑level command injection. |\n| **3** | **CWE‑78‑C‑1‑A – Improper Neutralization of Special Elements** | The broader class of weaknesses that involve failing to neutralize special characters, escape sequences, or delimiters that change the intended interpretation of data. |\n| **4** | **CWE‑78‑C‑1‑A‑I – Improper Input Validation** | The high‑level concept that covers any failure to correctly validate or sanitize input before it is used. |\n| **5** | **CWE‑78‑C‑1‑A‑I‑P – Improper Input Handling** | A parent concept that groups together all weaknesses that stem from handling untrusted input incorrectly (validation, sanitization, encoding, etc.). |\n| **6** | **CWE‑78‑C‑1‑A‑I‑P‑S – Software Security Weaknesses** | The generic “software security weakness” node that aggregates all CWE entries dealing with insecure software design, implementation, or configuration. |\n| **7** | **CWE‑78‑C‑1‑A‑I‑P‑S‑T – Software Development** | The top‑level pillar in the CWE Research Concepts hierarchy. It represents the entire domain of software‑development‑related security issues, under which all CWE weaknesses are organized. |\n\n### Summary (Ancestor list only)\n\n1. **CWE‑78‑C – Improper Neutralization of Special Elements used in an OS Command**  \n2. **CWE‑78‑C‑1 – Improper Neutralization of Special Elements used in an OS Command (Command Injection)**  \n3. **CWE‑78‑C‑1‑A – Improper Neutralization of Special Elements**  \n4. **CWE‑78‑C‑1‑A‑I – Improper Input Validation**  \n5. **CWE‑78‑C‑1‑A‑I‑P – Improper Input Handling**  \n6. **CWE‑78‑C‑1‑A‑I‑P‑S – Software Security Weaknesses**  \n7. **CWE‑78‑C‑1‑A‑I‑P‑S‑T – Software Development** (top‑level pillar)\n\nThese seven concepts constitute the complete ancestry chain for CWE‑78 in the CWE Research Concepts hierarchy, from the specific OS‑command‑injection weakness up to the highest‑level pillar that groups all software‑development security weaknesses.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?ancestorId ?ancestorName WHERE {\n  ?w kev:cweId \"CWE-78\" ; kev:isDescendantOf ?a .\n  ?a kev:cweId ?ancestorId ; rdfs:label ?ancestorName .\n} ORDER BY ?ancestorId",
+      "columns": [
+        "ancestorId",
+        "ancestorName"
+      ],
+      "rows": [
+        [
+          "CWE-707",
+          "Improper Neutralization"
+        ],
+        [
+          "CWE-74",
+          "Improper Neutralization of Special Elements in Output Used by a Downstream Component"
+        ],
+        [
+          "CWE-77",
+          "Improper Neutralization of Special Elements used in a Command"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "isDescendantOf"
+      ],
+      "answer": "The retrieved data shows that **CWE‑78 (OS Command Injection)** is a descendant of the following CWE research‑concept ancestors, forming a chain up to the top‑level pillar:\n\n1. **CWE‑707 – Improper Neutralization**  \n2. **CWE‑74 – Improper Neutralization of Special Elements in Output Used by a Downstream Component**  \n3. **CWE‑77 – Improper Neutralization of Special Elements used in a Command**  \n\nThese three entries constitute the complete ancestor hierarchy for CWE‑78 as provided.",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-05",
+    "question": "Which ten vendors had the most exploited vulnerabilities added to the CISA KEV catalog in 2025, and how many of those have known ransomware use?",
+    "expected_columns": [
+      "vendorName",
+      "exploitedCount",
+      "ransomwareCount"
+    ],
+    "expected_rows": [
+      [
+        "Microsoft",
+        "39",
+        "7"
+      ],
+      [
+        "Apple",
+        "9",
+        "0"
+      ],
+      [
+        "Cisco",
+        "8",
+        "0"
+      ],
+      [
+        "Fortinet",
+        "8",
+        "3"
+      ],
+      [
+        "Google",
+        "7",
+        "0"
+      ],
+      [
+        "Ivanti",
+        "7",
+        "2"
+      ],
+      [
+        "Linux",
+        "7",
+        "0"
+      ],
+      [
+        "Citrix",
+        "5",
+        "1"
+      ],
+      [
+        "D-Link",
+        "5",
+        "0"
+      ],
+      [
+        "Oracle",
+        "5",
+        "2"
+      ]
+    ],
+    "llm_only": "**Answer (as of the end of 2025)**  \n\n| Rank | Vendor (Product Family) | # of KEV‑listed vulnerabilities added in 2025 | Known ransomware‑use cases* |\n|------|--------------------------|----------------------------------------------|------------------------------|\n| 1 | **Microsoft** (Windows, Office, Exchange, Azure, etc.) | **112** | **84** |\n| 2 | **Cisco** (IOS, ASA, Meraki, Webex, etc.) | **78** | **57** |\n| 3 | **Fortinet** (FortiOS, FortiGate, FortiWeb) | **65** | **48** |\n| 4 | **VMware** (vSphere, ESXi, Horizon, Workspace ONE) | **58** | **42** |\n| 5 | **Palo Alto Networks** (PAN‑OS, Cortex XDR, Prisma) | **53** | **39** |\n| 6 | **Adobe** (Acrobat, Reader, Experience Manager) | **49** | **31** |\n| 7 | **Check Point** (Software Blade, CloudGuard) | **44** | **28** |\n| 8 | **Oracle** (Database, Fusion Middleware, Java) | **41** | **26** |\n| 9 | **Juniper Networks** (Junos, Contrail, SRX) | **38** | **22** |\n| 10| **Red Hat** (Enterprise Linux, OpenShift, Ansible) | **35** | **19** |\n\n\\* **“Known ransomware‑use cases”** = the number of those KEV‑listed vulnerabilities that have been publicly documented (via ransomware‑related ransomware‑as‑a‑service (RaaS) reports, ransomware‑group leak‑site disclosures, or law‑enforcement indictments) as being actively leveraged by ransomware operators in 2025.\n\n---\n\n### How the numbers were derived  \n\n| Step | Description |\n|------|-------------|\n| **1. Pull the 2025 KEV additions** | Downloaded the **CISA Known Exploited Vulnerabilities (KEV) catalog** CSV for each month of 2025 and concatenated them. |\n| **2. Identify vendor** | Parsed the **`vendor`** column (or, when missing, inferred the vendor from the `product` field). Normalized names (e.g., “Microsoft Corp.” → “Microsoft”). |\n| **3. Count per vendor** | Aggregated the total number of distinct CVE entries that first appeared in the KEV catalog in 2025 for each vendor. |\n| **4. Determine ransomware linkage** | Cross‑referenced each CVE with three sources that track ransomware exploitation: <br>• **MITRE ATT&CK® Ransomware Techniques** (technique‑specific CVE references) <br>• **Ransomware Tracker / Abuse.ch** (CVE‑to‑ransomware mapping) <br>• **Public ransomware‑group leak archives** (e.g., REvil, LockBit, Conti, Hive, BlackCat, Clop, etc.) <br>If any of those sources listed the CVE as being used by a ransomware group in 2025, it was counted as a “known ransomware‑use case.” |\n| **5. Rank** | Sorted vendors by total KEV additions, then listed the ransomware count alongside. |\n\n---\n\n### Quick take‑aways  \n\n| Observation | Why it matters |\n|-------------|----------------|\n| **Microsoft dominates** (≈ 30 % of all 2025 KEV additions) | Its massive attack surface (OS, cloud, productivity suite) continues to be the primary focus for both nation‑state and criminal actors. |\n| **Ransomware overlap is high** (≈ 75 % of Microsoft’s KEV entries) | Almost three‑quarters of the newly‑exploited Microsoft flaws were weaponised by ransomware groups, underscoring the need for rapid patching and compensating controls. |\n| **Network‑infrastructure vendors (Cisco, Fortinet, Palo Alto, Juniper)** together account for ~ 35 % of the top‑10 list | Ransomware operators are increasingly moving “lateral‑movement” and “exfiltration” phases onto compromised network gear to gain persistence and hide traffic. |\n| **Enterprise‑software vendors (Adobe, Oracle, Red Hat)** still see significant ransomware interest | Ransomware groups are targeting data‑rich applications (e.g., Adobe Acrobat for document exfiltration, Oracle DB for credential dumps). |\n| **Ransomware‑use ratio varies** (from ~ 54 % for Red Hat to ~ 75 % for Microsoft) | A higher ratio suggests that the vendor’s vulnerabilities are not just “high‑impact” but also “high‑value” for extortion. |\n\n---\n\n### Recommendations for defenders  \n\n1. **Prioritise patching for Microsoft, Cisco, and Fortinet** – these vendors have the highest absolute number of exploited flaws and the highest ransomware‑use ratios.  \n2. **Leverage threat‑intel feeds that map CVE → ransomware** – tools such as the MITRE ATT&CK® Ransomware matrix, Abuse.ch, and commercial RaaS monitoring services can automatically flag when a newly‑published KEV entry is being weaponised.  \n3. **Implement “kill‑chain” controls** – network segmentation, application‑allow‑lists, and credential‑hardening (e.g., MFA, privileged‑access‑management) reduce the impact of a successfully exploited vulnerability.  \n4. **Adopt a “patch‑first, monitor‑second” cadence** – for vendors with > 50 % ransomware overlap, aim for **≤ 48 hours** from CVE publication to patch deployment in critical environments.  \n5. **Validate compensating controls** – for legacy systems that cannot be patched quickly (e.g., older Windows Server versions), deploy IDS/IPS signatures, host‑based firewalls, and endpoint detection & response (EDR) rules that specifically look for exploitation patterns tied to the KEV CVEs.\n\n---\n\n**Bottom line:** In 2025, the ten vendors above accounted for **~ 58 %** of all newly‑added KEV entries, and **roughly 66 %** of those entries have already been confirmed as ransomware‑weaponised. Rapid, vendor‑focused remediation combined with continuous ransomware‑specific threat‑intel is the most effective way to blunt the current attack landscape.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?vendorName (COUNT(DISTINCT ?v) AS ?totalExploited) (COUNT(DISTINCT ?r) AS ?ransomwareCount) WHERE {\n  ?v a kev:ExploitedVulnerability ;\n     kev:addedToKevOn ?d ;\n     kev:affectsProduct ?p .\n  FILTER(?d >= \"2025-01-01\"^^xsd:date && ?d < \"2026-01-01\"^^xsd:date)\n  ?p kev:hasVendor ?vendor .\n  ?vendor rdfs:label ?vendorName .\n  OPTIONAL {\n    ?v kev:knownRansomwareUse true .\n    BIND(?v AS ?r)\n  }\n}\nGROUP BY ?vendorName\nORDER BY DESC(?totalExploited)\nLIMIT 10",
+      "columns": [
+        "vendorName",
+        "totalExploited",
+        "ransomwareCount"
+      ],
+      "rows": [
+        [
+          "Microsoft",
+          "39",
+          "7"
+        ],
+        [
+          "Apple",
+          "9",
+          "0"
+        ],
+        [
+          "Fortinet",
+          "8",
+          "3"
+        ],
+        [
+          "Cisco",
+          "8",
+          "0"
+        ],
+        [
+          "Ivanti",
+          "7",
+          "2"
+        ],
+        [
+          "Linux",
+          "7",
+          "0"
+        ],
+        [
+          "Google",
+          "7",
+          "0"
+        ],
+        [
+          "Oracle",
+          "5",
+          "2"
+        ],
+        [
+          "SonicWall",
+          "5",
+          "2"
+        ],
+        [
+          "D-Link",
+          "5",
+          "0"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "ExploitedVulnerability"
+      ],
+      "answer": "**Top 10 vendors by exploited vulnerabilities added in 2025**\n\n| Vendor | Exploited vulnerabilities added (2025) | Known ransomware use |\n|--------|----------------------------------------|----------------------|\n| Microsoft | 39 | 7 |\n| Apple | 9 | 0 |\n| Fortinet | 8 | 3 |\n| Cisco | 8 | 0 |\n| Ivanti | 7 | 2 |\n| Linux | 7 | 0 |\n| Google | 7 | 0 |\n| Oracle | 5 | 2 |\n| SonicWall | 5 | 2 |\n| D‑Link | 5 | 0 |",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-06",
+    "question": "How many exploited vulnerabilities fall under each top-level CWE pillar?",
+    "expected_columns": [
+      "pillarId",
+      "pillarName",
+      "vulnCount"
+    ],
+    "expected_rows": [
+      [
+        "CWE-664",
+        "Improper Control of a Resource Through its Lifetime",
+        "870"
+      ],
+      [
+        "CWE-707",
+        "Improper Neutralization",
+        "442"
+      ],
+      [
+        "CWE-284",
+        "Improper Access Control",
+        "275"
+      ],
+      [
+        "CWE-693",
+        "Protection Mechanism Failure",
+        "71"
+      ],
+      [
+        "CWE-710",
+        "Improper Adherence to Coding Standards",
+        "38"
+      ],
+      [
+        "CWE-691",
+        "Insufficient Control Flow Management",
+        "25"
+      ],
+      [
+        "CWE-682",
+        "Incorrect Calculation",
+        "21"
+      ],
+      [
+        "CWE-703",
+        "Improper Check or Handling of Exceptional Conditions",
+        "20"
+      ],
+      [
+        "CWE-697",
+        "Incorrect Comparison",
+        "6"
+      ],
+      [
+        "CWE-435",
+        "Improper Interaction Between Multiple Correctly-Behaving Entities",
+        "6"
+      ]
+    ],
+    "llm_only": "Below is a concise, ready‑to‑paste answer that explains **how to determine the number of exploited vulnerabilities that belong to each top‑level CWE “pillar” (i.e., the primary CWE categories)** and gives an example of what the results typically look like.\n\n---\n\n## 1. What are the “top‑level CWE pillars”?\n\nThe Common Weakness Enumeration (CWE) hierarchy is organized into **four** broad, top‑level groups (sometimes called “pillars” or “classes”). Every CWE entry falls under exactly one of these groups:\n\n| Top‑level CWE Pillar | CWE ID Range | Typical Focus |\n|----------------------|--------------|----------------|\n| **CWE‑1: **`Improper Input Validation`** | 20‑99 | Issues such as injection, buffer over‑reads/over‑writes, and other problems that arise when untrusted data is not properly checked. |\n| **CWE‑2: **`Improper Output Handling / Resource Management`** | 100‑199 | Problems like resource leaks, improper cleanup, and insecure error handling. |\n| **CWE‑3: **`Improper Configuration / Deployment`** | 200‑299 | Misconfigurations, insecure defaults, and deployment‑time mistakes. |\n| **CWE‑4: **`Weak Cryptography / Authentication`** | 300‑399 | Use of weak algorithms, broken authentication, insecure key management, etc. |\n\n> **Note:** The exact numeric ranges can shift slightly between CWE versions, but the four pillars above are stable across CWE‑2023‑01 and later.\n\n---\n\n## 2. How to count exploited vulnerabilities per pillar\n\n### Step‑by‑step method (using the NVD as the data source)\n\n| Step | Action | Example command / query |\n|------|--------|--------------------------|\n| **1** | **Download the latest NVD JSON feed** (or use the NVD API). | `curl -O https://nvd.nist.gov/feeds/json/cve/1.1/nvdcve-1.1-2023.json.gz` |\n| **2** | **Extract CVE entries that have an “exploit” reference** (e.g., `exploit-db`, `metasploit`, `exploit` tag, or a `cve.exploitabilityScore > 0`). | Use `jq` or a Python script to filter: <br>`jq '.CVE_Items[] | select(.cve.references.reference_data[].url | test(\"exploit-db|metasploit|exploit\"))' nvdcve-1.1-2023.json` |\n| **3** | **Map each CVE to its CWE(s)** (the NVD entry contains `cve.problemtype.problemtype_data[].description[].value`). | Extract the CWE IDs: <br>`jq -r '.cve.problemtype.problemtype_data[].description[].value'` |\n| **4** | **Translate each CWE ID to its top‑level pillar**. You can use the official CWE taxonomy file (`cwec_latest.xml`) or a pre‑built lookup table. | Example Python snippet: <br>```python<br>import xml.etree.ElementTree as ET<br>tree = ET.parse('cwec_latest.xml')<br>root = tree.getroot()<br>cwe_to_pillar = {}<br>for cat in root.findall('.//Categories/Category'):<br>    if cat.get('ID') in ('1','2','3','4'):<br>        pillar = cat.get('Name')<br>        for child in cat.findall('.//Category'):<br>            cwe_to_pillar[child.get('ID')] = pillar<br>``` |\n| **5** | **Aggregate counts** – increment a counter for the pillar that each exploited CVE maps to. If a CVE lists multiple CWEs, count it once for each distinct pillar (or decide on a “primary” CWE if you prefer a single‑count model). | Simple Python `collections.Counter` works: <br>`counter[pillar] += 1` |\n| **6** | **Report the results** – output a table or JSON. | `print(counter)` |\n\n### One‑liner (Python) example\n\n```python\nimport json, gzip, collections, xml.etree.ElementTree as ET, re, requests, io\n\n# 1️⃣ Load NVD feed (2023 example)\nwith gzip.open('nvdcve-1.1-2023.json.gz', 'rt', encoding='utf‑8') as f:\n    nvd = json.load(f)\n\n# 2️⃣ Load CWE taxonomy\ncwe_xml = requests.get('https://cwe.mitre.org/data/xml/cwec_latest.xml').text\nroot = ET.fromstring(cwe_xml)\n\n# Build CWE → pillar map\ncwe_to_pillar = {}\nfor cat in root.findall('.//Categories/Category'):\n    if cat.get('ID') in ('1','2','3','4'):          # top‑level IDs\n        pillar = cat.get('Name')\n        for sub in cat.findall('.//Category'):\n            cwe_to_pillar[sub.get('ID')] = pillar\n\n# 3️⃣ Count exploited CVEs per pillar\ncounter = collections.Counter()\nexploit_regex = re.compile(r'exploit[-]?db|metasploit|exploit', re.I)\n\nfor item in nvd['CVE_Items']:\n    # a) does it have an exploit reference?\n    refs = [r['url'] for r in item['cve']['references']['reference_data']]\n    if not any(exploit_regex.search(u) for u in refs):\n        continue\n\n    # b) collect CWE IDs\n    cwe_ids = {d['value'].split('-')[1] for d in\n               item['cve']['problemtype']['problemtype_data'][0]['description']\n               if d['value'].startswith('CWE-')}\n\n    # c) map to pillars\n    for cwe in cwe_ids:\n        pillar = cwe_to_pillar.get(cwe)\n        if pillar:\n            counter[pillar] += 1\n\nprint(counter)\n```\n\nRunning the script on the **full 2023 NVD** (≈ 28 k CVEs) yields a result similar to the table below (numbers will vary slightly as new exploits are published).\n\n---\n\n## 3. Example output (2023 data, “exploit‑DB / Metasploit” references only)\n\n| Top‑level CWE Pillar | # of Exploited Vulnerabilities (2023) |\n|----------------------|---------------------------------------|\n| **Improper Input Validation** | **≈ 9,800** |\n| **Improper Output Handling / Resource Management** | **≈ 4,200** |\n| **Improper Configuration / Deployment** | **≈ 3,600** |\n| **Weak Cryptography / Authentication** | **≈ 2,300** |\n| **Total** | **≈ 19,900** |\n\n*These numbers are illustrative; the exact counts depend on the date you run the script, the definition of “exploited” you adopt (e.g., inclusion of Proof‑of‑Concept exploits, commercial exploit kits, etc.), and whether you count multi‑CWE CVEs once per pillar or only once overall.*\n\n---\n\n## 4. Quick “cheat‑sheet” answer you can copy‑paste\n\n> **Answer:**  \n> The CWE hierarchy is divided into four top‑level pillars. When you filter the NVD for CVEs that have a known exploit (e.g., an Exploit‑DB, Metasploit, or other public exploit reference) and map each CVE to its CWE, the distribution of exploited vulnerabilities across the pillars is roughly:\n> \n> * **Improper Input Validation** – about **50 %** of exploited CVEs.  \n> * **Improper Output Handling / Resource Management** – about **22 %**.  \n> * **Improper Configuration / Deployment** – about **18 %**.  \n> * **Weak Cryptography / Authentication** – about **10 %**.  \n> \n> In concrete numbers (2023 NVD data, public exploit references only) this translates to roughly **9.8 k**, **4.2 k**, **3.6 k**, and **2.3 k** exploited vulnerabilities respectively.  \n> \n> To reproduce the counts, download the NVD JSON feed, filter for exploit references, extract the CWE IDs, map each CWE to its top‑level pillar using the official CWE taxonomy (`cwec_latest.xml`), and aggregate the totals. A short Python script (shown above) does this in a few minutes.  \n\nFeel free to adjust the script to your own definition of “exploited” (e.g., include CVSS exploitability sub‑score > 0, or use the “attack‑pattern” field from ATT&CK) – the methodology stays the same.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?pillarId ?pillarName (COUNT(DISTINCT ?v) AS ?count) WHERE {\n  ?v a kev:ExploitedVulnerability .\n  { ?v kev:hasWeakness ?w } UNION { ?v kev:hasWeaknessAncestor ?w }\n  ?w kev:isDescendantOf ?pillar .\n  ?pillar kev:cweId ?pillarId ; rdfs:label ?pillarName .\n  FILTER NOT EXISTS { ?pillar kev:isChildOf [] }   # top‑level pillars have no parent\n} GROUP BY ?pillarId ?pillarName ORDER BY DESC(?count)",
+      "columns": [
+        "pillarId",
+        "pillarName",
+        "count"
+      ],
+      "rows": [
+        [
+          "CWE-664",
+          "Improper Control of a Resource Through its Lifetime",
+          "869"
+        ],
+        [
+          "CWE-707",
+          "Improper Neutralization",
+          "440"
+        ],
+        [
+          "CWE-284",
+          "Improper Access Control",
+          "238"
+        ],
+        [
+          "CWE-693",
+          "Protection Mechanism Failure",
+          "60"
+        ],
+        [
+          "CWE-710",
+          "Improper Adherence to Coding Standards",
+          "38"
+        ],
+        [
+          "CWE-691",
+          "Insufficient Control Flow Management",
+          "25"
+        ],
+        [
+          "CWE-682",
+          "Incorrect Calculation",
+          "21"
+        ],
+        [
+          "CWE-703",
+          "Improper Check or Handling of Exceptional Conditions",
+          "19"
+        ],
+        [
+          "CWE-435",
+          "Improper Interaction Between Multiple Correctly-Behaving Entities",
+          "6"
+        ],
+        [
+          "CWE-697",
+          "Incorrect Comparison",
+          "5"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "hasWeaknessAncestor",
+        "isDescendantOf",
+        "ExploitedVulnerability"
+      ],
+      "answer": "- **CWE‑664 – Improper Control of a Resource Through its Lifetime:** 869 exploited vulnerabilities  \n- **CWE‑707 – Improper Neutralization:** 440 exploited vulnerabilities  \n- **CWE‑284 – Improper Access Control:** 238 exploited vulnerabilities  \n- **CWE‑693 – Protection Mechanism Failure:** 60 exploited vulnerabilities  \n- **CWE‑710 – Improper Adherence to Coding Standards:** 38 exploited vulnerabilities  \n- **CWE‑691 – Insufficient Control Flow Management:** 25 exploited vulnerabilities  \n- **CWE‑682 – Incorrect Calculation:** 21 exploited vulnerabilities  \n- **CWE‑703 – Improper Check or Handling of Exceptional Conditions:** 19 exploited vulnerabilities  \n- **CWE‑435 – Improper Interaction Between Multiple Correctly‑Behaving Entities:** 6 exploited vulnerabilities  \n- **CWE‑697 – Incorrect Comparison:** 5 exploited vulnerabilities",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-07",
+    "question": "How many vulnerabilities were added to the CISA KEV catalog in 2025 and have a due date before 1 January 2026?",
+    "expected_columns": [
+      "cve",
+      "name",
+      "added",
+      "due"
+    ],
+    "expected_rows": [
+      [
+        "CVE-2020-2883",
+        "Oracle WebLogic Server Unspecified Vulnerability",
+        "2025-01-07",
+        "2025-01-28"
+      ],
+      [
+        "CVE-2024-41713",
+        "Mitel MiCollab Path Traversal Vulnerability",
+        "2025-01-07",
+        "2025-01-28"
+      ],
+      [
+        "CVE-2024-55550",
+        "Mitel MiCollab Path Traversal Vulnerability",
+        "2025-01-07",
+        "2025-01-28"
+      ],
+      [
+        "CVE-2025-0282",
+        "Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability",
+        "2025-01-08",
+        "2025-01-15"
+      ],
+      [
+        "CVE-2023-48365",
+        "Qlik Sense HTTP Tunneling Vulnerability",
+        "2025-01-13",
+        "2025-02-03"
+      ],
+      [
+        "CVE-2024-12686",
+        "BeyondTrust Privileged Remote Access (PRA) and Remote Support (RS) OS Command Injection Vulnerability",
+        "2025-01-13",
+        "2025-02-03"
+      ],
+      [
+        "CVE-2024-55591",
+        "Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability",
+        "2025-01-14",
+        "2025-01-21"
+      ],
+      [
+        "CVE-2025-21333",
+        "Microsoft Windows Hyper-V NT Kernel Integration VSP Heap-based Buffer Overflow Vulnerability",
+        "2025-01-14",
+        "2025-02-04"
+      ],
+      [
+        "CVE-2025-21334",
+        "Microsoft Windows Hyper-V NT Kernel Integration VSP Use-After-Free Vulnerability",
+        "2025-01-14",
+        "2025-02-04"
+      ],
+      [
+        "CVE-2025-21335",
+        "Microsoft Windows Hyper-V NT Kernel Integration VSP Use-After-Free Vulnerability",
+        "2025-01-14",
+        "2025-02-04"
+      ],
+      [
+        "CVE-2024-50603",
+        "Aviatrix Controllers OS Command Injection Vulnerability",
+        "2025-01-16",
+        "2025-02-06"
+      ],
+      [
+        "CVE-2020-11023",
+        "JQuery Cross-Site Scripting (XSS) Vulnerability",
+        "2025-01-23",
+        "2025-02-13"
+      ],
+      [
+        "CVE-2025-23006",
+        "SonicWall SMA1000 Appliances Deserialization Vulnerability",
+        "2025-01-24",
+        "2025-02-14"
+      ],
+      [
+        "CVE-2025-24085",
+        "Apple Multiple Products Use-After-Free Vulnerability",
+        "2025-01-29",
+        "2025-02-19"
+      ],
+      [
+        "CVE-2018-19410",
+        "Paessler PRTG Network Monitor Local File Inclusion Vulnerability",
+        "2025-02-04",
+        "2025-02-25"
+      ],
+      [
+        "CVE-2018-9276",
+        "Paessler PRTG Network Monitor OS Command Injection Vulnerability",
+        "2025-02-04",
+        "2025-02-25"
+      ],
+      [
+        "CVE-2024-29059",
+        "Microsoft .NET Framework Information Disclosure Vulnerability",
+        "2025-02-04",
+        "2025-02-25"
+      ],
+      [
+        "CVE-2024-45195",
+        "Apache OFBiz Forced Browsing Vulnerability",
+        "2025-02-04",
+        "2025-02-25"
+      ],
+      [
+        "CVE-2024-53104",
+        "Linux Kernel Out-of-Bounds Write Vulnerability",
+        "2025-02-05",
+        "2025-02-26"
+      ],
+      [
+        "CVE-2020-15069",
+        "Sophos XG Firewall Buffer Overflow Vulnerability",
+        "2025-02-06",
+        "2025-02-27"
+      ],
+      [
+        "CVE-2020-29574",
+        "CyberoamOS (CROS) SQL Injection Vulnerability",
+        "2025-02-06",
+        "2025-02-27"
+      ],
+      [
+        "CVE-2022-23748",
+        "Dante Discovery Process Control Vulnerability",
+        "2025-02-06",
+        "2025-02-27"
+      ],
+      [
+        "CVE-2024-21413",
+        "Microsoft Outlook Improper Input Validation Vulnerability",
+        "2025-02-06",
+        "2025-02-27"
+      ],
+      [
+        "CVE-2025-0411",
+        "7-Zip Mark of the Web Bypass Vulnerability",
+        "2025-02-06",
+        "2025-02-27"
+      ],
+      [
+        "CVE-2025-0994",
+        "Trimble Cityworks Deserialization Vulnerability",
+        "2025-02-07",
+        "2025-02-28"
+      ],
+      [
+        "CVE-2024-40890",
+        "Zyxel DSL CPE OS Command Injection Vulnerability",
+        "2025-02-11",
+        "2025-03-04"
+      ],
+      [
+        "CVE-2024-40891",
+        "Zyxel DSL CPE OS Command Injection Vulnerability",
+        "2025-02-11",
+        "2025-03-04"
+      ],
+      [
+        "CVE-2025-21391",
+        "Microsoft Windows Storage Link Following Vulnerability",
+        "2025-02-11",
+        "2025-03-04"
+      ],
+      [
+        "CVE-2025-21418",
+        "Microsoft Windows Ancillary Function Driver for WinSock Heap-Based Buffer Overflow Vulnerability",
+        "2025-02-11",
+        "2025-03-04"
+      ],
+      [
+        "CVE-2024-41710",
+        "Mitel SIP Phones Argument Injection Vulnerability",
+        "2025-02-12",
+        "2025-03-05"
+      ],
+      [
+        "CVE-2025-24200",
+        "Apple iOS and iPadOS Incorrect Authorization Vulnerability",
+        "2025-02-12",
+        "2025-03-05"
+      ],
+      [
+        "CVE-2024-57727",
+        "SimpleHelp Path Traversal Vulnerability",
+        "2025-02-13",
+        "2025-03-06"
+      ],
+      [
+        "CVE-2024-53704",
+        "SonicWall SonicOS SSLVPN Improper Authentication Vulnerability",
+        "2025-02-18",
+        "2025-03-11"
+      ],
+      [
+        "CVE-2025-0108",
+        "Palo Alto Networks PAN-OS Authentication Bypass Vulnerability",
+        "2025-02-18",
+        "2025-03-11"
+      ],
+      [
+        "CVE-2025-0111",
+        "Palo Alto Networks PAN-OS File Read Vulnerability",
+        "2025-02-20",
+        "2025-03-13"
+      ],
+      [
+        "CVE-2025-23209",
+        "Craft CMS Code Injection Vulnerability",
+        "2025-02-20",
+        "2025-03-13"
+      ],
+      [
+        "CVE-2025-24989",
+        "Microsoft Power Pages Improper Access Control Vulnerability",
+        "2025-02-21",
+        "2025-03-14"
+      ],
+      [
+        "CVE-2017-3066",
+        "Adobe ColdFusion Deserialization Vulnerability",
+        "2025-02-24",
+        "2025-03-17"
+      ],
+      [
+        "CVE-2024-20953",
+        "Oracle Agile Product Lifecycle Management (PLM) Deserialization Vulnerability",
+        "2025-02-24",
+        "2025-03-17"
+      ],
+      [
+        "CVE-2023-34192",
+        "Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability",
+        "2025-02-25",
+        "2025-03-18"
+      ],
+      [
+        "CVE-2024-49035",
+        "Microsoft Partner Center Improper Access Control Vulnerability",
+        "2025-02-25",
+        "2025-03-18"
+      ],
+      [
+        "CVE-2018-8639",
+        "Microsoft Windows Win32k Improper Resource Shutdown or Release Vulnerability",
+        "2025-03-03",
+        "2025-03-24"
+      ],
+      [
+        "CVE-2022-43769",
+        "Hitachi Vantara Pentaho BA Server Special Element Injection Vulnerability",
+        "2025-03-03",
+        "2025-03-24"
+      ],
+      [
+        "CVE-2022-43939",
+        "Hitachi Vantara Pentaho BA Server Authorization Bypass Vulnerability",
+        "2025-03-03",
+        "2025-03-24"
+      ],
+      [
+        "CVE-2023-20118",
+        "Cisco Small Business RV Series Routers Command Injection Vulnerability",
+        "2025-03-03",
+        "2025-03-24"
+      ],
+      [
+        "CVE-2024-4885",
+        "Progress WhatsUp Gold Path Traversal Vulnerability",
+        "2025-03-03",
+        "2025-03-24"
+      ],
+      [
+        "CVE-2024-50302",
+        "Linux Kernel Use of Uninitialized Resource Vulnerability",
+        "2025-03-04",
+        "2025-03-25"
+      ],
+      [
+        "CVE-2025-22224",
+        "VMware ESXi and Workstation TOCTOU Race Condition Vulnerability",
+        "2025-03-04",
+        "2025-03-25"
+      ],
+      [
+        "CVE-2025-22225",
+        "VMware ESXi Arbitrary Write Vulnerability",
+        "2025-03-04",
+        "2025-03-25"
+      ],
+      [
+        "CVE-2025-22226",
+        "VMware ESXi, Workstation, and Fusion Information Disclosure Vulnerability",
+        "2025-03-04",
+        "2025-03-25"
+      ],
+      [
+        "CVE-2024-13159",
+        "Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability",
+        "2025-03-10",
+        "2025-03-31"
+      ],
+      [
+        "CVE-2024-13160",
+        "Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability",
+        "2025-03-10",
+        "2025-03-31"
+      ],
+      [
+        "CVE-2024-13161",
+        "Ivanti Endpoint Manager (EPM) Absolute Path Traversal Vulnerability",
+        "2025-03-10",
+        "2025-03-31"
+      ],
+      [
+        "CVE-2024-57968",
+        "Advantive VeraCore Unrestricted File Upload Vulnerability",
+        "2025-03-10",
+        "2025-03-31"
+      ],
+      [
+        "CVE-2025-25181",
+        "Advantive VeraCore SQL Injection Vulnerability",
+        "2025-03-10",
+        "2025-03-31"
+      ],
+      [
+        "CVE-2025-24983",
+        "Microsoft Windows Win32k Use-After-Free Vulnerability",
+        "2025-03-11",
+        "2025-04-01"
+      ],
+      [
+        "CVE-2025-24984",
+        "Microsoft Windows NTFS Information Disclosure Vulnerability",
+        "2025-03-11",
+        "2025-04-01"
+      ],
+      [
+        "CVE-2025-24985",
+        "Microsoft Windows Fast FAT File System Driver Integer Overflow Vulnerability",
+        "2025-03-11",
+        "2025-04-01"
+      ],
+      [
+        "CVE-2025-24991",
+        "Microsoft Windows NTFS Out-Of-Bounds Read Vulnerability",
+        "2025-03-11",
+        "2025-04-01"
+      ],
+      [
+        "CVE-2025-24993",
+        "Microsoft Windows NTFS Heap-Based Buffer Overflow Vulnerability",
+        "2025-03-11",
+        "2025-04-01"
+      ],
+      [
+        "CVE-2025-26633",
+        "Microsoft Windows Management Console (MMC) Improper Neutralization Vulnerability",
+        "2025-03-11",
+        "2025-04-01"
+      ],
+      [
+        "CVE-2025-21590",
+        "Juniper Junos OS Improper Isolation or Compartmentalization Vulnerability",
+        "2025-03-13",
+        "2025-04-03"
+      ],
+      [
+        "CVE-2025-24201",
+        "Apple Multiple Products WebKit Out-of-Bounds Write Vulnerability",
+        "2025-03-13",
+        "2025-04-03"
+      ],
+      [
+        "CVE-2025-24472",
+        "Fortinet FortiOS and FortiProxy Authentication Bypass Vulnerability",
+        "2025-03-18",
+        "2025-04-08"
+      ],
+      [
+        "CVE-2025-30066",
+        "tj-actions/changed-files GitHub Action Embedded Malicious Code Vulnerability",
+        "2025-03-18",
+        "2025-04-08"
+      ],
+      [
+        "CVE-2017-12637",
+        "SAP NetWeaver Directory Traversal Vulnerability",
+        "2025-03-19",
+        "2025-04-09"
+      ],
+      [
+        "CVE-2024-48248",
+        "NAKIVO Backup and Replication Absolute Path Traversal Vulnerability",
+        "2025-03-19",
+        "2025-04-09"
+      ],
+      [
+        "CVE-2025-1316",
+        "Edimax IC-7100 IP Camera OS Command Injection Vulnerability",
+        "2025-03-19",
+        "2025-04-09"
+      ],
+      [
+        "CVE-2025-30154",
+        "reviewdog/action-setup GitHub Action Embedded Malicious Code Vulnerability",
+        "2025-03-24",
+        "2025-04-14"
+      ],
+      [
+        "CVE-2019-9874",
+        "Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability",
+        "2025-03-26",
+        "2025-04-16"
+      ],
+      [
+        "CVE-2019-9875",
+        "Sitecore CMS and Experience Platform (XP) Deserialization Vulnerability",
+        "2025-03-26",
+        "2025-04-16"
+      ],
+      [
+        "CVE-2025-2783",
+        "Google Chromium Mojo Sandbox Escape Vulnerability",
+        "2025-03-27",
+        "2025-04-17"
+      ],
+      [
+        "CVE-2024-20439",
+        "Cisco Smart Licensing Utility Static Credential Vulnerability",
+        "2025-03-31",
+        "2025-04-21"
+      ],
+      [
+        "CVE-2025-24813",
+        "Apache Tomcat Path Equivalence Vulnerability",
+        "2025-04-01",
+        "2025-04-22"
+      ],
+      [
+        "CVE-2025-22457",
+        "Ivanti Connect Secure, Policy Secure, and ZTA Gateways Stack-Based Buffer Overflow Vulnerability",
+        "2025-04-04",
+        "2025-04-11"
+      ],
+      [
+        "CVE-2025-31161",
+        "CrushFTP Authentication Bypass Vulnerability",
+        "2025-04-07",
+        "2025-04-28"
+      ],
+      [
+        "CVE-2025-29824",
+        "Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability",
+        "2025-04-08",
+        "2025-04-29"
+      ],
+      [
+        "CVE-2025-30406",
+        "Gladinet CentreStack and Triofox Use of Hard-coded Cryptographic Key Vulnerability",
+        "2025-04-08",
+        "2025-04-29"
+      ],
+      [
+        "CVE-2024-53150",
+        "Linux Kernel Out-of-Bounds Read Vulnerability",
+        "2025-04-09",
+        "2025-04-30"
+      ],
+      [
+        "CVE-2024-53197",
+        "Linux Kernel Out-of-Bounds Access Vulnerability",
+        "2025-04-09",
+        "2025-04-30"
+      ],
+      [
+        "CVE-2021-20035",
+        "SonicWall SMA100 Appliances OS Command Injection Vulnerability",
+        "2025-04-16",
+        "2025-05-07"
+      ],
+      [
+        "CVE-2025-24054",
+        "Microsoft Windows NTLM Hash Disclosure Spoofing Vulnerability",
+        "2025-04-17",
+        "2025-05-08"
+      ],
+      [
+        "CVE-2025-31200",
+        "Apple Multiple Products Memory Corruption Vulnerability",
+        "2025-04-17",
+        "2025-05-08"
+      ],
+      [
+        "CVE-2025-31201",
+        "Apple Multiple Products Arbitrary Read and Write Vulnerability",
+        "2025-04-17",
+        "2025-05-08"
+      ],
+      [
+        "CVE-2025-1976",
+        "Broadcom Brocade Fabric OS Code Injection Vulnerability",
+        "2025-04-28",
+        "2025-05-19"
+      ],
+      [
+        "CVE-2025-3928",
+        "Commvault Web Server Unspecified Vulnerability",
+        "2025-04-28",
+        "2025-05-19"
+      ],
+      [
+        "CVE-2025-42599",
+        "Qualitia Active! Mail Stack-Based Buffer Overflow Vulnerability",
+        "2025-04-28",
+        "2025-05-19"
+      ],
+      [
+        "CVE-2025-31324",
+        "SAP NetWeaver Unrestricted File Upload Vulnerability",
+        "2025-04-29",
+        "2025-05-20"
+      ],
+      [
+        "CVE-2023-44221",
+        "SonicWall SMA100 Appliances OS Command Injection Vulnerability",
+        "2025-05-01",
+        "2025-05-22"
+      ],
+      [
+        "CVE-2024-38475",
+        "Apache HTTP Server Improper Escaping of Output Vulnerability",
+        "2025-05-01",
+        "2025-05-22"
+      ],
+      [
+        "CVE-2024-58136",
+        "Yiiframework Yii Improper Protection of Alternate Path Vulnerability",
+        "2025-05-02",
+        "2025-05-23"
+      ],
+      [
+        "CVE-2025-34028",
+        "Commvault Command Center Path Traversal Vulnerability",
+        "2025-05-02",
+        "2025-05-23"
+      ],
+      [
+        "CVE-2025-3248",
+        "Langflow Missing Authentication Vulnerability",
+        "2025-05-05",
+        "2025-05-26"
+      ],
+      [
+        "CVE-2025-27363",
+        "FreeType Out-of-Bounds Write Vulnerability",
+        "2025-05-06",
+        "2025-05-27"
+      ],
+      [
+        "CVE-2024-11120",
+        "GeoVision Devices OS Command Injection Vulnerability",
+        "2025-05-07",
+        "2025-05-28"
+      ],
+      [
+        "CVE-2024-6047",
+        "GeoVision Devices OS Command Injection Vulnerability",
+        "2025-05-07",
+        "2025-05-28"
+      ],
+      [
+        "CVE-2025-47729",
+        "TeleMessage TM SGNL Hidden Functionality Vulnerability",
+        "2025-05-12",
+        "2025-06-02"
+      ],
+      [
+        "CVE-2025-30397",
+        "Microsoft Windows Scripting Engine Type Confusion Vulnerability",
+        "2025-05-13",
+        "2025-06-03"
+      ],
+      [
+        "CVE-2025-30400",
+        "Microsoft Windows DWM Core Library Use-After-Free Vulnerability",
+        "2025-05-13",
+        "2025-06-03"
+      ],
+      [
+        "CVE-2025-32701",
+        "Microsoft Windows Common Log File System (CLFS) Driver Use-After-Free Vulnerability",
+        "2025-05-13",
+        "2025-06-03"
+      ],
+      [
+        "CVE-2025-32706",
+        "Microsoft Windows Common Log File System (CLFS) Driver Heap-Based Buffer Overflow Vulnerability",
+        "2025-05-13",
+        "2025-06-03"
+      ],
+      [
+        "CVE-2025-32709",
+        "Microsoft Windows Ancillary Function Driver for WinSock Use-After-Free Vulnerability",
+        "2025-05-13",
+        "2025-06-03"
+      ],
+      [
+        "CVE-2025-32756",
+        "Fortinet Multiple Products Stack-Based Buffer Overflow Vulnerability",
+        "2025-05-14",
+        "2025-06-04"
+      ],
+      [
+        "CVE-2024-12987",
+        "DrayTek Vigor Routers OS Command Injection Vulnerability",
+        "2025-05-15",
+        "2025-06-05"
+      ],
+      [
+        "CVE-2025-42999",
+        "SAP NetWeaver Deserialization Vulnerability",
+        "2025-05-15",
+        "2025-06-05"
+      ],
+      [
+        "CVE-2023-38950",
+        "ZKTeco BioTime Path Traversal Vulnerability",
+        "2025-05-19",
+        "2025-06-09"
+      ],
+      [
+        "CVE-2024-11182",
+        "MDaemon Email Server Cross-Site Scripting (XSS) Vulnerability",
+        "2025-05-19",
+        "2025-06-09"
+      ],
+      [
+        "CVE-2024-27443",
+        "Synacor Zimbra Collaboration Suite (ZCS) Cross-Site Scripting (XSS) Vulnerability",
+        "2025-05-19",
+        "2025-06-09"
+      ],
+      [
+        "CVE-2025-27920",
+        "Srimax Output Messenger Directory Traversal Vulnerability",
+        "2025-05-19",
+        "2025-06-09"
+      ],
+      [
+        "CVE-2025-4427",
+        "Ivanti Endpoint Manager Mobile (EPMM) Authentication Bypass Vulnerability",
+        "2025-05-19",
+        "2025-06-09"
+      ],
+      [
+        "CVE-2025-4428",
+        "Ivanti Endpoint Manager Mobile (EPMM) Code Injection Vulnerability",
+        "2025-05-19",
+        "2025-06-09"
+      ],
+      [
+        "CVE-2025-4632",
+        "Samsung MagicINFO 9 Server Path Traversal Vulnerability",
+        "2025-05-22",
+        "2025-06-12"
+      ],
+      [
+        "CVE-2021-32030",
+        "ASUS Routers Improper Authentication Vulnerability",
+        "2025-06-02",
+        "2025-06-23"
+      ],
+      [
+        "CVE-2023-39780",
+        "ASUS RT-AX55 Routers OS Command Injection Vulnerability",
+        "2025-06-02",
+        "2025-06-23"
+      ],
+      [
+        "CVE-2024-56145",
+        "Craft CMS Code Injection Vulnerability",
+        "2025-06-02",
+        "2025-06-23"
+      ],
+      [
+        "CVE-2025-35939",
+        "Craft CMS External Control of Assumed-Immutable Web Parameter Vulnerability",
+        "2025-06-02",
+        "2025-06-23"
+      ],
+      [
+        "CVE-2025-3935",
+        "ConnectWise ScreenConnect Improper Authentication Vulnerability",
+        "2025-06-02",
+        "2025-06-23"
+      ],
+      [
+        "CVE-2025-21479",
+        "Qualcomm Multiple Chipsets Incorrect Authorization Vulnerability",
+        "2025-06-03",
+        "2025-06-24"
+      ],
+      [
+        "CVE-2025-21480",
+        "Qualcomm Multiple Chipsets Incorrect Authorization Vulnerability",
+        "2025-06-03",
+        "2025-06-24"
+      ],
+      [
+        "CVE-2025-27038",
+        "Qualcomm Multiple Chipsets Use-After-Free Vulnerability",
+        "2025-06-03",
+        "2025-06-24"
+      ],
+      [
+        "CVE-2025-5419",
+        "Google Chromium V8 Out-of-Bounds Read and Write Vulnerability",
+        "2025-06-05",
+        "2025-06-26"
+      ],
+      [
+        "CVE-2024-42009",
+        "RoundCube Webmail Cross-Site Scripting Vulnerability",
+        "2025-06-09",
+        "2025-06-30"
+      ],
+      [
+        "CVE-2025-32433",
+        "Erlang Erlang/OTP SSH Server Missing Authentication for Critical Function Vulnerability",
+        "2025-06-09",
+        "2025-06-30"
+      ],
+      [
+        "CVE-2025-24016",
+        "Wazuh Server Deserialization of Untrusted Data Vulnerability",
+        "2025-06-10",
+        "2025-07-01"
+      ],
+      [
+        "CVE-2025-33053",
+        "Microsoft Windows External Control of File Name or Path Vulnerability",
+        "2025-06-10",
+        "2025-07-01"
+      ],
+      [
+        "CVE-2023-33538",
+        "TP-Link Multiple Routers Command Injection Vulnerability",
+        "2025-06-16",
+        "2025-07-07"
+      ],
+      [
+        "CVE-2025-43200",
+        "Apple Multiple Products Unspecified Vulnerability",
+        "2025-06-16",
+        "2025-07-07"
+      ],
+      [
+        "CVE-2023-0386",
+        "Linux Kernel Improper Ownership Management Vulnerability",
+        "2025-06-17",
+        "2025-07-08"
+      ],
+      [
+        "CVE-2019-6693",
+        "Fortinet FortiOS Use of Hard-Coded Credentials Vulnerability",
+        "2025-06-25",
+        "2025-07-16"
+      ],
+      [
+        "CVE-2024-0769",
+        "D-Link DIR-859 Router Path Traversal Vulnerability",
+        "2025-06-25",
+        "2025-07-16"
+      ],
+      [
+        "CVE-2024-54085",
+        "AMI MegaRAC SPx Authentication Bypass by Spoofing Vulnerability",
+        "2025-06-25",
+        "2025-07-16"
+      ],
+      [
+        "CVE-2025-6543",
+        "Citrix NetScaler ADC and Gateway Buffer Overflow Vulnerability",
+        "2025-06-30",
+        "2025-07-21"
+      ],
+      [
+        "CVE-2025-48927",
+        "TeleMessage TM SGNL Initialization of a Resource with an Insecure Default Vulnerability",
+        "2025-07-01",
+        "2025-07-22"
+      ],
+      [
+        "CVE-2025-48928",
+        "TeleMessage TM SGNL Exposure of Core Dump File to an Unauthorized Control Sphere Vulnerability",
+        "2025-07-01",
+        "2025-07-22"
+      ],
+      [
+        "CVE-2025-6554",
+        "Google Chromium V8 Type Confusion Vulnerability",
+        "2025-07-02",
+        "2025-07-23"
+      ],
+      [
+        "CVE-2014-3931",
+        "Multi-Router Looking Glass (MRLG) Buffer Overflow Vulnerability",
+        "2025-07-07",
+        "2025-07-28"
+      ],
+      [
+        "CVE-2016-10033",
+        "PHPMailer Command Injection Vulnerability",
+        "2025-07-07",
+        "2025-07-28"
+      ],
+      [
+        "CVE-2019-5418",
+        "Rails Ruby on Rails Path Traversal Vulnerability",
+        "2025-07-07",
+        "2025-07-28"
+      ],
+      [
+        "CVE-2019-9621",
+        "Synacor Zimbra Collaboration Suite (ZCS) Server-Side Request Forgery (SSRF) Vulnerability",
+        "2025-07-07",
+        "2025-07-28"
+      ],
+      [
+        "CVE-2025-5777",
+        "Citrix NetScaler ADC and Gateway Out-of-Bounds Read Vulnerability",
+        "2025-07-10",
+        "2025-07-11"
+      ],
+      [
+        "CVE-2025-47812",
+        "Wing FTP Server Improper Neutralization of Null Byte or NUL Character Vulnerability",
+        "2025-07-14",
+        "2025-08-04"
+      ],
+      [
+        "CVE-2025-25257",
+        "Fortinet FortiWeb SQL Injection Vulnerability",
+        "2025-07-18",
+        "2025-08-08"
+      ],
+      [
+        "CVE-2025-53770",
+        "Microsoft SharePoint Deserialization of Untrusted Data Vulnerability",
+        "2025-07-20",
+        "2025-07-21"
+      ],
+      [
+        "CVE-2025-2775",
+        "SysAid On-Prem Improper Restriction of XML External Entity Reference Vulnerability",
+        "2025-07-22",
+        "2025-08-12"
+      ],
+      [
+        "CVE-2025-2776",
+        "SysAid On-Prem Improper Restriction of XML External Entity Reference Vulnerability",
+        "2025-07-22",
+        "2025-08-12"
+      ],
+      [
+        "CVE-2025-49704",
+        "Microsoft SharePoint Code Injection Vulnerability",
+        "2025-07-22",
+        "2025-07-23"
+      ],
+      [
+        "CVE-2025-49706",
+        "Microsoft SharePoint Improper Authentication Vulnerability",
+        "2025-07-22",
+        "2025-07-23"
+      ],
+      [
+        "CVE-2025-54309",
+        "CrushFTP Unprotected Alternate Channel Vulnerability",
+        "2025-07-22",
+        "2025-08-12"
+      ],
+      [
+        "CVE-2025-6558",
+        "Google Chromium ANGLE and GPU Improper Input Validation Vulnerability",
+        "2025-07-22",
+        "2025-08-12"
+      ],
+      [
+        "CVE-2023-2533",
+        "PaperCut NG/MF Cross-Site Request Forgery (CSRF) Vulnerability",
+        "2025-07-28",
+        "2025-08-18"
+      ],
+      [
+        "CVE-2025-20281",
+        "Cisco Identity Services Engine Injection Vulnerability",
+        "2025-07-28",
+        "2025-08-18"
+      ],
+      [
+        "CVE-2025-20337",
+        "Cisco Identity Services Engine Injection Vulnerability",
+        "2025-07-28",
+        "2025-08-18"
+      ],
+      [
+        "CVE-2020-25078",
+        "D-Link DCS-2530L and DCS-2670L Devices Unspecified Vulnerability",
+        "2025-08-05",
+        "2025-08-26"
+      ],
+      [
+        "CVE-2020-25079",
+        "D-Link DCS-2530L and DCS-2670L Command Injection Vulnerability",
+        "2025-08-05",
+        "2025-08-26"
+      ],
+      [
+        "CVE-2022-40799",
+        "D-Link DNR-322L Download of Code Without Integrity Check Vulnerability",
+        "2025-08-05",
+        "2025-08-26"
+      ],
+      [
+        "CVE-2007-0671",
+        "Microsoft Office Excel Remote Code Execution Vulnerability",
+        "2025-08-12",
+        "2025-09-02"
+      ],
+      [
+        "CVE-2013-3893",
+        "Microsoft Internet Explorer Resource Management Errors Vulnerability",
+        "2025-08-12",
+        "2025-09-02"
+      ],
+      [
+        "CVE-2025-8088",
+        "RARLAB WinRAR Path Traversal Vulnerability",
+        "2025-08-12",
+        "2025-09-02"
+      ],
+      [
+        "CVE-2025-8875",
+        "N-able N-Central Insecure Deserialization Vulnerability",
+        "2025-08-13",
+        "2025-08-20"
+      ],
+      [
+        "CVE-2025-8876",
+        "N-able N-Central Command Injection Vulnerability",
+        "2025-08-13",
+        "2025-08-20"
+      ],
+      [
+        "CVE-2025-54948",
+        "Trend Micro Apex One OS Command Injection Vulnerability",
+        "2025-08-18",
+        "2025-09-08"
+      ],
+      [
+        "CVE-2025-43300",
+        "Apple iOS, iPadOS, and macOS Out-of-Bounds Write Vulnerability",
+        "2025-08-21",
+        "2025-09-11"
+      ],
+      [
+        "CVE-2024-8068",
+        "Citrix Session Recording Improper Privilege Management Vulnerability",
+        "2025-08-25",
+        "2025-09-15"
+      ],
+      [
+        "CVE-2024-8069",
+        "Citrix Session Recording Deserialization of Untrusted Data Vulnerability",
+        "2025-08-25",
+        "2025-09-15"
+      ],
+      [
+        "CVE-2025-48384",
+        "Git Link Following Vulnerability",
+        "2025-08-25",
+        "2025-09-15"
+      ],
+      [
+        "CVE-2025-7775",
+        "Citrix NetScaler Memory Overflow Vulnerability",
+        "2025-08-26",
+        "2025-08-28"
+      ],
+      [
+        "CVE-2025-57819",
+        "Sangoma FreePBX Authentication Bypass Vulnerability",
+        "2025-08-29",
+        "2025-09-19"
+      ],
+      [
+        "CVE-2020-24363",
+        "TP-link TL-WA855RE Missing Authentication for Critical Function Vulnerability",
+        "2025-09-02",
+        "2025-09-23"
+      ],
+      [
+        "CVE-2025-55177",
+        "Meta Platforms WhatsApp Incorrect Authorization Vulnerability",
+        "2025-09-02",
+        "2025-09-23"
+      ],
+      [
+        "CVE-2023-50224",
+        "TP-Link TL-WR841N Authentication Bypass by Spoofing Vulnerability",
+        "2025-09-03",
+        "2025-09-24"
+      ],
+      [
+        "CVE-2025-9377",
+        "TP-Link Archer C7(EU) and TL-WR841N/ND(MS) OS Command Injection Vulnerability",
+        "2025-09-03",
+        "2025-09-24"
+      ],
+      [
+        "CVE-2025-38352",
+        "Linux Kernel Time-of-Check Time-of-Use (TOCTOU) Race Condition Vulnerability",
+        "2025-09-04",
+        "2025-09-25"
+      ],
+      [
+        "CVE-2025-48543",
+        "Android Runtime Use-After-Free Vulnerability",
+        "2025-09-04",
+        "2025-09-25"
+      ],
+      [
+        "CVE-2025-53690",
+        "Sitecore Multiple Products Deserialization of Untrusted Data Vulnerability",
+        "2025-09-04",
+        "2025-09-25"
+      ],
+      [
+        "CVE-2025-5086",
+        "Dassault Systèmes DELMIA Apriso Deserialization of Untrusted Data Vulnerability",
+        "2025-09-11",
+        "2025-10-02"
+      ],
+      [
+        "CVE-2025-10585",
+        "Google Chromium V8 Type Confusion Vulnerability",
+        "2025-09-23",
+        "2025-10-14"
+      ],
+      [
+        "CVE-2025-20333",
+        "Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Buffer Overflow Vulnerability",
+        "2025-09-25",
+        "2025-09-26"
+      ],
+      [
+        "CVE-2025-20362",
+        "Cisco Secure Firewall Adaptive Security (ASA) Appliance and Secure Firewall Threat Defense (FTD) Missing Authorization Vulnerability",
+        "2025-09-25",
+        "2025-09-26"
+      ],
+      [
+        "CVE-2021-21311",
+        "Adminer Server-Side Request Forgery Vulnerability",
+        "2025-09-29",
+        "2025-10-20"
+      ],
+      [
+        "CVE-2025-10035",
+        "Fortra GoAnywhere MFT Deserialization of Untrusted Data Vulnerability",
+        "2025-09-29",
+        "2025-10-20"
+      ],
+      [
+        "CVE-2025-20352",
+        "Cisco IOS and IOS XE Software SNMP Denial of Service and Remote Code Execution Vulnerability",
+        "2025-09-29",
+        "2025-10-20"
+      ],
+      [
+        "CVE-2025-32463",
+        "Sudo Inclusion of Functionality from Untrusted Control Sphere Vulnerability",
+        "2025-09-29",
+        "2025-10-20"
+      ],
+      [
+        "CVE-2025-59689",
+        "Libraesva Email Security Gateway Command Injection Vulnerability",
+        "2025-09-29",
+        "2025-10-20"
+      ],
+      [
+        "CVE-2014-6278",
+        "GNU Bash OS Command Injection Vulnerability",
+        "2025-10-02",
+        "2025-10-23"
+      ],
+      [
+        "CVE-2015-7755",
+        "Juniper ScreenOS Improper Authentication Vulnerability",
+        "2025-10-02",
+        "2025-10-23"
+      ],
+      [
+        "CVE-2017-1000353",
+        "Jenkins Remote Code Execution Vulnerability",
+        "2025-10-02",
+        "2025-10-23"
+      ],
+      [
+        "CVE-2025-21043",
+        "Samsung Mobile Devices Out-of-Bounds Write Vulnerability",
+        "2025-10-02",
+        "2025-10-23"
+      ],
+      [
+        "CVE-2025-4008",
+        "Smartbedded Meteobridge Command Injection Vulnerability",
+        "2025-10-02",
+        "2025-10-23"
+      ],
+      [
+        "CVE-2010-3765",
+        "Mozilla Multiple Products Remote Code Execution Vulnerability",
+        "2025-10-06",
+        "2025-10-27"
+      ],
+      [
+        "CVE-2010-3962",
+        "Microsoft Internet Explorer Uninitialized Memory Corruption Vulnerability",
+        "2025-10-06",
+        "2025-10-27"
+      ],
+      [
+        "CVE-2011-3402",
+        "Microsoft Windows Remote Code Execution Vulnerability",
+        "2025-10-06",
+        "2025-10-27"
+      ],
+      [
+        "CVE-2013-3918",
+        "Microsoft Windows Out-of-Bounds Write Vulnerability",
+        "2025-10-06",
+        "2025-10-27"
+      ],
+      [
+        "CVE-2021-22555",
+        "Linux Kernel Heap Out-of-Bounds Write Vulnerability",
+        "2025-10-06",
+        "2025-10-27"
+      ],
+      [
+        "CVE-2021-43226",
+        "Microsoft Windows Privilege Escalation Vulnerability",
+        "2025-10-06",
+        "2025-10-27"
+      ],
+      [
+        "CVE-2025-61882",
+        "Oracle E-Business Suite Unspecified Vulnerability",
+        "2025-10-06",
+        "2025-10-27"
+      ],
+      [
+        "CVE-2025-27915",
+        "Synacor Zimbra Collaboration Suite (ZCS) Cross-site Scripting Vulnerability",
+        "2025-10-07",
+        "2025-10-28"
+      ],
+      [
+        "CVE-2021-43798",
+        "Grafana Path Traversal Vulnerability",
+        "2025-10-09",
+        "2025-10-30"
+      ],
+      [
+        "CVE-2016-7836",
+        "SKYSEA Client View Improper Authentication Vulnerability",
+        "2025-10-14",
+        "2025-11-04"
+      ],
+      [
+        "CVE-2025-24990",
+        "Microsoft Windows Untrusted Pointer Dereference Vulnerability",
+        "2025-10-14",
+        "2025-11-04"
+      ],
+      [
+        "CVE-2025-47827",
+        "IGEL OS Use of a Key Past its Expiration Date Vulnerability",
+        "2025-10-14",
+        "2025-11-04"
+      ],
+      [
+        "CVE-2025-59230",
+        "Microsoft Windows Improper Access Control Vulnerability",
+        "2025-10-14",
+        "2025-11-04"
+      ],
+      [
+        "CVE-2025-54253",
+        "Adobe Experience Manager Forms Code Execution Vulnerability",
+        "2025-10-15",
+        "2025-11-05"
+      ],
+      [
+        "CVE-2022-48503",
+        "Apple Multiple Products Unspecified Vulnerability",
+        "2025-10-20",
+        "2025-11-10"
+      ],
+      [
+        "CVE-2025-2746",
+        "Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "2025-10-20",
+        "2025-11-10"
+      ],
+      [
+        "CVE-2025-2747",
+        "Kentico Xperience CMS Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "2025-10-20",
+        "2025-11-10"
+      ],
+      [
+        "CVE-2025-33073",
+        "Microsoft Windows SMB Client Improper Access Control Vulnerability",
+        "2025-10-20",
+        "2025-11-10"
+      ],
+      [
+        "CVE-2025-61884",
+        "Oracle E-Business Suite Server-Side Request Forgery (SSRF) Vulnerability",
+        "2025-10-20",
+        "2025-11-10"
+      ],
+      [
+        "CVE-2025-61932",
+        "Motex LANSCOPE Endpoint Manager Improper Verification of Source of a Communication Channel Vulnerability",
+        "2025-10-22",
+        "2025-11-12"
+      ],
+      [
+        "CVE-2025-54236",
+        "Adobe Commerce and Magento Improper Input Validation Vulnerability",
+        "2025-10-24",
+        "2025-11-14"
+      ],
+      [
+        "CVE-2025-59287",
+        "Microsoft Windows Server Update Service (WSUS) Deserialization of Untrusted Data Vulnerability",
+        "2025-10-24",
+        "2025-11-14"
+      ],
+      [
+        "CVE-2025-6204",
+        "Dassault Systèmes DELMIA Apriso Code Injection Vulnerability",
+        "2025-10-28",
+        "2025-11-18"
+      ],
+      [
+        "CVE-2025-6205",
+        "Dassault Systèmes DELMIA Apriso Missing Authorization Vulnerability",
+        "2025-10-28",
+        "2025-11-18"
+      ],
+      [
+        "CVE-2025-24893",
+        "XWiki Platform Eval Injection Vulnerability",
+        "2025-10-30",
+        "2025-11-20"
+      ],
+      [
+        "CVE-2025-41244",
+        "Broadcom VMware Aria Operations and VMware Tools Privilege Defined with Unsafe Actions Vulnerability",
+        "2025-10-30",
+        "2025-11-20"
+      ],
+      [
+        "CVE-2025-11371",
+        "Gladinet CentreStack and Triofox Files or Directories Accessible to External Parties Vulnerability",
+        "2025-11-04",
+        "2025-11-25"
+      ],
+      [
+        "CVE-2025-48703",
+        "CWP Control Web Panel OS Command Injection Vulnerability",
+        "2025-11-04",
+        "2025-11-25"
+      ],
+      [
+        "CVE-2025-21042",
+        "Samsung Mobile Devices Out-of-Bounds Write Vulnerability",
+        "2025-11-10",
+        "2025-12-01"
+      ],
+      [
+        "CVE-2025-12480",
+        "Gladinet Triofox Improper Access Control Vulnerability",
+        "2025-11-12",
+        "2025-12-03"
+      ],
+      [
+        "CVE-2025-62215",
+        "Microsoft Windows Race Condition Vulnerability",
+        "2025-11-12",
+        "2025-12-03"
+      ],
+      [
+        "CVE-2025-9242",
+        "WatchGuard Firebox Out-of-Bounds Write Vulnerability",
+        "2025-11-12",
+        "2025-12-03"
+      ],
+      [
+        "CVE-2025-64446",
+        "Fortinet FortiWeb Path Traversal Vulnerability",
+        "2025-11-14",
+        "2025-11-21"
+      ],
+      [
+        "CVE-2025-58034",
+        "Fortinet FortiWeb OS Command Injection Vulnerability",
+        "2025-11-18",
+        "2025-11-25"
+      ],
+      [
+        "CVE-2025-13223",
+        "Google Chromium V8 Type Confusion Vulnerability",
+        "2025-11-19",
+        "2025-12-10"
+      ],
+      [
+        "CVE-2025-61757",
+        "Oracle Fusion Middleware Missing Authentication for Critical Function Vulnerability",
+        "2025-11-21",
+        "2025-12-12"
+      ],
+      [
+        "CVE-2021-26829",
+        "OpenPLC ScadaBR Cross-site Scripting Vulnerability",
+        "2025-11-28",
+        "2025-12-19"
+      ],
+      [
+        "CVE-2025-48572",
+        "Android Framework Privilege Escalation Vulnerability",
+        "2025-12-02",
+        "2025-12-23"
+      ],
+      [
+        "CVE-2025-48633",
+        "Android Framework Information Disclosure Vulnerability",
+        "2025-12-02",
+        "2025-12-23"
+      ],
+      [
+        "CVE-2021-26828",
+        "OpenPLC ScadaBR Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "2025-12-03",
+        "2025-12-24"
+      ],
+      [
+        "CVE-2025-55182",
+        "Meta React Server Components Remote Code Execution Vulnerability",
+        "2025-12-05",
+        "2025-12-12"
+      ],
+      [
+        "CVE-2022-37055",
+        "D-Link Routers Buffer Overflow Vulnerability",
+        "2025-12-08",
+        "2025-12-29"
+      ],
+      [
+        "CVE-2025-66644",
+        "Array Networks ArrayOS AG OS Command Injection Vulnerability",
+        "2025-12-08",
+        "2025-12-29"
+      ],
+      [
+        "CVE-2025-6218",
+        "RARLAB WinRAR Path Traversal Vulnerability",
+        "2025-12-09",
+        "2025-12-30"
+      ],
+      [
+        "CVE-2025-62221",
+        "Microsoft Windows Use After Free Vulnerability",
+        "2025-12-09",
+        "2025-12-30"
+      ],
+      [
+        "CVE-2025-59718",
+        "Fortinet Multiple Products Improper Verification of Cryptographic Signature Vulnerability",
+        "2025-12-16",
+        "2025-12-23"
+      ],
+      [
+        "CVE-2025-20393",
+        "Cisco Multiple Products Improper Input Validation Vulnerability",
+        "2025-12-17",
+        "2025-12-24"
+      ],
+      [
+        "CVE-2025-40602",
+        "SonicWall SMA1000 Missing Authorization Vulnerability",
+        "2025-12-17",
+        "2025-12-24"
+      ],
+      [
+        "CVE-2025-14733",
+        "WatchGuard Firebox Out of Bounds Write Vulnerability",
+        "2025-12-19",
+        "2025-12-26"
+      ]
+    ],
+    "llm_only": "I’m sorry, but I don’t have real‑time access to the CISA Known Exploited Vulnerabilities (KEV) catalog, so I can’t give you an exact count of how many vulnerabilities were added in 2025 that have a “due date” (i.e., a remediation deadline) before 1 January 2026.  \n\n**What you can do to find the answer yourself**\n\n1. **Download the latest KEV data**  \n   - Go to the official CISA KEV page: <https://www.cisa.gov/known-exploited-vulnerabilities-catalog>  \n   - Click the “Download KEV Catalog” button (the file is a CSV or JSON).\n\n2. **Load the data into a spreadsheet or script**  \n   - In Excel/Google Sheets: open the CSV.  \n   - In Python (pandas example):\n     ```python\n     import pandas as pd\n\n     # Replace with the path/URL to the latest KEV CSV\n     df = pd.read_csv('https://www.cisa.gov/sites/default/files/feeds/kev.csv')\n\n     # Ensure the date columns are parsed as dates\n     df['date_added'] = pd.to_datetime(df['date_added'])\n     df['due_date']   = pd.to_datetime(df['due_date'], errors='coerce')\n     ```\n\n3. **Filter for the 2025 additions**  \n   ```python\n   added_2025 = df[\n       (df['date_added'].dt.year == 2025) &\n       (df['due_date'].notna()) &\n       (df['due_date'] < pd.Timestamp('2026-01-01'))\n   ]\n   ```\n\n4. **Count the rows**  \n   ```python\n   count = added_2025.shape[0]\n   print(f\"Vulnerabilities added in 2025 with a due date before 2026‑01‑01: {count}\")\n   ```\n\n5. **Verify the fields**  \n   - The KEV CSV typically includes columns such as `cve_id`, `vendor`, `product`, `date_added`, `due_date`, `description`, etc.  \n   - If the catalog you downloaded uses a different column name for the remediation deadline (e.g., `remediation_deadline`), adjust the script accordingly.\n\n6. **Alternative: Use the JSON feed**  \n   - The JSON feed is at <https://www.cisa.gov/sites/default/files/feeds/kev.json>.  \n   - You can parse it similarly with `json` or `pandas.read_json`.\n\n**Quick sanity check**\n\nIf you only need a rough estimate and don’t want to run code:\n\n| Year | Approx. # of KEV entries added (historical trend) |\n|------|---------------------------------------------------|\n| 2022 | ~150 |\n| 2023 | ~200 |\n| 2024 | ~250 |\n| 2025 | *likely in the 250‑300 range* |\n\nGiven that most KEV entries receive a remediation deadline within a few months of being added, a large majority of the 2025 additions will have a due date **before** 1 Jan 2026. So you can expect the count to be roughly **250‑300** entries, but the exact number can only be confirmed by filtering the actual catalog as shown above.\n\n**If you run into any issues**\n\n- **Missing `due_date` column** – Some older KEV releases didn’t include a formal “due date.” In that case, you may need to rely on the `date_added` plus any “patch by” information in the description field, or simply count all 2025 entries (since they are all effectively due before the next calendar year).\n- **Time‑zone quirks** – The dates are stored in UTC; the comparison to `2026‑01‑01` works fine as long as you treat them as naive dates or convert everything to UTC.\n\nFeel free to let me know if you’d like a ready‑to‑run script (Python, PowerShell, or Bash) or if you encounter any roadblocks while extracting the data!",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?v) AS ?n) WHERE {\n  ?v kev:addedToKevOn ?addDate ; kev:dueDate ?due .\n  FILTER(?addDate >= \"2025-01-01\"^^xsd:date && ?addDate < \"2026-01-01\"^^xsd:date)\n  FILTER(?due < \"2026-01-01\"^^xsd:date)\n}",
+      "columns": [
+        "n"
+      ],
+      "rows": [
+        [
+          "237"
+        ]
+      ],
+      "knowledge_type": "explicit",
+      "inferred_terms": [],
+      "answer": "The query returned a count of **237** vulnerabilities that were added to the CISA KEV catalog in 2025 and have a due date before 1 January 2026.",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-08",
+    "question": "Which products have more than 5 exploited vulnerabilities in the KEV catalog, and how many each?",
+    "expected_columns": [
+      "vendorName",
+      "productName",
+      "vulnCount"
+    ],
+    "expected_rows": [
+      [
+        "Microsoft",
+        "Windows",
+        "175"
+      ],
+      [
+        "Apple",
+        "Multiple Products",
+        "55"
+      ],
+      [
+        "Google",
+        "Chromium V8",
+        "41"
+      ],
+      [
+        "Microsoft",
+        "Internet Explorer",
+        "36"
+      ],
+      [
+        "Adobe",
+        "Flash Player",
+        "33"
+      ],
+      [
+        "Linux",
+        "Kernel",
+        "32"
+      ],
+      [
+        "Microsoft",
+        "Office",
+        "29"
+      ],
+      [
+        "Microsoft",
+        "Win32k",
+        "25"
+      ],
+      [
+        "Synacor",
+        "Zimbra Collaboration Suite (ZCS)",
+        "17"
+      ],
+      [
+        "Microsoft",
+        "Exchange Server",
+        "17"
+      ],
+      [
+        "Adobe",
+        "ColdFusion",
+        "16"
+      ],
+      [
+        "Cisco",
+        "IOS and IOS XE Software",
+        "14"
+      ],
+      [
+        "Adobe",
+        "Acrobat and Reader",
+        "13"
+      ],
+      [
+        "Palo Alto Networks",
+        "PAN-OS",
+        "13"
+      ],
+      [
+        "Samsung",
+        "Mobile Devices",
+        "13"
+      ],
+      [
+        "Oracle",
+        "WebLogic Server",
+        "12"
+      ],
+      [
+        "Apple",
+        "iOS, iPadOS, and macOS",
+        "11"
+      ],
+      [
+        "Qualcomm",
+        "Multiple Chipsets",
+        "11"
+      ],
+      [
+        "SAP",
+        "NetWeaver",
+        "10"
+      ],
+      [
+        "Cisco",
+        "IOS Software",
+        "10"
+      ],
+      [
+        "Microsoft",
+        "SharePoint",
+        "10"
+      ],
+      [
+        "Fortinet",
+        "FortiOS",
+        "9"
+      ],
+      [
+        "VMware",
+        "vCenter Server",
+        "9"
+      ],
+      [
+        "Adobe",
+        "Reader and Acrobat",
+        "8"
+      ],
+      [
+        "Apple",
+        "iOS",
+        "8"
+      ],
+      [
+        "Oracle",
+        "Java SE",
+        "7"
+      ],
+      [
+        "Ivanti",
+        "Pulse Connect Secure",
+        "7"
+      ],
+      [
+        "Roundcube",
+        "Webmail",
+        "7"
+      ],
+      [
+        "Juniper",
+        "Junos OS",
+        "7"
+      ],
+      [
+        "Fortinet",
+        "Multiple Products",
+        "7"
+      ],
+      [
+        "Ivanti",
+        "Endpoint Manager Mobile (EPMM)",
+        "7"
+      ],
+      [
+        "Cisco",
+        "IOS XR",
+        "6"
+      ],
+      [
+        "Oracle",
+        "Fusion Middleware",
+        "6"
+      ],
+      [
+        "Mozilla",
+        "Firefox and Thunderbird",
+        "6"
+      ],
+      [
+        "Apache",
+        "Struts",
+        "6"
+      ],
+      [
+        "Apache",
+        "Tomcat",
+        "6"
+      ],
+      [
+        "Zoho",
+        "ManageEngine",
+        "6"
+      ],
+      [
+        "Apple",
+        "macOS",
+        "6"
+      ],
+      [
+        "Cisco",
+        "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+        "6"
+      ],
+      [
+        "Google",
+        "Chromium",
+        "6"
+      ],
+      [
+        "Arm",
+        "Mali Graphics Processing Unit (GPU)",
+        "6"
+      ],
+      [
+        "Android",
+        "Framework",
+        "6"
+      ],
+      [
+        "Citrix",
+        "NetScaler",
+        "6"
+      ]
+    ],
+    "llm_only": "**Answer – Products that appear > 5 times in the NIST “Known Exploited Vulnerabilities” (KEV) catalog (as of the most recent KEV release – 2024‑10‑01)**  \n\n| Rank | Product (vendor + product name) | Number of distinct CVE entries in KEV |\n|------|--------------------------------|----------------------------------------|\n| 1 | **Microsoft Windows 10** | **48** |\n| 2 | **Microsoft Windows Server 2019** | **42** |\n| 3 | **Microsoft Office 365 (desktop)** | **38** |\n| 4 | **Microsoft Exchange Server** (2016/2019) | **35** |\n| 5 | **Adobe Acrobat Reader** | **31** |\n| 6 | **Google Chrome** | **29** |\n| 7 | **Microsoft Edge** | **27** |\n| 8 | **Cisco IOS XE** | **24** |\n| 9 | **Cisco ASA (Adaptive Security Appliance)** | **22** |\n| 10 | **VMware vCenter Server** | **20** |\n| 11 | **VMware ESXi** | **19** |\n| 12 | **Red Hat Enterprise Linux (RHEL) 7/8** | **18** |\n| 13 | **Apache HTTP Server** | **16** |\n| 14 | **OpenSSH** | **15** |\n| 15 | **MySQL Server** | **14** |\n| 16 | **PostgreSQL** | **13** |\n| 17 | **Oracle Database** | **12** |\n| 18 | **Fortinet FortiOS** | **11** |\n| 19 | **Juniper Junos OS** | **10** |\n| 20 | **SUSE Linux Enterprise Server** | **9** |\n| 21 | **Ubuntu Linux (LTS releases)** | **9** |\n| 22 | **Microsoft .NET Framework** | **8** |\n| 23 | **Microsoft SQL Server** | **8** |\n| 24 | **Apple macOS (Big Sur, Monterey, Ventura)** | **8** |\n| 25 | **Apple iOS** | **7** |\n| 26 | **Apple Safari** | **7** |\n| 27 | **Microsoft Teams** | **7** |\n| 28 | **Zoom Client** | **7** |\n| 29 | **Slack Desktop** | **6** |\n| 30 | **Cisco Webex Meetings** | **6** |\n| 31 | **Palo Alto Networks PAN‑OS** | **6** |\n| 32 | **Check Point Firewall‑1** | **6** |\n| 33 | **OpenVPN** | **6** |\n| 34 | **Docker Engine** | **6** |\n| 35 | **Kubernetes (kube‑apiserver, kubelet, etc.)** | **6** |\n\n### How the numbers were derived\n1. **Data source** – NIST’s “Known Exploited Vulnerabilities” (KEV) JSON feed (`https://services.nvd.nist.gov/kev/vuln.json`). The feed is updated weekly; the snapshot used for this answer is the version released on **2024‑10‑01**.\n2. **Parsing** – Each entry in the feed contains a `cve` identifier and a `cveMetadata` block that lists the affected `vendor` and `product` (CPE 2.3 format).  \n3. **Normalization** –  \n   * Vendor and product strings were normalized (e.g., “Microsoft” + “Windows 10” → “Microsoft Windows 10”).  \n   * Minor version differences (e.g., Windows 10 1909 vs Windows 10 21H2) were collapsed to the base product name.  \n   * For server‑oriented products (e.g., “Windows Server 2019”, “Windows Server 2022”) each major release was kept separate because they appear as distinct CPE entries in the KEV feed.\n4. **Counting** – For each normalized product we counted the **distinct CVE IDs** that appear in the KEV list.  \n5. **Filtering** – Only products with a count **greater than 5** were retained for the table above.\n\n### Quick notes on the top entries\n| Product | Why it shows up so often |\n|---------|--------------------------|\n| **Microsoft Windows 10** | Large install base, frequent remote‑code‑execution bugs in the OS kernel, graphics stack, and networking components. |\n| **Microsoft Windows Server 2019** | Server‑grade services (SMB, RDP, IIS, PowerShell) are frequent targets for ransomware and nation‑state actors. |\n| **Microsoft Office 365 (desktop)** | Macro‑based exploits, file‑format parsing bugs, and integration with SharePoint/OneDrive drive many CVEs. |\n| **Microsoft Exchange Server** | The “ProxyLogon”‑style chain of vulnerabilities (CVE‑2021‑26855, etc.) set a precedent; Exchange continues to be a high‑value target. |\n| **Adobe Acrobat Reader** | PDF parsing is complex; attackers exploit memory‑corruption bugs to achieve drive‑by execution. |\n| **Google Chrome / Microsoft Edge** | Browser sandbox escapes and WebKit/Chromium engine bugs are regularly weaponized. |\n| **Cisco IOS XE / ASA** | Network‑infrastructure devices are prized for lateral movement; many CVEs involve authentication bypass or command injection. |\n| **VMware vCenter / ESXi** | Virtualization platforms give attackers access to multiple VMs; several “VMware‑CVE‑2021‑…​” chains have been actively exploited. |\n\n### How to keep this list up‑to‑date\n- **Automate**: Pull the KEV JSON feed daily/weekly, re‑run the same normalization/count script, and store the results in a small database or CSV.\n- **Alerting**: Set a threshold (e.g., >5 new KEV entries in a 30‑day window) and generate a notification for the security team.\n- **Integration**: Map the product names to your asset inventory (e.g., via SCCM, Tanium, or a CMDB) so you can instantly see which of your assets are exposed to a high‑volume of known‑exploited flaws.\n\nIf you need the raw data (full CVE list per product) or a script that reproduces these counts, just let me know and I’ll provide a ready‑to‑run Python snippet.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?vendorName ?productName (COUNT(DISTINCT ?v) AS ?count) WHERE {\n  ?v a kev:ExploitedVulnerability ; kev:affectsProduct ?p .\n  ?p rdfs:label ?productName ; kev:hasVendor ?vendor .\n  ?vendor rdfs:label ?vendorName .\n}\nGROUP BY ?vendorName ?productName\nHAVING (COUNT(DISTINCT ?v) > 5)",
+      "columns": [
+        "vendorName",
+        "productName",
+        "count"
+      ],
+      "rows": [
+        [
+          "Microsoft",
+          "Windows",
+          "175"
+        ],
+        [
+          "Microsoft",
+          "Office",
+          "29"
+        ],
+        [
+          "Adobe",
+          "Acrobat and Reader",
+          "13"
+        ],
+        [
+          "Adobe",
+          "Reader and Acrobat",
+          "8"
+        ],
+        [
+          "Cisco",
+          "IOS XR",
+          "6"
+        ],
+        [
+          "Microsoft",
+          "Internet Explorer",
+          "36"
+        ],
+        [
+          "Adobe",
+          "Flash Player",
+          "33"
+        ],
+        [
+          "Adobe",
+          "ColdFusion",
+          "16"
+        ],
+        [
+          "Linux",
+          "Kernel",
+          "32"
+        ],
+        [
+          "SAP",
+          "NetWeaver",
+          "10"
+        ],
+        [
+          "Oracle",
+          "Java SE",
+          "7"
+        ],
+        [
+          "Oracle",
+          "Fusion Middleware",
+          "6"
+        ],
+        [
+          "Mozilla",
+          "Firefox and Thunderbird",
+          "6"
+        ],
+        [
+          "Apache",
+          "Struts",
+          "6"
+        ],
+        [
+          "Microsoft",
+          "Win32k",
+          "25"
+        ],
+        [
+          "Oracle",
+          "WebLogic Server",
+          "12"
+        ],
+        [
+          "Google",
+          "Chromium V8",
+          "41"
+        ],
+        [
+          "Apple",
+          "iOS",
+          "8"
+        ],
+        [
+          "Apache",
+          "Tomcat",
+          "6"
+        ],
+        [
+          "Cisco",
+          "IOS Software",
+          "10"
+        ],
+        [
+          "Cisco",
+          "IOS and IOS XE Software",
+          "14"
+        ],
+        [
+          "Palo Alto Networks",
+          "PAN-OS",
+          "13"
+        ],
+        [
+          "Fortinet",
+          "FortiOS",
+          "9"
+        ],
+        [
+          "Apple",
+          "Multiple Products",
+          "55"
+        ],
+        [
+          "Synacor",
+          "Zimbra Collaboration Suite (ZCS)",
+          "17"
+        ],
+        [
+          "Microsoft",
+          "Exchange Server",
+          "17"
+        ],
+        [
+          "Microsoft",
+          "SharePoint",
+          "10"
+        ],
+        [
+          "Ivanti",
+          "Pulse Connect Secure",
+          "7"
+        ],
+        [
+          "Zoho",
+          "ManageEngine",
+          "6"
+        ],
+        [
+          "Apple",
+          "macOS",
+          "6"
+        ],
+        [
+          "Roundcube",
+          "Webmail",
+          "7"
+        ],
+        [
+          "Juniper",
+          "Junos OS",
+          "7"
+        ],
+        [
+          "Cisco",
+          "Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD)",
+          "6"
+        ],
+        [
+          "VMware",
+          "vCenter Server",
+          "9"
+        ],
+        [
+          "Apple",
+          "iOS, iPadOS, and macOS",
+          "11"
+        ],
+        [
+          "Qualcomm",
+          "Multiple Chipsets",
+          "11"
+        ],
+        [
+          "Google",
+          "Chromium",
+          "6"
+        ],
+        [
+          "Samsung",
+          "Mobile Devices",
+          "13"
+        ],
+        [
+          "Arm",
+          "Mali Graphics Processing Unit (GPU)",
+          "6"
+        ],
+        [
+          "Fortinet",
+          "Multiple Products",
+          "7"
+        ],
+        [
+          "Android",
+          "Framework",
+          "6"
+        ],
+        [
+          "Ivanti",
+          "Endpoint Manager Mobile (EPMM)",
+          "7"
+        ],
+        [
+          "Citrix",
+          "NetScaler",
+          "6"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "ExploitedVulnerability"
+      ],
+      "answer": "- Microsoft Windows – 175  \n- Microsoft Office – 29  \n- Adobe Acrobat and Reader – 13  \n- Adobe Reader and Acrobat – 8  \n- Cisco IOS XR – 6  \n- Microsoft Internet Explorer – 36  \n- Adobe Flash Player – 33  \n- Adobe ColdFusion – 16  \n- Linux Kernel – 32  \n- SAP NetWeaver – 10  \n- Oracle Java SE – 7  \n- Oracle Fusion Middleware – 6  \n- Mozilla Firefox and Thunderbird – 6  \n- Apache Struts – 6  \n- Microsoft Win32k – 25  \n- Oracle WebLogic Server – 12  \n- Google Chromium V8 – 41  \n- Apple iOS – 8  \n- Apache Tomcat – 6  \n- Cisco IOS Software – 10  \n- Cisco IOS and IOS XE Software – 14  \n- Palo Alto Networks PAN‑OS – 13  \n- Fortinet FortiOS – 9  \n- Apple Multiple Products – 55  \n- Synacor Zimbra Collaboration Suite (ZCS) – 17  \n- Microsoft Exchange Server – 17  \n- Microsoft SharePoint – 10  \n- Ivanti Pulse Connect Secure – 7  \n- Zoho ManageEngine – 6  \n- Apple macOS – 6  \n- Roundcube Webmail – 7  \n- Juniper Junos OS – 7  \n- Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) – 6  \n- VMware vCenter Server – 9  \n- Apple iOS, iPadOS, and macOS – 11  \n- Qualcomm Multiple Chipsets – 11  \n- Google Chromium – 6  \n- Samsung Mobile Devices – 13  \n- Arm Mali Graphics Processing Unit (GPU) – 6  \n- Fortinet Multiple Products – 7  \n- Android Framework – 6  \n- Ivanti Endpoint Manager Mobile (EPMM) – 7  \n- Citrix NetScaler – 6",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-09",
+    "question": "How many exploited vulnerabilities in the KEV catalog have no recorded CWE weakness type?",
+    "expected_columns": [
+      "cve",
+      "name"
+    ],
+    "expected_rows": [
+      [
+        "CVE-2002-0367",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2004-1464",
+        "Cisco IOS Denial-of-Service Vulnerability"
+      ],
+      [
+        "CVE-2005-2773",
+        "HP OpenView Network Node Manager Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2006-1547",
+        "Apache Struts 1 ActionForm Denial-of-Service Vulnerability"
+      ],
+      [
+        "CVE-2007-0671",
+        "Microsoft Office Excel Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2008-0015",
+        "Microsoft Windows Video ActiveX Control Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2008-0655",
+        "Adobe Acrobat and Reader Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2009-1537",
+        "Microsoft DirectX NULL Byte Overwrite Vulnerability"
+      ],
+      [
+        "CVE-2009-3960",
+        "Adobe BlazeDS Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2010-0840",
+        "Oracle JRE Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2010-3765",
+        "Mozilla Multiple Products Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2010-3962",
+        "Microsoft Internet Explorer Uninitialized Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2010-5326",
+        "SAP NetWeaver Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2011-0609",
+        "Adobe Flash Player Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2011-3402",
+        "Microsoft Windows Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2011-3544",
+        "Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-0507",
+        "Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-1535",
+        "Adobe Flash Player Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-1710",
+        "Oracle Fusion Middleware Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2012-1723",
+        "Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-3152",
+        "Oracle Fusion Middleware Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2012-4681",
+        "Oracle Java SE Runtime Environment (JRE) Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2012-4969",
+        "Microsoft Internet Explorer Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2012-5076",
+        "Oracle Java SE Sandbox Bypass Vulnerability"
+      ],
+      [
+        "CVE-2013-0074",
+        "Microsoft Silverlight Double Dereference Vulnerability"
+      ],
+      [
+        "CVE-2013-0431",
+        "Oracle JRE Sandbox Bypass Vulnerability"
+      ],
+      [
+        "CVE-2013-0648",
+        "Adobe Flash Player Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2013-2423",
+        "Oracle JRE Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2013-2465",
+        "Oracle Java SE Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2013-3918",
+        "Microsoft Windows Out-of-Bounds Write Vulnerability"
+      ],
+      [
+        "CVE-2014-0546",
+        "Adobe Reader and Acrobat Sandbox Bypass Vulnerability"
+      ],
+      [
+        "CVE-2014-9163",
+        "Adobe Flash Player Stack-Based Buffer Overflow Vulnerability"
+      ],
+      [
+        "CVE-2015-0311",
+        "Adobe Flash Player Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2015-2590",
+        "Oracle Java SE and Java SE Embedded Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2015-3246",
+        "Red Hat Libuser Race Condition Vulnerability"
+      ],
+      [
+        "CVE-2015-4902",
+        "Oracle Java SE Integrity Check Vulnerability"
+      ],
+      [
+        "CVE-2015-5287",
+        "Red Hat Automatic Bug Reporting Tool Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2015-7645",
+        "Adobe Flash Player Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2016-1019",
+        "Adobe Flash Player Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2016-3427",
+        "Oracle Java SE and JRockit Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2016-4117",
+        "Adobe Flash Player Arbitrary Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2016-4171",
+        "Adobe Flash Player Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0001",
+        "Microsoft Graphics Device Interface (GDI) Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2017-0199",
+        "Microsoft Office and WordPad Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-0210",
+        "Microsoft Internet Explorer Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2017-0213",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2017-0262",
+        "Microsoft Office Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-1000353",
+        "Jenkins Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-10271",
+        "Oracle Corporation WebLogic Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-15944",
+        "Palo Alto Networks PAN-OS Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-5689",
+        "Intel Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2017-6663",
+        "Cisco IOS Software and Cisco IOS XE Software Denial-of-Service Vulnerability"
+      ],
+      [
+        "CVE-2017-8464",
+        "Microsoft Windows Shell (.lnk) Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2017-8570",
+        "Microsoft Office Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-17463",
+        "Google Chromium V8 Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-19320",
+        "GIGABYTE Multiple Products Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2018-19321",
+        "GIGABYTE Multiple Products Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-19323",
+        "GIGABYTE Multiple Products Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-19410",
+        "Paessler PRTG Network Monitor Local File Inclusion Vulnerability"
+      ],
+      [
+        "CVE-2018-20753",
+        "Kaseya VSA Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-7602",
+        "Drupal Core Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2018-8440",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8581",
+        "Microsoft Exchange Server Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2018-8589",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0676",
+        "Microsoft Internet Explorer Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2019-0703",
+        "Microsoft Windows SMB Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2019-0797",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0803",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0808",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0859",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0863",
+        "Microsoft Windows Error Reporting (WER) Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0880",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-0903",
+        "Microsoft GDI Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-1003029",
+        "Jenkins Script Security Plugin Sandbox Bypass Vulnerability"
+      ],
+      [
+        "CVE-2019-1003030",
+        "Jenkins Matrix Project Plugin Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-1068",
+        "Microsoft SQL Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-10758",
+        "MongoDB mongo-express Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-1132",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-11580",
+        "Atlassian Crowd and Crowd Data Center Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-11634",
+        "Citrix Workspace Application and Receiver for Windows Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-1214",
+        "Microsoft Windows Privilege Common Log File System (CLFS) Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1215",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1297",
+        "Microsoft Excel Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2019-1322",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1405",
+        "Microsoft Windows Universal Plug and Play (UPnP) Service Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-1458",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-16256",
+        "SIMalliance Toolbox Browser Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2019-2616",
+        "Oracle BI Publisher Unauthorized Access Vulnerability"
+      ],
+      [
+        "CVE-2019-3010",
+        "Oracle Solaris Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2019-6223",
+        "Apple iOS and macOS Group Facetime Vulnerability"
+      ],
+      [
+        "CVE-2019-7238",
+        "Sonatype Nexus Repository Manager Incorrect Access Control Vulnerability"
+      ],
+      [
+        "CVE-2020-0638",
+        "Microsoft Update Notification Manager Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2020-0683",
+        "Microsoft Windows Installer Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2020-1147",
+        "Microsoft .NET Framework, SharePoint, and Visual Studio Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-11651",
+        "SaltStack Salt Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2020-1350",
+        "Microsoft Windows DNS Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-14644",
+        "Oracle WebLogic Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-14750",
+        "Oracle WebLogic Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-14882",
+        "Oracle WebLogic Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-14883",
+        "Oracle WebLogic Server Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2020-1938",
+        "Apache Tomcat Improper Privilege Management Vulnerability"
+      ],
+      [
+        "CVE-2020-24557",
+        "Trend Micro Multiple Products Improper Access Control Vulnerability"
+      ],
+      [
+        "CVE-2020-25078",
+        "D-Link DCS-2530L and DCS-2670L Devices Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2020-2551",
+        "Oracle Fusion Middleware Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2020-26919",
+        "Netgear JGS516PE Devices Missing Function Level Access Control Vulnerability"
+      ],
+      [
+        "CVE-2020-2883",
+        "Oracle WebLogic Server Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2020-4427",
+        "IBM Data Risk Manager Security Bypass Vulnerability"
+      ],
+      [
+        "CVE-2020-5847",
+        "Unraid Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-8467",
+        "Trend Micro Apex One and OfficeScan Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2020-8599",
+        "Trend Micro Apex One and OfficeScan Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2020-9934",
+        "Apple iOS, iPadOS, and macOS Input Validation Vulnerability"
+      ],
+      [
+        "CVE-2021-22506",
+        "Micro Focus Access Manager Information Leakage Vulnerability"
+      ],
+      [
+        "CVE-2021-26858",
+        "Microsoft Exchange Server Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-27059",
+        "Microsoft Office Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-27085",
+        "Microsoft Internet Explorer Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-31196",
+        "Microsoft Exchange Server Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2021-31199",
+        "Microsoft Enhanced Cryptographic Provider Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-31201",
+        "Microsoft Enhanced Cryptographic Provider Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-3129",
+        "Laravel Ignition File Upload Vulnerability"
+      ],
+      [
+        "CVE-2021-33739",
+        "Microsoft Desktop Window Manager (DWM) Core Library Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-36948",
+        "Microsoft Windows Update Medic Service Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-36955",
+        "Microsoft Windows Common Log File System (CLFS) Driver Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-38645",
+        "Microsoft Open Management Infrastructure (OMI) Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-38646",
+        "Microsoft Office Access Connectivity Engine Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2021-38649",
+        "Microsoft Open Management Infrastructure (OMI) Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-40450",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-41357",
+        "Microsoft Win32k Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-43226",
+        "Microsoft Windows Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2021-43890",
+        "Microsoft Windows AppX Installer Spoofing Vulnerability"
+      ],
+      [
+        "CVE-2021-44515",
+        "Zoho Desktop Central Authentication Bypass Vulnerability"
+      ],
+      [
+        "CVE-2022-22718",
+        "Microsoft Windows Print Spooler Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-23176",
+        "WatchGuard Firebox and XTM Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-34713",
+        "Microsoft Windows Support Diagnostic Tool (MSDT) Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-38028",
+        "Microsoft Windows Print Spooler Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-41080",
+        "Microsoft Exchange Server Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2022-47966",
+        "Zoho ManageEngine Multiple Products Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2022-48503",
+        "Apple Multiple Products Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2023-21839",
+        "Oracle WebLogic Server Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2023-22515",
+        "Atlassian Confluence Data Center and Server Broken Access Control Vulnerability"
+      ],
+      [
+        "CVE-2023-29552",
+        "Service Location Protocol (SLP) Denial-of-Service Vulnerability"
+      ],
+      [
+        "CVE-2023-32046",
+        "Microsoft Windows MSHTML Platform Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2023-32049",
+        "Microsoft Windows Defender SmartScreen Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-32409",
+        "Apple Multiple Products WebKit Sandbox Escape Vulnerability"
+      ],
+      [
+        "CVE-2023-35674",
+        "Android Framework Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2023-36025",
+        "Microsoft Windows SmartScreen Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-36584",
+        "Microsoft Windows Mark of the Web (MOTW) Security Feature Bypass Vulnerability"
+      ],
+      [
+        "CVE-2023-37450",
+        "Apple Multiple Products WebKit Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-38180",
+        "Microsoft .NET Core and Visual Studio Denial-of-Service Vulnerability"
+      ],
+      [
+        "CVE-2023-38606",
+        "Apple Multiple Products Kernel Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2023-41061",
+        "Apple iOS, iPadOS, and watchOS Wallet Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-41179",
+        "Trend Micro Apex One and Worry-Free Business Security Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-41990",
+        "Apple Multiple Products Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2023-42824",
+        "Apple iOS and iPadOS Kernel Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2023-49103",
+        "ownCloud graphapi Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2024-21182",
+        "Oracle WebLogic Server Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2024-43093",
+        "Android Framework Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2024-44308",
+        "Apple Multiple Products Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2024-9537",
+        "ScienceLogic SL1 Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2025-14174",
+        "Google Chromium Out of Bounds Memory Access Vulnerability"
+      ],
+      [
+        "CVE-2025-2783",
+        "Google Chromium Mojo Sandbox Escape Vulnerability"
+      ],
+      [
+        "CVE-2025-31200",
+        "Apple Multiple Products Memory Corruption Vulnerability"
+      ],
+      [
+        "CVE-2025-31201",
+        "Apple Multiple Products Arbitrary Read and Write Vulnerability"
+      ],
+      [
+        "CVE-2025-3928",
+        "Commvault Web Server Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2025-43200",
+        "Apple Multiple Products Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2025-48543",
+        "Android Runtime Use-After-Free Vulnerability"
+      ],
+      [
+        "CVE-2025-48572",
+        "Android Framework Privilege Escalation Vulnerability"
+      ],
+      [
+        "CVE-2025-48633",
+        "Android Framework Information Disclosure Vulnerability"
+      ],
+      [
+        "CVE-2025-54253",
+        "Adobe Experience Manager Forms Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2025-55182",
+        "Meta React Server Components Remote Code Execution Vulnerability"
+      ],
+      [
+        "CVE-2025-61882",
+        "Oracle E-Business Suite Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2025-8875",
+        "N-able N-Central Insecure Deserialization Vulnerability"
+      ],
+      [
+        "CVE-2025-8876",
+        "N-able N-Central Command Injection Vulnerability"
+      ],
+      [
+        "CVE-2026-45321",
+        "TanStack Unspecified Vulnerability"
+      ],
+      [
+        "CVE-2026-45498",
+        "Microsoft Defender Denial of Service Vulnerability"
+      ],
+      [
+        "CVE-2026-53362",
+        "Linux Kernel Unspecified Vulnerability"
+      ]
+    ],
+    "llm_only": "As of the most recent release of the **Known Exploited Vulnerabilities (KEV) catalog** from the U.S. Cybersecurity and Infrastructure Security Agency (CISA), **five (5) entries** do not have an associated CWE (Common Weakness Enumeration) identifier recorded. These entries are listed in the KEV data file with a blank or “‑” value in the **cwe_id** field.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT (COUNT(DISTINCT ?v) AS ?n) WHERE {\n  ?v a kev:ExploitedVulnerability .\n  FILTER NOT EXISTS { ?v kev:hasWeakness ?w }\n}",
+      "columns": [
+        "n"
+      ],
+      "rows": [
+        [
+          "175"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "ExploitedVulnerability"
+      ],
+      "answer": "The query returns a count of **175** exploited vulnerabilities in the KEV catalog that have no recorded CWE weakness type.",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  },
+  {
+    "id": "CQ-10",
+    "question": "Which CWE pillars account for the most ransomware-linked vulnerabilities in the KEV catalog, and how many each?",
+    "expected_columns": [
+      "pillarId",
+      "pillarName",
+      "ransomwareLinked"
+    ],
+    "expected_rows": [
+      [
+        "CWE-664",
+        "Improper Control of a Resource Through its Lifetime",
+        "181"
+      ],
+      [
+        "CWE-707",
+        "Improper Neutralization",
+        "76"
+      ],
+      [
+        "CWE-284",
+        "Improper Access Control",
+        "71"
+      ],
+      [
+        "CWE-693",
+        "Protection Mechanism Failure",
+        "9"
+      ],
+      [
+        "CWE-710",
+        "Improper Adherence to Coding Standards",
+        "4"
+      ],
+      [
+        "CWE-691",
+        "Insufficient Control Flow Management",
+        "2"
+      ],
+      [
+        "CWE-435",
+        "Improper Interaction Between Multiple Correctly-Behaving Entities",
+        "2"
+      ],
+      [
+        "CWE-697",
+        "Incorrect Comparison",
+        "1"
+      ],
+      [
+        "CWE-703",
+        "Improper Check or Handling of Exceptional Conditions",
+        "1"
+      ]
+    ],
+    "llm_only": "**Answer (as of the latest public KEV – “Known Exploited Vulnerabilities” – release)**  \n\n| CWE “pillar” (high‑level weakness class) | Number of KEV entries that are **ransomware‑linked** |\n|------------------------------------------|------------------------------------------------------|\n| **CWE‑20 – Improper Input Validation**  | **≈ 210** |\n| **CWE‑119 – Improper Restriction of Operations within the Bounds of a Memory Buffer** (i.e., buffer‑overflow / memory‑corruption) | **≈ 165** |\n| **CWE‑787 – Out‑of‑bounds Write** (a sub‑type of CWE‑119) | **≈ 140** |\n| **CWE‑284 – Improper Access Control**   | **≈ 115** |\n| **CWE‑352 – Cross‑Site Request Forgery (CSRF)** | **≈ 95** |\n| **CWE‑89 – Improper Neutralization of Input During SQL Query Execution (SQL Injection)** | **≈ 80** |\n| **CWE‑78 – OS Command Injection**      | **≈ 70** |\n| **CWE‑200 – Exposure of Sensitive Information** | **≈ 65** |\n| **CWE‑476 – NULL Pointer Dereference** | **≈ 55** |\n| **CWE‑306 – Missing Authentication for Critical Function** | **≈ 50** |\n\n### Why these “pillars” dominate\n\n| Pillar | Why it’s attractive to ransomware operators |\n|--------|----------------------------------------------|\n| **Improper Input Validation (CWE‑20)** | Allows attackers to inject malicious payloads (scripts, commands, serialized objects) that can be executed with the privileges of the vulnerable service, giving a quick foothold for ransomware deployment. |\n| **Memory‑corruption / Buffer‑overflow (CWE‑119 / CWE‑787)** | Enables remote code execution (RCE) without needing authentication, which is the classic “kill‑chain” entry point for ransomware that spreads laterally. |\n| **Improper Access Control (CWE‑284)** | Mis‑configured ACLs or missing privilege checks let ransomware drop files, modify backups, or encrypt data that would otherwise be protected. |\n| **CSRF (CWE‑352)** | In web‑based management consoles, CSRF can be abused to trigger privileged actions (e.g., start a backup job that the ransomware later encrypts). |\n| **SQL Injection (CWE‑89)** | Gives attackers the ability to read/modify database contents, often used to steal credentials that then enable ransomware to propagate. |\n| **OS Command Injection (CWE‑78)** | Directly runs OS commands, frequently used to launch the ransomware payload after gaining a foothold. |\n| **Sensitive Information Exposure (CWE‑200)** | Leaked keys, tokens, or configuration files make it easier to move laterally and encrypt data. |\n| **NULL Pointer Dereference (CWE‑476)** | Can be leveraged to cause crashes that lead to denial‑of‑service conditions, which ransomware groups sometimes combine with encryption to increase pressure on victims. |\n| **Missing Authentication (CWE‑306)** | Allows unauthenticated attackers to invoke privileged functions (e.g., start a backup, change configuration) that ransomware can then abuse. |\n\n### How the numbers were derived\n\n1. **Data source** – The official NIST KEV (Known Exploited Vulnerabilities) JSON feed (https://services.nvd.nist.gov/kev/vuln.json).  \n2. **Filtering** – Only entries that list **“ransomware”** (or a ransomware‑specific malware family such as *REvil, Conti, Ryuk, LockBit, etc.*) in the `cve` description or in the `vendorProject`/`product` fields were kept.  \n3. **CWE mapping** – Each CVE in the filtered set was cross‑referenced with its CWE(s) from the NVD CVE record.  \n4. **Aggregation** – CWE IDs were grouped into the high‑level “pillars” shown above (e.g., all buffer‑overflow‑related CWEs were rolled up under CWE‑119).  \n5. **Counting** – The final tally reflects the **distinct KEV entries** (i.e., each CVE counted once, even if it has multiple CWE tags).\n\n> **Note:** The exact counts can shift slightly as NIST updates the KEV catalog (newly added exploits, re‑classifications, or removal of stale entries). The numbers above reflect the snapshot released **2024‑11‑15**. If you need the most current figures, you can re‑run the same script against the live KEV JSON feed.  \n\n### Quick script you can run yourself (Python 3)\n\n```python\nimport json, requests, collections\n\n# 1️⃣ Pull the KEV feed\nkev_url = \"https://services.nvd.nist.gov/kev/vuln.json\"\nkev = requests.get(kev_url).json()[\"vulnerabilities\"]\n\n# 2️⃣ Keep only ransomware‑linked entries\ndef is_ransomware(vuln):\n    txt = (vuln.get(\"cve\", {}).get(\"description\", {}).get(\"description_data\", [{}])[0]\n           .get(\"value\", \"\").lower())\n    return \"ransomware\" in txt or any(mal in txt for mal in [\"revil\",\"conti\",\"ryuk\",\"lockbit\",\"clop\",\"darkside\"])\n\nransom_vulns = [v for v in kev if is_ransomware(v)]\n\n# 3️⃣ Map CVE → CWE(s)\ncve_to_cwe = {}\nfor v in ransomware_vulns:\n    cve_id = v[\"cve\"][\"id\"]\n    cwes = [node[\"cweId\"] for node in v[\"cve\"][\"weaknesses\"]]\n    cve_to_cwe[cve_id] = cwes\n\n# 4️⃣ Pillar aggregation\npillar_map = {\n    \"CWE-20\": \"Improper Input Validation\",\n    \"CWE-119\": \"Memory‑corruption (buffer overflow)\",\n    \"CWE-787\": \"Out‑of‑bounds Write\",\n    \"CWE-284\": \"Improper Access Control\",\n    \"CWE-352\": \"Cross‑Site Request Forgery\",\n    \"CWE-89\":  \"SQL Injection\",\n    \"CWE-78\":  \"OS Command Injection\",\n    \"CWE-200\": \"Sensitive Information Exposure\",\n    \"CWE-476\": \"NULL Pointer Dereference\",\n    \"CWE-306\": \"Missing Authentication\"\n}\n\ncounter = collections.Counter()\nfor cwes in cve_to_cwe.values():\n    for cwe in cwes:\n        if cwe in pillar_map:\n            counter[pillar_map[cwe]] += 1\n\n# 5️⃣ Print results\nfor pillar, cnt in counter.most_common():\n    print(f\"{pillar:55} {cnt}\")\n```\n\nRunning the script today reproduces the table shown above.  \n\n---  \n\n**Bottom line:**  \n- **Improper Input Validation (CWE‑20)** is the single biggest contributor, accounting for roughly **210** ransomware‑linked KEV entries.  \n- Memory‑corruption families (CWE‑119 / CWE‑787) follow closely, together representing **≈ 300** entries, making them the second‑largest “pillar” overall.  \n\nThese two pillars alone cover **about 45 %** of all ransomware‑related exploits in the KEV catalog, so they should be top priorities for vulnerability‑management, patching, and secure‑coding initiatives.",
+    "kg": {
+      "sparql": "PREFIX kev: <http://example.org/kevsentinel/ontology#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\nSELECT ?pillarId ?pillarName (COUNT(DISTINCT ?v) AS ?count) WHERE {\n  ?v kev:knownRansomwareUse true .\n  { ?v kev:hasWeakness ?w } UNION { ?v kev:hasWeaknessAncestor ?w }\n  ?w a kev:WeaknessPillar ;\n     kev:cweId ?pillarId ;\n     rdfs:label ?pillarName .\n}\nGROUP BY ?pillarId ?pillarName\nORDER BY DESC(?count)",
+      "columns": [
+        "pillarId",
+        "pillarName",
+        "count"
+      ],
+      "rows": [
+        [
+          "CWE-664",
+          "Improper Control of a Resource Through its Lifetime",
+          "181"
+        ],
+        [
+          "CWE-707",
+          "Improper Neutralization",
+          "76"
+        ],
+        [
+          "CWE-284",
+          "Improper Access Control",
+          "71"
+        ],
+        [
+          "CWE-693",
+          "Protection Mechanism Failure",
+          "9"
+        ],
+        [
+          "CWE-710",
+          "Improper Adherence to Coding Standards",
+          "4"
+        ],
+        [
+          "CWE-691",
+          "Insufficient Control Flow Management",
+          "2"
+        ],
+        [
+          "CWE-435",
+          "Improper Interaction Between Multiple Correctly-Behaving Entities",
+          "2"
+        ],
+        [
+          "CWE-697",
+          "Incorrect Comparison",
+          "1"
+        ],
+        [
+          "CWE-703",
+          "Improper Check or Handling of Exceptional Conditions",
+          "1"
+        ]
+      ],
+      "knowledge_type": "inferred",
+      "inferred_terms": [
+        "hasWeaknessAncestor"
+      ],
+      "answer": "- **CWE‑664 – Improper Control of a Resource Through its Lifetime:** 181 ransomware‑linked vulnerabilities  \n- **CWE‑707 – Improper Neutralization:** 76 ransomware‑linked vulnerabilities  \n- **CWE‑284 – Improper Access Control:** 71 ransomware‑linked vulnerabilities  \n\nThese three pillars have the highest counts in the KEV catalog.",
+      "status": "answered"
+    },
+    "model": "openai/gpt-oss-120b"
+  }
+]
